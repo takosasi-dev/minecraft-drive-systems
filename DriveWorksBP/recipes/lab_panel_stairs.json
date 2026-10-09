@@ -1,0 +1,31 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "driveworks:recipe_lab_panel_stairs"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:iron_ingot"
+      }
+    ],
+    "ingredients": [
+      {
+        "item": "driveworks:lab_panel"
+      },
+      {
+        "item": "driveworks:lab_panel"
+      },
+      {
+        "item": "driveworks:lab_panel"
+      }
+    ],
+    "result": {
+      "item": "driveworks:lab_panel_stairs",
+      "count": 4
+    }
+  }
+}

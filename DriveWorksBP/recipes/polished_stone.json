@@ -1,0 +1,31 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "driveworks:recipe_polished_stone"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:iron_ingot"
+      }
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:stone"
+      },
+      {
+        "item": "minecraft:stone"
+      },
+      {
+        "item": "minecraft:quartz_block"
+      }
+    ],
+    "result": {
+      "item": "driveworks:polished_stone",
+      "count": 4
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "drive-systems-addon",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "統合駆動系アドオン（Minecraft Bedrock）のソースツリー。BP/RP 本体は DriveWorksBP / DriveWorksRP。",
+  "scripts": {
+    "validate": "node tools/validate.cjs",
+    "test": "node tools/harness/test.mjs",
+    "check": "node tools/validate.cjs && node tools/harness/test.mjs",
+    "textures": "python tools/generate_textures.py",
+    "build": "python tools/build_mcaddon.py"
+  }
+}

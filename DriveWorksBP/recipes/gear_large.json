@@ -1,0 +1,20 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": { "identifier": "driveworks:recipe_gear_large" },
+    "tags": [ "crafting_table" ],
+    "unlock": [ { "item": "minecraft:iron_block" } ],
+    "ingredients": [
+      { "item": "minecraft:iron_ingot" },
+      { "item": "minecraft:iron_ingot" },
+      { "item": "minecraft:iron_ingot" },
+      { "item": "minecraft:iron_ingot" },
+      { "item": "minecraft:iron_ingot" },
+      { "item": "minecraft:iron_ingot" },
+      { "item": "minecraft:iron_ingot" },
+      { "item": "minecraft:iron_ingot" },
+      { "item": "minecraft:iron_block" }
+    ],
+    "result": { "item": "driveworks:gear_large_spawn_egg", "count": 1 }
+  }
+}

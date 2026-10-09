@@ -1,0 +1,27 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:block": {
+    "description": {
+      "identifier": "driveworks:column_base",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.driveworks:column_base.name",
+      "minecraft:geometry": "geometry.dw_column_base",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "dw_rivet_column",
+          "render_method": "alpha_test"
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.8
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 6
+      }
+    }
+  }
+}

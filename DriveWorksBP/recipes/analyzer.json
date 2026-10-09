@@ -1,0 +1,37 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "driveworks:recipe_analyzer"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:iron_ingot"
+      }
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:glass"
+      },
+      {
+        "item": "minecraft:redstone"
+      },
+      {
+        "item": "minecraft:quartz_block"
+      },
+      {
+        "item": "minecraft:iron_ingot"
+      },
+      {
+        "item": "minecraft:comparator"
+      }
+    ],
+    "result": {
+      "item": "driveworks:analyzer",
+      "count": 1
+    }
+  }
+}

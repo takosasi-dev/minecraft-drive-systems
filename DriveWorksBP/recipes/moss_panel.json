@@ -1,0 +1,31 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "driveworks:recipe_moss_panel"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:oak_planks"
+      }
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:moss_block"
+      },
+      {
+        "item": "minecraft:green_dye"
+      },
+      {
+        "item": "minecraft:dirt"
+      }
+    ],
+    "result": {
+      "item": "driveworks:moss_panel",
+      "count": 1
+    }
+  }
+}

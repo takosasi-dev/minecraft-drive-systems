@@ -1,0 +1,18 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": { "identifier": "driveworks:recipe_mega_piston" },
+    "tags": [ "crafting_table" ],
+    "unlock": [ { "item": "minecraft:redstone_block" } ],
+    "ingredients": [
+      { "item": "minecraft:piston" },
+      { "item": "minecraft:piston" },
+      { "item": "minecraft:piston" },
+      { "item": "minecraft:piston" },
+      { "item": "minecraft:iron_block" },
+      { "item": "minecraft:iron_block" },
+      { "item": "minecraft:redstone_block" }
+    ],
+    "result": { "item": "driveworks:mega_piston", "count": 1 }
+  }
+}

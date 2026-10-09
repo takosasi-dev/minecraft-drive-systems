@@ -1,0 +1,31 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "driveworks:recipe_plant_pot"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:oak_planks"
+      }
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:clay_ball"
+      },
+      {
+        "item": "minecraft:clay_ball"
+      },
+      {
+        "item": "minecraft:brick"
+      }
+    ],
+    "result": {
+      "item": "driveworks:plant_pot",
+      "count": 1
+    }
+  }
+}

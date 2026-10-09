@@ -1,0 +1,1021 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:block": {
+    "description": {
+      "identifier": "driveworks:big9x9_sign_face",
+      "menu_category": {
+        "category": "items"
+      },
+      "traits": {
+        "minecraft:placement_direction": {
+          "enabled_states": [
+            "minecraft:cardinal_direction"
+          ],
+          "y_rotation_offset": 0
+        }
+      },
+      "states": {
+        "driveworks:part": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "driveworks:part_hi": [
+          6,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.driveworks:big9x9_sign_face.name",
+      "minecraft:geometry": "geometry.dw_wall_sign",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "dw_text_face_icon",
+          "render_method": "alpha_test"
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.6
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 6
+      },
+      "minecraft:collision_box": {
+        "origin": [
+          -8,
+          0,
+          -8
+        ],
+        "size": [
+          16,
+          16,
+          1
+        ]
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -8,
+          0,
+          -8
+        ],
+        "size": [
+          16,
+          16,
+          1
+        ]
+      },
+      "driveworks:big_sign": {},
+      "minecraft:movable": {
+        "movement_type": "immovable"
+      }
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'south'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              180,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'east'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              -90,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('minecraft:cardinal_direction') == 'west'",
+        "components": {
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              90,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 0 && q.block_state('driveworks:part_hi') == 0",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_0",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 1 && q.block_state('driveworks:part_hi') == 0",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_1",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 2 && q.block_state('driveworks:part_hi') == 0",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_2",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 3 && q.block_state('driveworks:part_hi') == 0",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_3",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 4 && q.block_state('driveworks:part_hi') == 0",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_4",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 5 && q.block_state('driveworks:part_hi') == 0",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_5",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 6 && q.block_state('driveworks:part_hi') == 0",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_6",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 7 && q.block_state('driveworks:part_hi') == 0",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_7",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 8 && q.block_state('driveworks:part_hi') == 0",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_8",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 9 && q.block_state('driveworks:part_hi') == 0",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_9",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 10 && q.block_state('driveworks:part_hi') == 0",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_10",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 11 && q.block_state('driveworks:part_hi') == 0",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_11",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 12 && q.block_state('driveworks:part_hi') == 0",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_12",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 13 && q.block_state('driveworks:part_hi') == 0",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_13",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 14 && q.block_state('driveworks:part_hi') == 0",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_14",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 15 && q.block_state('driveworks:part_hi') == 0",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_15",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 0 && q.block_state('driveworks:part_hi') == 1",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_16",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 1 && q.block_state('driveworks:part_hi') == 1",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_17",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 2 && q.block_state('driveworks:part_hi') == 1",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_18",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 3 && q.block_state('driveworks:part_hi') == 1",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_19",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 4 && q.block_state('driveworks:part_hi') == 1",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_20",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 5 && q.block_state('driveworks:part_hi') == 1",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_21",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 6 && q.block_state('driveworks:part_hi') == 1",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_22",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 7 && q.block_state('driveworks:part_hi') == 1",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_23",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 8 && q.block_state('driveworks:part_hi') == 1",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_24",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 9 && q.block_state('driveworks:part_hi') == 1",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_25",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 10 && q.block_state('driveworks:part_hi') == 1",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_26",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 11 && q.block_state('driveworks:part_hi') == 1",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_27",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 12 && q.block_state('driveworks:part_hi') == 1",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_28",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 13 && q.block_state('driveworks:part_hi') == 1",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_29",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 14 && q.block_state('driveworks:part_hi') == 1",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_30",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 15 && q.block_state('driveworks:part_hi') == 1",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_31",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 0 && q.block_state('driveworks:part_hi') == 2",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_32",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 1 && q.block_state('driveworks:part_hi') == 2",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_33",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 2 && q.block_state('driveworks:part_hi') == 2",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_34",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 3 && q.block_state('driveworks:part_hi') == 2",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_35",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 4 && q.block_state('driveworks:part_hi') == 2",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_36",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 5 && q.block_state('driveworks:part_hi') == 2",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_37",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 6 && q.block_state('driveworks:part_hi') == 2",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_38",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 7 && q.block_state('driveworks:part_hi') == 2",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_39",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 8 && q.block_state('driveworks:part_hi') == 2",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_40",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 9 && q.block_state('driveworks:part_hi') == 2",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_41",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 10 && q.block_state('driveworks:part_hi') == 2",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_42",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 11 && q.block_state('driveworks:part_hi') == 2",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_43",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 12 && q.block_state('driveworks:part_hi') == 2",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_44",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 13 && q.block_state('driveworks:part_hi') == 2",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_45",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 14 && q.block_state('driveworks:part_hi') == 2",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_46",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 15 && q.block_state('driveworks:part_hi') == 2",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_47",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 0 && q.block_state('driveworks:part_hi') == 3",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_48",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 1 && q.block_state('driveworks:part_hi') == 3",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_49",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 2 && q.block_state('driveworks:part_hi') == 3",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_50",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 3 && q.block_state('driveworks:part_hi') == 3",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_51",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 4 && q.block_state('driveworks:part_hi') == 3",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_52",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 5 && q.block_state('driveworks:part_hi') == 3",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_53",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 6 && q.block_state('driveworks:part_hi') == 3",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_54",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 7 && q.block_state('driveworks:part_hi') == 3",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_55",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 8 && q.block_state('driveworks:part_hi') == 3",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_56",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 9 && q.block_state('driveworks:part_hi') == 3",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_57",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 10 && q.block_state('driveworks:part_hi') == 3",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_58",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 11 && q.block_state('driveworks:part_hi') == 3",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_59",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 12 && q.block_state('driveworks:part_hi') == 3",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_60",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 13 && q.block_state('driveworks:part_hi') == 3",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_61",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 14 && q.block_state('driveworks:part_hi') == 3",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_62",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 15 && q.block_state('driveworks:part_hi') == 3",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_63",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 0 && q.block_state('driveworks:part_hi') == 4",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_64",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 1 && q.block_state('driveworks:part_hi') == 4",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_65",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 2 && q.block_state('driveworks:part_hi') == 4",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_66",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 3 && q.block_state('driveworks:part_hi') == 4",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_67",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 4 && q.block_state('driveworks:part_hi') == 4",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_68",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 5 && q.block_state('driveworks:part_hi') == 4",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_69",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 6 && q.block_state('driveworks:part_hi') == 4",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_70",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 7 && q.block_state('driveworks:part_hi') == 4",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_71",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 8 && q.block_state('driveworks:part_hi') == 4",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_72",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 9 && q.block_state('driveworks:part_hi') == 4",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_73",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 10 && q.block_state('driveworks:part_hi') == 4",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_74",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 11 && q.block_state('driveworks:part_hi') == 4",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_75",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 12 && q.block_state('driveworks:part_hi') == 4",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_76",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 13 && q.block_state('driveworks:part_hi') == 4",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_77",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 14 && q.block_state('driveworks:part_hi') == 4",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_78",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 15 && q.block_state('driveworks:part_hi') == 4",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_79",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('driveworks:part') == 0 && q.block_state('driveworks:part_hi') == 5",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "dw_text_face_80",
+              "render_method": "alpha_test"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

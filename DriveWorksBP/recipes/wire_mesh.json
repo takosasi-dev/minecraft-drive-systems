@@ -1,0 +1,25 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "driveworks:recipe_wire_mesh"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "unlock": [
+      {
+        "item": "driveworks:grating"
+      }
+    ],
+    "ingredients": [
+      {
+        "item": "driveworks:grating"
+      }
+    ],
+    "result": {
+      "item": "driveworks:wire_mesh",
+      "count": 1
+    }
+  }
+}

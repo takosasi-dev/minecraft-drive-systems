@@ -1,0 +1,14 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.dw.gear.spin": {
+      "loop": true,
+      "animation_length": 1.0,
+      "bones": {
+        "wheel": {
+          "rotation": [ 0, 0, "q.property('driveworks:angle')" ]
+        }
+      }
+    }
+  }
+}

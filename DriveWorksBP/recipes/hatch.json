@@ -1,0 +1,25 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "driveworks:recipe_hatch"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "unlock": [
+      {
+        "item": "driveworks:riveted_panel"
+      }
+    ],
+    "ingredients": [
+      {
+        "item": "driveworks:riveted_panel"
+      }
+    ],
+    "result": {
+      "item": "driveworks:hatch",
+      "count": 1
+    }
+  }
+}

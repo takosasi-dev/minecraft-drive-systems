@@ -1,0 +1,31 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "driveworks:recipe_corrugated_stairs"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:iron_ingot"
+      }
+    ],
+    "ingredients": [
+      {
+        "item": "driveworks:corrugated"
+      },
+      {
+        "item": "driveworks:corrugated"
+      },
+      {
+        "item": "driveworks:corrugated"
+      }
+    ],
+    "result": {
+      "item": "driveworks:corrugated_stairs",
+      "count": 4
+    }
+  }
+}

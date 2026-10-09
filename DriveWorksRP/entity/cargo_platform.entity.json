@@ -1,0 +1,12 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "driveworks:cargo_platform",
+      "materials": { "default": "entity_alphatest" },
+      "textures": { "default": "textures/entity/dw_cargo_platform" },
+      "geometry": { "default": "geometry.dw_cargo_platform" },
+      "render_controllers": [ "controller.render.dw_default" ]
+    }
+  }
+}

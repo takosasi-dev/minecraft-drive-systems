@@ -1,0 +1,25 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "driveworks:recipe_arrow_sign"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "unlock": [
+      {
+        "item": "driveworks:sign_bio"
+      }
+    ],
+    "ingredients": [
+      {
+        "item": "driveworks:sign_bio"
+      }
+    ],
+    "result": {
+      "item": "driveworks:arrow_sign",
+      "count": 1
+    }
+  }
+}

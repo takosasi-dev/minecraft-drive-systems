@@ -1,0 +1,4892 @@
+{
+  "resource_pack_name": "DriveWorksRP",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "dw_elevator_panel_side": {
+      "textures": "textures/blocks/dw_elevator_panel_side"
+    },
+    "dw_elevator_panel_front": {
+      "textures": "textures/blocks/dw_elevator_panel_front"
+    },
+    "dw_belt_side": {
+      "textures": "textures/blocks/dw_belt_side"
+    },
+    "dw_belt_top": {
+      "textures": "textures/blocks/dw_belt_top"
+    },
+    "dw_belt_incline_up": {
+      "textures": "textures/blocks/dw_belt_incline_up"
+    },
+    "dw_belt_incline_down": {
+      "textures": "textures/blocks/dw_belt_incline_down"
+    },
+    "dw_gear_controller_side": {
+      "textures": "textures/blocks/dw_gear_controller_side"
+    },
+    "dw_gear_controller_top": {
+      "textures": "textures/blocks/dw_gear_controller_top"
+    },
+    "dw_crane_base": {
+      "textures": "textures/blocks/dw_crane_base"
+    },
+    "dw_crane_base_top": {
+      "textures": "textures/blocks/dw_crane_base_top"
+    },
+    "dw_crane_segment": {
+      "textures": "textures/blocks/dw_crane_segment"
+    },
+    "dw_crane_head": {
+      "textures": "textures/blocks/dw_crane_head"
+    },
+    "dw_gate_frame": {
+      "textures": "textures/blocks/dw_gate_frame"
+    },
+    "dw_gate_panel": {
+      "textures": "textures/blocks/dw_gate_panel"
+    },
+    "dw_door_panel": {
+      "textures": "textures/blocks/dw_door_panel"
+    },
+    "dw_swing_hinge": {
+      "textures": "textures/blocks/dw_swing_hinge"
+    },
+    "dw_swing_hinge_top": {
+      "textures": "textures/blocks/dw_swing_hinge_top"
+    },
+    "dw_winch_base": {
+      "textures": "textures/blocks/dw_winch_base"
+    },
+    "dw_winch_base_top": {
+      "textures": "textures/blocks/dw_winch_base_top"
+    },
+    "dw_carousel_controller_side": {
+      "textures": "textures/blocks/dw_carousel_controller_side"
+    },
+    "dw_carousel_controller_top": {
+      "textures": "textures/blocks/dw_carousel_controller_top"
+    },
+    "dw_mega_piston_side": {
+      "textures": "textures/blocks/dw_mega_piston_side"
+    },
+    "dw_end_stop": {
+      "textures": "textures/blocks/dw_end_stop"
+    },
+    "dw_maintenance_switch": {
+      "textures": "textures/blocks/dw_maintenance_switch"
+    },
+    "dw_maintenance_switch_top": {
+      "textures": "textures/blocks/dw_maintenance_switch_top"
+    },
+    "dw_maintenance_switch_top_on": {
+      "textures": "textures/blocks/dw_maintenance_switch_top_on"
+    },
+    "dw_player_sensor": {
+      "textures": "textures/blocks/dw_player_sensor"
+    },
+    "dw_player_sensor_top": {
+      "textures": "textures/blocks/dw_player_sensor_top"
+    },
+    "dw_player_sensor_top_on": {
+      "textures": "textures/blocks/dw_player_sensor_top_on"
+    },
+    "dw_shaft": {
+      "textures": "textures/blocks/dw_shaft"
+    },
+    "dw_shaft_slow": {
+      "textures": "textures/blocks/dw_shaft_slow"
+    },
+    "dw_shaft_fast": {
+      "textures": "textures/blocks/dw_shaft_fast"
+    },
+    "dw_lift_base": {
+      "textures": "textures/blocks/dw_lift_base"
+    },
+    "dw_lift_base_top": {
+      "textures": "textures/blocks/dw_lift_base_top"
+    },
+    "dw_machine_side": {
+      "textures": "textures/blocks/dw_machine_side"
+    },
+    "dw_block_placer_front": {
+      "textures": "textures/blocks/dw_block_placer_front"
+    },
+    "dw_block_breaker_front": {
+      "textures": "textures/blocks/dw_block_breaker_front"
+    },
+    "dw_rope_reel": {
+      "textures": "textures/blocks/dw_rope_reel"
+    },
+    "dw_rope_reel_bottom": {
+      "textures": "textures/blocks/dw_rope_reel_bottom"
+    },
+    "dw_rope": {
+      "textures": "textures/blocks/dw_rope"
+    },
+    "dw_hook": {
+      "textures": "textures/blocks/dw_hook"
+    },
+    "dw_belt_splitter_top": {
+      "textures": "textures/blocks/dw_belt_splitter_top"
+    },
+    "dw_mega_piston_front": {
+      "textures": "textures/blocks/dw_mega_piston_front"
+    },
+    "dw_tread_plate": {
+      "textures": "textures/blocks/dw_tread_plate"
+    },
+    "dw_riveted_panel": {
+      "textures": "textures/blocks/dw_riveted_panel"
+    },
+    "dw_hazard_block": {
+      "textures": "textures/blocks/dw_hazard_block"
+    },
+    "dw_duct_side": {
+      "textures": "textures/blocks/dw_duct_side"
+    },
+    "dw_duct_end": {
+      "textures": "textures/blocks/dw_duct_end"
+    },
+    "dw_work_lamp": {
+      "textures": "textures/blocks/dw_work_lamp"
+    },
+    "dw_grating": {
+      "textures": "textures/blocks/dw_grating"
+    },
+    "dw_railing": {
+      "textures": "textures/blocks/dw_railing"
+    },
+    "dw_steel_beam": {
+      "textures": "textures/blocks/dw_steel_beam"
+    },
+    "dw_pipe": {
+      "textures": "textures/blocks/dw_pipe"
+    },
+    "dw_loader_front": {
+      "textures": "textures/blocks/dw_loader_front"
+    },
+    "dw_unloader_front": {
+      "textures": "textures/blocks/dw_unloader_front"
+    },
+    "dw_timer_top": {
+      "textures": "textures/blocks/dw_timer_top"
+    },
+    "dw_timer_top_on": {
+      "textures": "textures/blocks/dw_timer_top_on"
+    },
+    "dw_stock_sensor_top": {
+      "textures": "textures/blocks/dw_stock_sensor_top"
+    },
+    "dw_stock_sensor_top_on": {
+      "textures": "textures/blocks/dw_stock_sensor_top_on"
+    },
+    "dw_lab_panel": {
+      "textures": "textures/blocks/dw_lab_panel"
+    },
+    "dw_lab_tile": {
+      "textures": "textures/blocks/dw_lab_tile"
+    },
+    "dw_lab_glass": {
+      "textures": "textures/blocks/dw_lab_glass"
+    },
+    "dw_server_rack_front": {
+      "textures": "textures/blocks/dw_server_rack_front"
+    },
+    "dw_server_rack_side": {
+      "textures": "textures/blocks/dw_server_rack_side"
+    },
+    "dw_console_panel_front": {
+      "textures": "textures/blocks/dw_console_panel_front"
+    },
+    "dw_culture_tank": {
+      "textures": "textures/blocks/dw_culture_tank"
+    },
+    "dw_panel_light": {
+      "textures": "textures/blocks/dw_panel_light"
+    },
+    "dw_vent_grille": {
+      "textures": "textures/blocks/dw_vent_grille"
+    },
+    "dw_concrete_panel": {
+      "textures": "textures/blocks/dw_concrete_panel"
+    },
+    "dw_rusted_plate": {
+      "textures": "textures/blocks/dw_rusted_plate"
+    },
+    "dw_wire_mesh": {
+      "textures": "textures/blocks/dw_wire_mesh"
+    },
+    "dw_cable_tray": {
+      "textures": "textures/blocks/dw_cable_tray"
+    },
+    "dw_floor_line": {
+      "textures": "textures/blocks/dw_floor_line"
+    },
+    "dw_emergency_light": {
+      "textures": "textures/blocks/dw_emergency_light"
+    },
+    "dw_painted_white": {
+      "textures": "textures/blocks/dw_painted_white"
+    },
+    "dw_painted_gray": {
+      "textures": "textures/blocks/dw_painted_gray"
+    },
+    "dw_painted_black": {
+      "textures": "textures/blocks/dw_painted_black"
+    },
+    "dw_painted_red": {
+      "textures": "textures/blocks/dw_painted_red"
+    },
+    "dw_painted_blue": {
+      "textures": "textures/blocks/dw_painted_blue"
+    },
+    "dw_painted_yellow": {
+      "textures": "textures/blocks/dw_painted_yellow"
+    },
+    "dw_painted_green": {
+      "textures": "textures/blocks/dw_painted_green"
+    },
+    "dw_painted_orange": {
+      "textures": "textures/blocks/dw_painted_orange"
+    },
+    "dw_tile_black": {
+      "textures": "textures/blocks/dw_tile_black"
+    },
+    "dw_tile_gray": {
+      "textures": "textures/blocks/dw_tile_gray"
+    },
+    "dw_tile_blue": {
+      "textures": "textures/blocks/dw_tile_blue"
+    },
+    "dw_tile_green": {
+      "textures": "textures/blocks/dw_tile_green"
+    },
+    "dw_lamp_blue": {
+      "textures": "textures/blocks/dw_lamp_blue"
+    },
+    "dw_lamp_green": {
+      "textures": "textures/blocks/dw_lamp_green"
+    },
+    "dw_lamp_amber": {
+      "textures": "textures/blocks/dw_lamp_amber"
+    },
+    "dw_hazard_red": {
+      "textures": "textures/blocks/dw_hazard_red"
+    },
+    "dw_hazard_check": {
+      "textures": "textures/blocks/dw_hazard_check"
+    },
+    "dw_corrugated": {
+      "textures": "textures/blocks/dw_corrugated"
+    },
+    "dw_perforated": {
+      "textures": "textures/blocks/dw_perforated"
+    },
+    "dw_insulated": {
+      "textures": "textures/blocks/dw_insulated"
+    },
+    "dw_modular_panel": {
+      "textures": "textures/blocks/dw_modular_panel"
+    },
+    "dw_wall_tile": {
+      "textures": "textures/blocks/dw_wall_tile"
+    },
+    "dw_pegboard": {
+      "textures": "textures/blocks/dw_pegboard"
+    },
+    "dw_hatch": {
+      "textures": "textures/blocks/dw_hatch"
+    },
+    "dw_drain": {
+      "textures": "textures/blocks/dw_drain"
+    },
+    "dw_anchor_floor": {
+      "textures": "textures/blocks/dw_anchor_floor"
+    },
+    "dw_nonslip": {
+      "textures": "textures/blocks/dw_nonslip"
+    },
+    "dw_hex_floor": {
+      "textures": "textures/blocks/dw_hex_floor"
+    },
+    "dw_reagent_shelf": {
+      "textures": "textures/blocks/dw_reagent_shelf"
+    },
+    "dw_freezer": {
+      "textures": "textures/blocks/dw_freezer"
+    },
+    "dw_centrifuge": {
+      "textures": "textures/blocks/dw_centrifuge"
+    },
+    "dw_monitor_wall": {
+      "textures": "textures/blocks/dw_monitor_wall"
+    },
+    "dw_surgical_lamp": {
+      "textures": "textures/blocks/dw_surgical_lamp"
+    },
+    "dw_decon_shower": {
+      "textures": "textures/blocks/dw_decon_shower"
+    },
+    "dw_specimen_rack": {
+      "textures": "textures/blocks/dw_specimen_rack"
+    },
+    "dw_air_shower": {
+      "textures": "textures/blocks/dw_air_shower"
+    },
+    "dw_valve": {
+      "textures": "textures/blocks/dw_valve"
+    },
+    "dw_pipe_large": {
+      "textures": "textures/blocks/dw_pipe_large"
+    },
+    "dw_steam_pipe": {
+      "textures": "textures/blocks/dw_steam_pipe"
+    },
+    "dw_rivet_column": {
+      "textures": "textures/blocks/dw_rivet_column"
+    },
+    "dw_blast_door_panel": {
+      "textures": "textures/blocks/dw_blast_door_panel"
+    },
+    "dw_keypad": {
+      "textures": "textures/blocks/dw_keypad"
+    },
+    "dw_gauge_panel": {
+      "textures": "textures/blocks/dw_gauge_panel"
+    },
+    "dw_breaker_panel": {
+      "textures": "textures/blocks/dw_breaker_panel"
+    },
+    "dw_patch_panel": {
+      "textures": "textures/blocks/dw_patch_panel"
+    },
+    "dw_analyzer": {
+      "textures": "textures/blocks/dw_analyzer"
+    },
+    "dw_microscope_bench": {
+      "textures": "textures/blocks/dw_microscope_bench"
+    },
+    "dw_still": {
+      "textures": "textures/blocks/dw_still"
+    },
+    "dw_wall_clock": {
+      "textures": "textures/blocks/dw_wall_clock"
+    },
+    "dw_fire_cabinet": {
+      "textures": "textures/blocks/dw_fire_cabinet"
+    },
+    "dw_sign_bio": {
+      "textures": "textures/blocks/dw_sign_bio"
+    },
+    "dw_sign_rad": {
+      "textures": "textures/blocks/dw_sign_rad"
+    },
+    "dw_sign_volt": {
+      "textures": "textures/blocks/dw_sign_volt"
+    },
+    "dw_label_plate": {
+      "textures": "textures/blocks/dw_label_plate"
+    },
+    "dw_barrel_drum": {
+      "textures": "textures/blocks/dw_barrel_drum"
+    },
+    "dw_pallet": {
+      "textures": "textures/blocks/dw_pallet"
+    },
+    "dw_crate": {
+      "textures": "textures/blocks/dw_crate"
+    },
+    "dw_barred_window": {
+      "textures": "textures/blocks/dw_barred_window"
+    },
+    "dw_tool_rack": {
+      "textures": "textures/blocks/dw_tool_rack"
+    },
+    "dw_notice_board": {
+      "textures": "textures/blocks/dw_notice_board"
+    },
+    "dw_beacon_light": {
+      "textures": "textures/blocks/dw_beacon_light"
+    },
+    "dw_control_board": {
+      "textures": "textures/blocks/dw_control_board"
+    },
+    "dw_terminal": {
+      "textures": "textures/blocks/dw_terminal"
+    },
+    "dw_locker": {
+      "textures": "textures/blocks/dw_locker"
+    },
+    "dw_pipe_bundle": {
+      "textures": "textures/blocks/dw_pipe_bundle"
+    },
+    "dw_first_aid": {
+      "textures": "textures/blocks/dw_first_aid"
+    },
+    "dw_plank_wall": {
+      "textures": "textures/blocks/dw_plank_wall"
+    },
+    "dw_shiplap": {
+      "textures": "textures/blocks/dw_shiplap"
+    },
+    "dw_polished_stone": {
+      "textures": "textures/blocks/dw_polished_stone"
+    },
+    "dw_brick_industrial": {
+      "textures": "textures/blocks/dw_brick_industrial"
+    },
+    "dw_asphalt": {
+      "textures": "textures/blocks/dw_asphalt"
+    },
+    "dw_roof_metal": {
+      "textures": "textures/blocks/dw_roof_metal"
+    },
+    "dw_glass_blue": {
+      "textures": "textures/blocks/dw_glass_blue"
+    },
+    "dw_glass_green": {
+      "textures": "textures/blocks/dw_glass_green"
+    },
+    "dw_mesh_dark": {
+      "textures": "textures/blocks/dw_mesh_dark"
+    },
+    "dw_terrazzo": {
+      "textures": "textures/blocks/dw_terrazzo"
+    },
+    "dw_desk": {
+      "textures": "textures/blocks/dw_desk"
+    },
+    "dw_chair": {
+      "textures": "textures/blocks/dw_chair"
+    },
+    "dw_shelf": {
+      "textures": "textures/blocks/dw_shelf"
+    },
+    "dw_plant": {
+      "textures": "textures/blocks/dw_plant"
+    },
+    "dw_trash": {
+      "textures": "textures/blocks/dw_trash"
+    },
+    "dw_lamp_shade": {
+      "textures": "textures/blocks/dw_lamp_shade"
+    },
+    "dw_fluorescent": {
+      "textures": "textures/blocks/dw_fluorescent"
+    },
+    "dw_cabinet": {
+      "textures": "textures/blocks/dw_cabinet"
+    },
+    "dw_bookshelf": {
+      "textures": "textures/blocks/dw_bookshelf"
+    },
+    "dw_vending": {
+      "textures": "textures/blocks/dw_vending"
+    },
+    "dw_coffee": {
+      "textures": "textures/blocks/dw_coffee"
+    },
+    "dw_filing": {
+      "textures": "textures/blocks/dw_filing"
+    },
+    "dw_lattice": {
+      "textures": "textures/blocks/dw_lattice"
+    },
+    "dw_moss": {
+      "textures": "textures/blocks/dw_moss"
+    },
+    "dw_carpet": {
+      "textures": "textures/blocks/dw_carpet"
+    },
+    "dw_wood_dark": {
+      "textures": "textures/blocks/dw_wood_dark"
+    },
+    "dw_pot": {
+      "textures": "textures/blocks/dw_pot"
+    },
+    "dw_rug": {
+      "textures": "textures/blocks/dw_rug"
+    },
+    "dw_curtain": {
+      "textures": "textures/blocks/dw_curtain"
+    },
+    "dw_banner": {
+      "textures": "textures/blocks/dw_banner"
+    },
+    "dw_picture": {
+      "textures": "textures/blocks/dw_picture"
+    },
+    "dw_mirror": {
+      "textures": "textures/blocks/dw_mirror"
+    },
+    "dw_exit_sign": {
+      "textures": "textures/blocks/dw_exit_sign"
+    },
+    "dw_arrow_sign": {
+      "textures": "textures/blocks/dw_arrow_sign"
+    },
+    "dw_number_plate": {
+      "textures": "textures/blocks/dw_number_plate"
+    },
+    "dw_vent_cover": {
+      "textures": "textures/blocks/dw_vent_cover"
+    },
+    "dw_shoji": {
+      "textures": "textures/blocks/dw_shoji"
+    },
+    "dw_asphalt_patch": {
+      "textures": "textures/blocks/dw_asphalt_patch"
+    },
+    "dw_bollard": {
+      "textures": "textures/blocks/dw_bollard"
+    },
+    "dw_concrete_kerb": {
+      "textures": "textures/blocks/dw_concrete_kerb"
+    },
+    "dw_crosswalk": {
+      "textures": "textures/blocks/dw_crosswalk"
+    },
+    "dw_digit_0": {
+      "textures": "textures/blocks/dw_digit_0"
+    },
+    "dw_digit_1": {
+      "textures": "textures/blocks/dw_digit_1"
+    },
+    "dw_digit_2": {
+      "textures": "textures/blocks/dw_digit_2"
+    },
+    "dw_digit_3": {
+      "textures": "textures/blocks/dw_digit_3"
+    },
+    "dw_digit_4": {
+      "textures": "textures/blocks/dw_digit_4"
+    },
+    "dw_digit_5": {
+      "textures": "textures/blocks/dw_digit_5"
+    },
+    "dw_digit_6": {
+      "textures": "textures/blocks/dw_digit_6"
+    },
+    "dw_digit_7": {
+      "textures": "textures/blocks/dw_digit_7"
+    },
+    "dw_digit_8": {
+      "textures": "textures/blocks/dw_digit_8"
+    },
+    "dw_digit_9": {
+      "textures": "textures/blocks/dw_digit_9"
+    },
+    "dw_eaves": {
+      "textures": "textures/blocks/dw_eaves"
+    },
+    "dw_gravel_pave": {
+      "textures": "textures/blocks/dw_gravel_pave"
+    },
+    "dw_guard_pipe": {
+      "textures": "textures/blocks/dw_guard_pipe"
+    },
+    "dw_gutter_grate": {
+      "textures": "textures/blocks/dw_gutter_grate"
+    },
+    "dw_letter_a": {
+      "textures": "textures/blocks/dw_letter_a"
+    },
+    "dw_letter_b": {
+      "textures": "textures/blocks/dw_letter_b"
+    },
+    "dw_letter_c": {
+      "textures": "textures/blocks/dw_letter_c"
+    },
+    "dw_letter_d": {
+      "textures": "textures/blocks/dw_letter_d"
+    },
+    "dw_letter_e": {
+      "textures": "textures/blocks/dw_letter_e"
+    },
+    "dw_letter_f": {
+      "textures": "textures/blocks/dw_letter_f"
+    },
+    "dw_letter_g": {
+      "textures": "textures/blocks/dw_letter_g"
+    },
+    "dw_letter_h": {
+      "textures": "textures/blocks/dw_letter_h"
+    },
+    "dw_letter_i": {
+      "textures": "textures/blocks/dw_letter_i"
+    },
+    "dw_letter_j": {
+      "textures": "textures/blocks/dw_letter_j"
+    },
+    "dw_letter_k": {
+      "textures": "textures/blocks/dw_letter_k"
+    },
+    "dw_letter_l": {
+      "textures": "textures/blocks/dw_letter_l"
+    },
+    "dw_letter_m": {
+      "textures": "textures/blocks/dw_letter_m"
+    },
+    "dw_letter_n": {
+      "textures": "textures/blocks/dw_letter_n"
+    },
+    "dw_letter_o": {
+      "textures": "textures/blocks/dw_letter_o"
+    },
+    "dw_letter_p": {
+      "textures": "textures/blocks/dw_letter_p"
+    },
+    "dw_letter_q": {
+      "textures": "textures/blocks/dw_letter_q"
+    },
+    "dw_letter_r": {
+      "textures": "textures/blocks/dw_letter_r"
+    },
+    "dw_letter_s": {
+      "textures": "textures/blocks/dw_letter_s"
+    },
+    "dw_letter_t": {
+      "textures": "textures/blocks/dw_letter_t"
+    },
+    "dw_letter_u": {
+      "textures": "textures/blocks/dw_letter_u"
+    },
+    "dw_letter_v": {
+      "textures": "textures/blocks/dw_letter_v"
+    },
+    "dw_letter_w": {
+      "textures": "textures/blocks/dw_letter_w"
+    },
+    "dw_letter_x": {
+      "textures": "textures/blocks/dw_letter_x"
+    },
+    "dw_letter_y": {
+      "textures": "textures/blocks/dw_letter_y"
+    },
+    "dw_letter_z": {
+      "textures": "textures/blocks/dw_letter_z"
+    },
+    "dw_manhole": {
+      "textures": "textures/blocks/dw_manhole"
+    },
+    "dw_parking_line": {
+      "textures": "textures/blocks/dw_parking_line"
+    },
+    "dw_paving_stone": {
+      "textures": "textures/blocks/dw_paving_stone"
+    },
+    "dw_planter_box": {
+      "textures": "textures/blocks/dw_planter_box"
+    },
+    "dw_planter_box_top": {
+      "textures": "textures/blocks/dw_planter_box_top"
+    },
+    "dw_road_center_line": {
+      "textures": "textures/blocks/dw_road_center_line"
+    },
+    "dw_roof_ridge": {
+      "textures": "textures/blocks/dw_roof_ridge"
+    },
+    "dw_roof_tile": {
+      "textures": "textures/blocks/dw_roof_tile"
+    },
+    "dw_speed_bump": {
+      "textures": "textures/blocks/dw_speed_bump"
+    },
+    "dw_window_industrial": {
+      "textures": "textures/blocks/dw_window_industrial"
+    },
+    "dw_window_lab": {
+      "textures": "textures/blocks/dw_window_lab"
+    },
+    "dw_window_louver": {
+      "textures": "textures/blocks/dw_window_louver"
+    },
+    "dw_window_round": {
+      "textures": "textures/blocks/dw_window_round"
+    },
+    "dw_window_wood": {
+      "textures": "textures/blocks/dw_window_wood"
+    },
+    "dw_reagent_shelf_side": {
+      "textures": "textures/blocks/dw_reagent_shelf_side"
+    },
+    "dw_freezer_side": {
+      "textures": "textures/blocks/dw_freezer_side"
+    },
+    "dw_centrifuge_side": {
+      "textures": "textures/blocks/dw_centrifuge_side"
+    },
+    "dw_monitor_wall_side": {
+      "textures": "textures/blocks/dw_monitor_wall_side"
+    },
+    "dw_specimen_rack_side": {
+      "textures": "textures/blocks/dw_specimen_rack_side"
+    },
+    "dw_air_shower_side": {
+      "textures": "textures/blocks/dw_air_shower_side"
+    },
+    "dw_decon_shower_side": {
+      "textures": "textures/blocks/dw_decon_shower_side"
+    },
+    "dw_valve_side": {
+      "textures": "textures/blocks/dw_valve_side"
+    },
+    "dw_keypad_side": {
+      "textures": "textures/blocks/dw_keypad_side"
+    },
+    "dw_gauge_panel_side": {
+      "textures": "textures/blocks/dw_gauge_panel_side"
+    },
+    "dw_breaker_panel_side": {
+      "textures": "textures/blocks/dw_breaker_panel_side"
+    },
+    "dw_patch_panel_side": {
+      "textures": "textures/blocks/dw_patch_panel_side"
+    },
+    "dw_analyzer_side": {
+      "textures": "textures/blocks/dw_analyzer_side"
+    },
+    "dw_microscope_bench_side": {
+      "textures": "textures/blocks/dw_microscope_bench_side"
+    },
+    "dw_still_side": {
+      "textures": "textures/blocks/dw_still_side"
+    },
+    "dw_wall_clock_side": {
+      "textures": "textures/blocks/dw_wall_clock_side"
+    },
+    "dw_fire_cabinet_side": {
+      "textures": "textures/blocks/dw_fire_cabinet_side"
+    },
+    "dw_tool_rack_side": {
+      "textures": "textures/blocks/dw_tool_rack_side"
+    },
+    "dw_notice_board_side": {
+      "textures": "textures/blocks/dw_notice_board_side"
+    },
+    "dw_control_board_side": {
+      "textures": "textures/blocks/dw_control_board_side"
+    },
+    "dw_terminal_side": {
+      "textures": "textures/blocks/dw_terminal_side"
+    },
+    "dw_locker_side": {
+      "textures": "textures/blocks/dw_locker_side"
+    },
+    "dw_first_aid_side": {
+      "textures": "textures/blocks/dw_first_aid_side"
+    },
+    "dw_cabinet_side": {
+      "textures": "textures/blocks/dw_cabinet_side"
+    },
+    "dw_vending_side": {
+      "textures": "textures/blocks/dw_vending_side"
+    },
+    "dw_coffee_side": {
+      "textures": "textures/blocks/dw_coffee_side"
+    },
+    "dw_filing_side": {
+      "textures": "textures/blocks/dw_filing_side"
+    },
+    "dw_emergency_light_side": {
+      "textures": "textures/blocks/dw_emergency_light_side"
+    },
+    "dw_bookshelf_side": {
+      "textures": "textures/blocks/dw_bookshelf_side"
+    },
+    "dw_culture_tank_side": {
+      "textures": "textures/blocks/dw_culture_tank_side"
+    },
+    "dw_pipe_bundle_side": {
+      "textures": "textures/blocks/dw_pipe_bundle_side"
+    },
+    "dw_barred_window_side": {
+      "textures": "textures/blocks/dw_barred_window_side"
+    },
+    "dw_window_industrial_side": {
+      "textures": "textures/blocks/dw_window_industrial_side"
+    },
+    "dw_window_lab_side": {
+      "textures": "textures/blocks/dw_window_lab_side"
+    },
+    "dw_window_wood_side": {
+      "textures": "textures/blocks/dw_window_wood_side"
+    },
+    "dw_window_louver_side": {
+      "textures": "textures/blocks/dw_window_louver_side"
+    },
+    "dw_window_round_side": {
+      "textures": "textures/blocks/dw_window_round_side"
+    },
+    "dw_hatch_side": {
+      "textures": "textures/blocks/dw_hatch_side"
+    },
+    "dw_drain_side": {
+      "textures": "textures/blocks/dw_drain_side"
+    },
+    "dw_sign_poison": {
+      "textures": "textures/blocks/dw_sign_poison"
+    },
+    "dw_sign_laser": {
+      "textures": "textures/blocks/dw_sign_laser"
+    },
+    "dw_sign_harmful": {
+      "textures": "textures/blocks/dw_sign_harmful"
+    },
+    "dw_sign_carcinogen": {
+      "textures": "textures/blocks/dw_sign_carcinogen"
+    },
+    "dw_sign_explosive": {
+      "textures": "textures/blocks/dw_sign_explosive"
+    },
+    "dw_sign_flammable": {
+      "textures": "textures/blocks/dw_sign_flammable"
+    },
+    "dw_sign_ghs_explosive": {
+      "textures": "textures/blocks/dw_sign_ghs_explosive"
+    },
+    "dw_sign_ghs_flame": {
+      "textures": "textures/blocks/dw_sign_ghs_flame"
+    },
+    "dw_sign_ghs_oxidizer": {
+      "textures": "textures/blocks/dw_sign_ghs_oxidizer"
+    },
+    "dw_sign_ghs_gas": {
+      "textures": "textures/blocks/dw_sign_ghs_gas"
+    },
+    "dw_sign_ghs_corrosive": {
+      "textures": "textures/blocks/dw_sign_ghs_corrosive"
+    },
+    "dw_sign_ghs_toxic": {
+      "textures": "textures/blocks/dw_sign_ghs_toxic"
+    },
+    "dw_sign_ghs_exclamation": {
+      "textures": "textures/blocks/dw_sign_ghs_exclamation"
+    },
+    "dw_sign_ghs_health": {
+      "textures": "textures/blocks/dw_sign_ghs_health"
+    },
+    "dw_sign_ghs_environment": {
+      "textures": "textures/blocks/dw_sign_ghs_environment"
+    },
+    "dw_letter_a_c1": {
+      "textures": "textures/blocks/dw_letter_a_c1"
+    },
+    "dw_letter_a_c2": {
+      "textures": "textures/blocks/dw_letter_a_c2"
+    },
+    "dw_letter_a_c3": {
+      "textures": "textures/blocks/dw_letter_a_c3"
+    },
+    "dw_letter_a_c4": {
+      "textures": "textures/blocks/dw_letter_a_c4"
+    },
+    "dw_letter_b_c1": {
+      "textures": "textures/blocks/dw_letter_b_c1"
+    },
+    "dw_letter_b_c2": {
+      "textures": "textures/blocks/dw_letter_b_c2"
+    },
+    "dw_letter_b_c3": {
+      "textures": "textures/blocks/dw_letter_b_c3"
+    },
+    "dw_letter_b_c4": {
+      "textures": "textures/blocks/dw_letter_b_c4"
+    },
+    "dw_letter_c_c1": {
+      "textures": "textures/blocks/dw_letter_c_c1"
+    },
+    "dw_letter_c_c2": {
+      "textures": "textures/blocks/dw_letter_c_c2"
+    },
+    "dw_letter_c_c3": {
+      "textures": "textures/blocks/dw_letter_c_c3"
+    },
+    "dw_letter_c_c4": {
+      "textures": "textures/blocks/dw_letter_c_c4"
+    },
+    "dw_letter_d_c1": {
+      "textures": "textures/blocks/dw_letter_d_c1"
+    },
+    "dw_letter_d_c2": {
+      "textures": "textures/blocks/dw_letter_d_c2"
+    },
+    "dw_letter_d_c3": {
+      "textures": "textures/blocks/dw_letter_d_c3"
+    },
+    "dw_letter_d_c4": {
+      "textures": "textures/blocks/dw_letter_d_c4"
+    },
+    "dw_letter_e_c1": {
+      "textures": "textures/blocks/dw_letter_e_c1"
+    },
+    "dw_letter_e_c2": {
+      "textures": "textures/blocks/dw_letter_e_c2"
+    },
+    "dw_letter_e_c3": {
+      "textures": "textures/blocks/dw_letter_e_c3"
+    },
+    "dw_letter_e_c4": {
+      "textures": "textures/blocks/dw_letter_e_c4"
+    },
+    "dw_letter_f_c1": {
+      "textures": "textures/blocks/dw_letter_f_c1"
+    },
+    "dw_letter_f_c2": {
+      "textures": "textures/blocks/dw_letter_f_c2"
+    },
+    "dw_letter_f_c3": {
+      "textures": "textures/blocks/dw_letter_f_c3"
+    },
+    "dw_letter_f_c4": {
+      "textures": "textures/blocks/dw_letter_f_c4"
+    },
+    "dw_letter_g_c1": {
+      "textures": "textures/blocks/dw_letter_g_c1"
+    },
+    "dw_letter_g_c2": {
+      "textures": "textures/blocks/dw_letter_g_c2"
+    },
+    "dw_letter_g_c3": {
+      "textures": "textures/blocks/dw_letter_g_c3"
+    },
+    "dw_letter_g_c4": {
+      "textures": "textures/blocks/dw_letter_g_c4"
+    },
+    "dw_letter_h_c1": {
+      "textures": "textures/blocks/dw_letter_h_c1"
+    },
+    "dw_letter_h_c2": {
+      "textures": "textures/blocks/dw_letter_h_c2"
+    },
+    "dw_letter_h_c3": {
+      "textures": "textures/blocks/dw_letter_h_c3"
+    },
+    "dw_letter_h_c4": {
+      "textures": "textures/blocks/dw_letter_h_c4"
+    },
+    "dw_letter_i_c1": {
+      "textures": "textures/blocks/dw_letter_i_c1"
+    },
+    "dw_letter_i_c2": {
+      "textures": "textures/blocks/dw_letter_i_c2"
+    },
+    "dw_letter_i_c3": {
+      "textures": "textures/blocks/dw_letter_i_c3"
+    },
+    "dw_letter_i_c4": {
+      "textures": "textures/blocks/dw_letter_i_c4"
+    },
+    "dw_letter_j_c1": {
+      "textures": "textures/blocks/dw_letter_j_c1"
+    },
+    "dw_letter_j_c2": {
+      "textures": "textures/blocks/dw_letter_j_c2"
+    },
+    "dw_letter_j_c3": {
+      "textures": "textures/blocks/dw_letter_j_c3"
+    },
+    "dw_letter_j_c4": {
+      "textures": "textures/blocks/dw_letter_j_c4"
+    },
+    "dw_letter_k_c1": {
+      "textures": "textures/blocks/dw_letter_k_c1"
+    },
+    "dw_letter_k_c2": {
+      "textures": "textures/blocks/dw_letter_k_c2"
+    },
+    "dw_letter_k_c3": {
+      "textures": "textures/blocks/dw_letter_k_c3"
+    },
+    "dw_letter_k_c4": {
+      "textures": "textures/blocks/dw_letter_k_c4"
+    },
+    "dw_letter_l_c1": {
+      "textures": "textures/blocks/dw_letter_l_c1"
+    },
+    "dw_letter_l_c2": {
+      "textures": "textures/blocks/dw_letter_l_c2"
+    },
+    "dw_letter_l_c3": {
+      "textures": "textures/blocks/dw_letter_l_c3"
+    },
+    "dw_letter_l_c4": {
+      "textures": "textures/blocks/dw_letter_l_c4"
+    },
+    "dw_letter_m_c1": {
+      "textures": "textures/blocks/dw_letter_m_c1"
+    },
+    "dw_letter_m_c2": {
+      "textures": "textures/blocks/dw_letter_m_c2"
+    },
+    "dw_letter_m_c3": {
+      "textures": "textures/blocks/dw_letter_m_c3"
+    },
+    "dw_letter_m_c4": {
+      "textures": "textures/blocks/dw_letter_m_c4"
+    },
+    "dw_letter_n_c1": {
+      "textures": "textures/blocks/dw_letter_n_c1"
+    },
+    "dw_letter_n_c2": {
+      "textures": "textures/blocks/dw_letter_n_c2"
+    },
+    "dw_letter_n_c3": {
+      "textures": "textures/blocks/dw_letter_n_c3"
+    },
+    "dw_letter_n_c4": {
+      "textures": "textures/blocks/dw_letter_n_c4"
+    },
+    "dw_letter_o_c1": {
+      "textures": "textures/blocks/dw_letter_o_c1"
+    },
+    "dw_letter_o_c2": {
+      "textures": "textures/blocks/dw_letter_o_c2"
+    },
+    "dw_letter_o_c3": {
+      "textures": "textures/blocks/dw_letter_o_c3"
+    },
+    "dw_letter_o_c4": {
+      "textures": "textures/blocks/dw_letter_o_c4"
+    },
+    "dw_letter_p_c1": {
+      "textures": "textures/blocks/dw_letter_p_c1"
+    },
+    "dw_letter_p_c2": {
+      "textures": "textures/blocks/dw_letter_p_c2"
+    },
+    "dw_letter_p_c3": {
+      "textures": "textures/blocks/dw_letter_p_c3"
+    },
+    "dw_letter_p_c4": {
+      "textures": "textures/blocks/dw_letter_p_c4"
+    },
+    "dw_letter_q_c1": {
+      "textures": "textures/blocks/dw_letter_q_c1"
+    },
+    "dw_letter_q_c2": {
+      "textures": "textures/blocks/dw_letter_q_c2"
+    },
+    "dw_letter_q_c3": {
+      "textures": "textures/blocks/dw_letter_q_c3"
+    },
+    "dw_letter_q_c4": {
+      "textures": "textures/blocks/dw_letter_q_c4"
+    },
+    "dw_letter_r_c1": {
+      "textures": "textures/blocks/dw_letter_r_c1"
+    },
+    "dw_letter_r_c2": {
+      "textures": "textures/blocks/dw_letter_r_c2"
+    },
+    "dw_letter_r_c3": {
+      "textures": "textures/blocks/dw_letter_r_c3"
+    },
+    "dw_letter_r_c4": {
+      "textures": "textures/blocks/dw_letter_r_c4"
+    },
+    "dw_letter_s_c1": {
+      "textures": "textures/blocks/dw_letter_s_c1"
+    },
+    "dw_letter_s_c2": {
+      "textures": "textures/blocks/dw_letter_s_c2"
+    },
+    "dw_letter_s_c3": {
+      "textures": "textures/blocks/dw_letter_s_c3"
+    },
+    "dw_letter_s_c4": {
+      "textures": "textures/blocks/dw_letter_s_c4"
+    },
+    "dw_letter_t_c1": {
+      "textures": "textures/blocks/dw_letter_t_c1"
+    },
+    "dw_letter_t_c2": {
+      "textures": "textures/blocks/dw_letter_t_c2"
+    },
+    "dw_letter_t_c3": {
+      "textures": "textures/blocks/dw_letter_t_c3"
+    },
+    "dw_letter_t_c4": {
+      "textures": "textures/blocks/dw_letter_t_c4"
+    },
+    "dw_letter_u_c1": {
+      "textures": "textures/blocks/dw_letter_u_c1"
+    },
+    "dw_letter_u_c2": {
+      "textures": "textures/blocks/dw_letter_u_c2"
+    },
+    "dw_letter_u_c3": {
+      "textures": "textures/blocks/dw_letter_u_c3"
+    },
+    "dw_letter_u_c4": {
+      "textures": "textures/blocks/dw_letter_u_c4"
+    },
+    "dw_letter_v_c1": {
+      "textures": "textures/blocks/dw_letter_v_c1"
+    },
+    "dw_letter_v_c2": {
+      "textures": "textures/blocks/dw_letter_v_c2"
+    },
+    "dw_letter_v_c3": {
+      "textures": "textures/blocks/dw_letter_v_c3"
+    },
+    "dw_letter_v_c4": {
+      "textures": "textures/blocks/dw_letter_v_c4"
+    },
+    "dw_letter_w_c1": {
+      "textures": "textures/blocks/dw_letter_w_c1"
+    },
+    "dw_letter_w_c2": {
+      "textures": "textures/blocks/dw_letter_w_c2"
+    },
+    "dw_letter_w_c3": {
+      "textures": "textures/blocks/dw_letter_w_c3"
+    },
+    "dw_letter_w_c4": {
+      "textures": "textures/blocks/dw_letter_w_c4"
+    },
+    "dw_letter_x_c1": {
+      "textures": "textures/blocks/dw_letter_x_c1"
+    },
+    "dw_letter_x_c2": {
+      "textures": "textures/blocks/dw_letter_x_c2"
+    },
+    "dw_letter_x_c3": {
+      "textures": "textures/blocks/dw_letter_x_c3"
+    },
+    "dw_letter_x_c4": {
+      "textures": "textures/blocks/dw_letter_x_c4"
+    },
+    "dw_letter_y_c1": {
+      "textures": "textures/blocks/dw_letter_y_c1"
+    },
+    "dw_letter_y_c2": {
+      "textures": "textures/blocks/dw_letter_y_c2"
+    },
+    "dw_letter_y_c3": {
+      "textures": "textures/blocks/dw_letter_y_c3"
+    },
+    "dw_letter_y_c4": {
+      "textures": "textures/blocks/dw_letter_y_c4"
+    },
+    "dw_letter_z_c1": {
+      "textures": "textures/blocks/dw_letter_z_c1"
+    },
+    "dw_letter_z_c2": {
+      "textures": "textures/blocks/dw_letter_z_c2"
+    },
+    "dw_letter_z_c3": {
+      "textures": "textures/blocks/dw_letter_z_c3"
+    },
+    "dw_letter_z_c4": {
+      "textures": "textures/blocks/dw_letter_z_c4"
+    },
+    "dw_digit_0_c1": {
+      "textures": "textures/blocks/dw_digit_0_c1"
+    },
+    "dw_digit_0_c2": {
+      "textures": "textures/blocks/dw_digit_0_c2"
+    },
+    "dw_digit_0_c3": {
+      "textures": "textures/blocks/dw_digit_0_c3"
+    },
+    "dw_digit_0_c4": {
+      "textures": "textures/blocks/dw_digit_0_c4"
+    },
+    "dw_digit_1_c1": {
+      "textures": "textures/blocks/dw_digit_1_c1"
+    },
+    "dw_digit_1_c2": {
+      "textures": "textures/blocks/dw_digit_1_c2"
+    },
+    "dw_digit_1_c3": {
+      "textures": "textures/blocks/dw_digit_1_c3"
+    },
+    "dw_digit_1_c4": {
+      "textures": "textures/blocks/dw_digit_1_c4"
+    },
+    "dw_digit_2_c1": {
+      "textures": "textures/blocks/dw_digit_2_c1"
+    },
+    "dw_digit_2_c2": {
+      "textures": "textures/blocks/dw_digit_2_c2"
+    },
+    "dw_digit_2_c3": {
+      "textures": "textures/blocks/dw_digit_2_c3"
+    },
+    "dw_digit_2_c4": {
+      "textures": "textures/blocks/dw_digit_2_c4"
+    },
+    "dw_digit_3_c1": {
+      "textures": "textures/blocks/dw_digit_3_c1"
+    },
+    "dw_digit_3_c2": {
+      "textures": "textures/blocks/dw_digit_3_c2"
+    },
+    "dw_digit_3_c3": {
+      "textures": "textures/blocks/dw_digit_3_c3"
+    },
+    "dw_digit_3_c4": {
+      "textures": "textures/blocks/dw_digit_3_c4"
+    },
+    "dw_digit_4_c1": {
+      "textures": "textures/blocks/dw_digit_4_c1"
+    },
+    "dw_digit_4_c2": {
+      "textures": "textures/blocks/dw_digit_4_c2"
+    },
+    "dw_digit_4_c3": {
+      "textures": "textures/blocks/dw_digit_4_c3"
+    },
+    "dw_digit_4_c4": {
+      "textures": "textures/blocks/dw_digit_4_c4"
+    },
+    "dw_digit_5_c1": {
+      "textures": "textures/blocks/dw_digit_5_c1"
+    },
+    "dw_digit_5_c2": {
+      "textures": "textures/blocks/dw_digit_5_c2"
+    },
+    "dw_digit_5_c3": {
+      "textures": "textures/blocks/dw_digit_5_c3"
+    },
+    "dw_digit_5_c4": {
+      "textures": "textures/blocks/dw_digit_5_c4"
+    },
+    "dw_digit_6_c1": {
+      "textures": "textures/blocks/dw_digit_6_c1"
+    },
+    "dw_digit_6_c2": {
+      "textures": "textures/blocks/dw_digit_6_c2"
+    },
+    "dw_digit_6_c3": {
+      "textures": "textures/blocks/dw_digit_6_c3"
+    },
+    "dw_digit_6_c4": {
+      "textures": "textures/blocks/dw_digit_6_c4"
+    },
+    "dw_digit_7_c1": {
+      "textures": "textures/blocks/dw_digit_7_c1"
+    },
+    "dw_digit_7_c2": {
+      "textures": "textures/blocks/dw_digit_7_c2"
+    },
+    "dw_digit_7_c3": {
+      "textures": "textures/blocks/dw_digit_7_c3"
+    },
+    "dw_digit_7_c4": {
+      "textures": "textures/blocks/dw_digit_7_c4"
+    },
+    "dw_digit_8_c1": {
+      "textures": "textures/blocks/dw_digit_8_c1"
+    },
+    "dw_digit_8_c2": {
+      "textures": "textures/blocks/dw_digit_8_c2"
+    },
+    "dw_digit_8_c3": {
+      "textures": "textures/blocks/dw_digit_8_c3"
+    },
+    "dw_digit_8_c4": {
+      "textures": "textures/blocks/dw_digit_8_c4"
+    },
+    "dw_digit_9_c1": {
+      "textures": "textures/blocks/dw_digit_9_c1"
+    },
+    "dw_digit_9_c2": {
+      "textures": "textures/blocks/dw_digit_9_c2"
+    },
+    "dw_digit_9_c3": {
+      "textures": "textures/blocks/dw_digit_9_c3"
+    },
+    "dw_digit_9_c4": {
+      "textures": "textures/blocks/dw_digit_9_c4"
+    },
+    "dw_kana_a": {
+      "textures": "textures/blocks/dw_kana_a"
+    },
+    "dw_kana_a_c1": {
+      "textures": "textures/blocks/dw_kana_a_c1"
+    },
+    "dw_kana_a_c2": {
+      "textures": "textures/blocks/dw_kana_a_c2"
+    },
+    "dw_kana_a_c3": {
+      "textures": "textures/blocks/dw_kana_a_c3"
+    },
+    "dw_kana_a_c4": {
+      "textures": "textures/blocks/dw_kana_a_c4"
+    },
+    "dw_kana_i": {
+      "textures": "textures/blocks/dw_kana_i"
+    },
+    "dw_kana_i_c1": {
+      "textures": "textures/blocks/dw_kana_i_c1"
+    },
+    "dw_kana_i_c2": {
+      "textures": "textures/blocks/dw_kana_i_c2"
+    },
+    "dw_kana_i_c3": {
+      "textures": "textures/blocks/dw_kana_i_c3"
+    },
+    "dw_kana_i_c4": {
+      "textures": "textures/blocks/dw_kana_i_c4"
+    },
+    "dw_kana_u": {
+      "textures": "textures/blocks/dw_kana_u"
+    },
+    "dw_kana_u_c1": {
+      "textures": "textures/blocks/dw_kana_u_c1"
+    },
+    "dw_kana_u_c2": {
+      "textures": "textures/blocks/dw_kana_u_c2"
+    },
+    "dw_kana_u_c3": {
+      "textures": "textures/blocks/dw_kana_u_c3"
+    },
+    "dw_kana_u_c4": {
+      "textures": "textures/blocks/dw_kana_u_c4"
+    },
+    "dw_kana_e": {
+      "textures": "textures/blocks/dw_kana_e"
+    },
+    "dw_kana_e_c1": {
+      "textures": "textures/blocks/dw_kana_e_c1"
+    },
+    "dw_kana_e_c2": {
+      "textures": "textures/blocks/dw_kana_e_c2"
+    },
+    "dw_kana_e_c3": {
+      "textures": "textures/blocks/dw_kana_e_c3"
+    },
+    "dw_kana_e_c4": {
+      "textures": "textures/blocks/dw_kana_e_c4"
+    },
+    "dw_kana_o": {
+      "textures": "textures/blocks/dw_kana_o"
+    },
+    "dw_kana_o_c1": {
+      "textures": "textures/blocks/dw_kana_o_c1"
+    },
+    "dw_kana_o_c2": {
+      "textures": "textures/blocks/dw_kana_o_c2"
+    },
+    "dw_kana_o_c3": {
+      "textures": "textures/blocks/dw_kana_o_c3"
+    },
+    "dw_kana_o_c4": {
+      "textures": "textures/blocks/dw_kana_o_c4"
+    },
+    "dw_kana_ka": {
+      "textures": "textures/blocks/dw_kana_ka"
+    },
+    "dw_kana_ka_c1": {
+      "textures": "textures/blocks/dw_kana_ka_c1"
+    },
+    "dw_kana_ka_c2": {
+      "textures": "textures/blocks/dw_kana_ka_c2"
+    },
+    "dw_kana_ka_c3": {
+      "textures": "textures/blocks/dw_kana_ka_c3"
+    },
+    "dw_kana_ka_c4": {
+      "textures": "textures/blocks/dw_kana_ka_c4"
+    },
+    "dw_kana_ki": {
+      "textures": "textures/blocks/dw_kana_ki"
+    },
+    "dw_kana_ki_c1": {
+      "textures": "textures/blocks/dw_kana_ki_c1"
+    },
+    "dw_kana_ki_c2": {
+      "textures": "textures/blocks/dw_kana_ki_c2"
+    },
+    "dw_kana_ki_c3": {
+      "textures": "textures/blocks/dw_kana_ki_c3"
+    },
+    "dw_kana_ki_c4": {
+      "textures": "textures/blocks/dw_kana_ki_c4"
+    },
+    "dw_kana_ku": {
+      "textures": "textures/blocks/dw_kana_ku"
+    },
+    "dw_kana_ku_c1": {
+      "textures": "textures/blocks/dw_kana_ku_c1"
+    },
+    "dw_kana_ku_c2": {
+      "textures": "textures/blocks/dw_kana_ku_c2"
+    },
+    "dw_kana_ku_c3": {
+      "textures": "textures/blocks/dw_kana_ku_c3"
+    },
+    "dw_kana_ku_c4": {
+      "textures": "textures/blocks/dw_kana_ku_c4"
+    },
+    "dw_kana_ke": {
+      "textures": "textures/blocks/dw_kana_ke"
+    },
+    "dw_kana_ke_c1": {
+      "textures": "textures/blocks/dw_kana_ke_c1"
+    },
+    "dw_kana_ke_c2": {
+      "textures": "textures/blocks/dw_kana_ke_c2"
+    },
+    "dw_kana_ke_c3": {
+      "textures": "textures/blocks/dw_kana_ke_c3"
+    },
+    "dw_kana_ke_c4": {
+      "textures": "textures/blocks/dw_kana_ke_c4"
+    },
+    "dw_kana_ko": {
+      "textures": "textures/blocks/dw_kana_ko"
+    },
+    "dw_kana_ko_c1": {
+      "textures": "textures/blocks/dw_kana_ko_c1"
+    },
+    "dw_kana_ko_c2": {
+      "textures": "textures/blocks/dw_kana_ko_c2"
+    },
+    "dw_kana_ko_c3": {
+      "textures": "textures/blocks/dw_kana_ko_c3"
+    },
+    "dw_kana_ko_c4": {
+      "textures": "textures/blocks/dw_kana_ko_c4"
+    },
+    "dw_kana_sa": {
+      "textures": "textures/blocks/dw_kana_sa"
+    },
+    "dw_kana_sa_c1": {
+      "textures": "textures/blocks/dw_kana_sa_c1"
+    },
+    "dw_kana_sa_c2": {
+      "textures": "textures/blocks/dw_kana_sa_c2"
+    },
+    "dw_kana_sa_c3": {
+      "textures": "textures/blocks/dw_kana_sa_c3"
+    },
+    "dw_kana_sa_c4": {
+      "textures": "textures/blocks/dw_kana_sa_c4"
+    },
+    "dw_kana_shi": {
+      "textures": "textures/blocks/dw_kana_shi"
+    },
+    "dw_kana_shi_c1": {
+      "textures": "textures/blocks/dw_kana_shi_c1"
+    },
+    "dw_kana_shi_c2": {
+      "textures": "textures/blocks/dw_kana_shi_c2"
+    },
+    "dw_kana_shi_c3": {
+      "textures": "textures/blocks/dw_kana_shi_c3"
+    },
+    "dw_kana_shi_c4": {
+      "textures": "textures/blocks/dw_kana_shi_c4"
+    },
+    "dw_kana_su": {
+      "textures": "textures/blocks/dw_kana_su"
+    },
+    "dw_kana_su_c1": {
+      "textures": "textures/blocks/dw_kana_su_c1"
+    },
+    "dw_kana_su_c2": {
+      "textures": "textures/blocks/dw_kana_su_c2"
+    },
+    "dw_kana_su_c3": {
+      "textures": "textures/blocks/dw_kana_su_c3"
+    },
+    "dw_kana_su_c4": {
+      "textures": "textures/blocks/dw_kana_su_c4"
+    },
+    "dw_kana_se": {
+      "textures": "textures/blocks/dw_kana_se"
+    },
+    "dw_kana_se_c1": {
+      "textures": "textures/blocks/dw_kana_se_c1"
+    },
+    "dw_kana_se_c2": {
+      "textures": "textures/blocks/dw_kana_se_c2"
+    },
+    "dw_kana_se_c3": {
+      "textures": "textures/blocks/dw_kana_se_c3"
+    },
+    "dw_kana_se_c4": {
+      "textures": "textures/blocks/dw_kana_se_c4"
+    },
+    "dw_kana_so": {
+      "textures": "textures/blocks/dw_kana_so"
+    },
+    "dw_kana_so_c1": {
+      "textures": "textures/blocks/dw_kana_so_c1"
+    },
+    "dw_kana_so_c2": {
+      "textures": "textures/blocks/dw_kana_so_c2"
+    },
+    "dw_kana_so_c3": {
+      "textures": "textures/blocks/dw_kana_so_c3"
+    },
+    "dw_kana_so_c4": {
+      "textures": "textures/blocks/dw_kana_so_c4"
+    },
+    "dw_kana_ta": {
+      "textures": "textures/blocks/dw_kana_ta"
+    },
+    "dw_kana_ta_c1": {
+      "textures": "textures/blocks/dw_kana_ta_c1"
+    },
+    "dw_kana_ta_c2": {
+      "textures": "textures/blocks/dw_kana_ta_c2"
+    },
+    "dw_kana_ta_c3": {
+      "textures": "textures/blocks/dw_kana_ta_c3"
+    },
+    "dw_kana_ta_c4": {
+      "textures": "textures/blocks/dw_kana_ta_c4"
+    },
+    "dw_kana_chi": {
+      "textures": "textures/blocks/dw_kana_chi"
+    },
+    "dw_kana_chi_c1": {
+      "textures": "textures/blocks/dw_kana_chi_c1"
+    },
+    "dw_kana_chi_c2": {
+      "textures": "textures/blocks/dw_kana_chi_c2"
+    },
+    "dw_kana_chi_c3": {
+      "textures": "textures/blocks/dw_kana_chi_c3"
+    },
+    "dw_kana_chi_c4": {
+      "textures": "textures/blocks/dw_kana_chi_c4"
+    },
+    "dw_kana_tsu": {
+      "textures": "textures/blocks/dw_kana_tsu"
+    },
+    "dw_kana_tsu_c1": {
+      "textures": "textures/blocks/dw_kana_tsu_c1"
+    },
+    "dw_kana_tsu_c2": {
+      "textures": "textures/blocks/dw_kana_tsu_c2"
+    },
+    "dw_kana_tsu_c3": {
+      "textures": "textures/blocks/dw_kana_tsu_c3"
+    },
+    "dw_kana_tsu_c4": {
+      "textures": "textures/blocks/dw_kana_tsu_c4"
+    },
+    "dw_kana_te": {
+      "textures": "textures/blocks/dw_kana_te"
+    },
+    "dw_kana_te_c1": {
+      "textures": "textures/blocks/dw_kana_te_c1"
+    },
+    "dw_kana_te_c2": {
+      "textures": "textures/blocks/dw_kana_te_c2"
+    },
+    "dw_kana_te_c3": {
+      "textures": "textures/blocks/dw_kana_te_c3"
+    },
+    "dw_kana_te_c4": {
+      "textures": "textures/blocks/dw_kana_te_c4"
+    },
+    "dw_kana_to": {
+      "textures": "textures/blocks/dw_kana_to"
+    },
+    "dw_kana_to_c1": {
+      "textures": "textures/blocks/dw_kana_to_c1"
+    },
+    "dw_kana_to_c2": {
+      "textures": "textures/blocks/dw_kana_to_c2"
+    },
+    "dw_kana_to_c3": {
+      "textures": "textures/blocks/dw_kana_to_c3"
+    },
+    "dw_kana_to_c4": {
+      "textures": "textures/blocks/dw_kana_to_c4"
+    },
+    "dw_kana_na": {
+      "textures": "textures/blocks/dw_kana_na"
+    },
+    "dw_kana_na_c1": {
+      "textures": "textures/blocks/dw_kana_na_c1"
+    },
+    "dw_kana_na_c2": {
+      "textures": "textures/blocks/dw_kana_na_c2"
+    },
+    "dw_kana_na_c3": {
+      "textures": "textures/blocks/dw_kana_na_c3"
+    },
+    "dw_kana_na_c4": {
+      "textures": "textures/blocks/dw_kana_na_c4"
+    },
+    "dw_kana_ni": {
+      "textures": "textures/blocks/dw_kana_ni"
+    },
+    "dw_kana_ni_c1": {
+      "textures": "textures/blocks/dw_kana_ni_c1"
+    },
+    "dw_kana_ni_c2": {
+      "textures": "textures/blocks/dw_kana_ni_c2"
+    },
+    "dw_kana_ni_c3": {
+      "textures": "textures/blocks/dw_kana_ni_c3"
+    },
+    "dw_kana_ni_c4": {
+      "textures": "textures/blocks/dw_kana_ni_c4"
+    },
+    "dw_kana_nu": {
+      "textures": "textures/blocks/dw_kana_nu"
+    },
+    "dw_kana_nu_c1": {
+      "textures": "textures/blocks/dw_kana_nu_c1"
+    },
+    "dw_kana_nu_c2": {
+      "textures": "textures/blocks/dw_kana_nu_c2"
+    },
+    "dw_kana_nu_c3": {
+      "textures": "textures/blocks/dw_kana_nu_c3"
+    },
+    "dw_kana_nu_c4": {
+      "textures": "textures/blocks/dw_kana_nu_c4"
+    },
+    "dw_kana_ne": {
+      "textures": "textures/blocks/dw_kana_ne"
+    },
+    "dw_kana_ne_c1": {
+      "textures": "textures/blocks/dw_kana_ne_c1"
+    },
+    "dw_kana_ne_c2": {
+      "textures": "textures/blocks/dw_kana_ne_c2"
+    },
+    "dw_kana_ne_c3": {
+      "textures": "textures/blocks/dw_kana_ne_c3"
+    },
+    "dw_kana_ne_c4": {
+      "textures": "textures/blocks/dw_kana_ne_c4"
+    },
+    "dw_kana_no": {
+      "textures": "textures/blocks/dw_kana_no"
+    },
+    "dw_kana_no_c1": {
+      "textures": "textures/blocks/dw_kana_no_c1"
+    },
+    "dw_kana_no_c2": {
+      "textures": "textures/blocks/dw_kana_no_c2"
+    },
+    "dw_kana_no_c3": {
+      "textures": "textures/blocks/dw_kana_no_c3"
+    },
+    "dw_kana_no_c4": {
+      "textures": "textures/blocks/dw_kana_no_c4"
+    },
+    "dw_kana_ha": {
+      "textures": "textures/blocks/dw_kana_ha"
+    },
+    "dw_kana_ha_c1": {
+      "textures": "textures/blocks/dw_kana_ha_c1"
+    },
+    "dw_kana_ha_c2": {
+      "textures": "textures/blocks/dw_kana_ha_c2"
+    },
+    "dw_kana_ha_c3": {
+      "textures": "textures/blocks/dw_kana_ha_c3"
+    },
+    "dw_kana_ha_c4": {
+      "textures": "textures/blocks/dw_kana_ha_c4"
+    },
+    "dw_kana_hi": {
+      "textures": "textures/blocks/dw_kana_hi"
+    },
+    "dw_kana_hi_c1": {
+      "textures": "textures/blocks/dw_kana_hi_c1"
+    },
+    "dw_kana_hi_c2": {
+      "textures": "textures/blocks/dw_kana_hi_c2"
+    },
+    "dw_kana_hi_c3": {
+      "textures": "textures/blocks/dw_kana_hi_c3"
+    },
+    "dw_kana_hi_c4": {
+      "textures": "textures/blocks/dw_kana_hi_c4"
+    },
+    "dw_kana_fu": {
+      "textures": "textures/blocks/dw_kana_fu"
+    },
+    "dw_kana_fu_c1": {
+      "textures": "textures/blocks/dw_kana_fu_c1"
+    },
+    "dw_kana_fu_c2": {
+      "textures": "textures/blocks/dw_kana_fu_c2"
+    },
+    "dw_kana_fu_c3": {
+      "textures": "textures/blocks/dw_kana_fu_c3"
+    },
+    "dw_kana_fu_c4": {
+      "textures": "textures/blocks/dw_kana_fu_c4"
+    },
+    "dw_kana_he": {
+      "textures": "textures/blocks/dw_kana_he"
+    },
+    "dw_kana_he_c1": {
+      "textures": "textures/blocks/dw_kana_he_c1"
+    },
+    "dw_kana_he_c2": {
+      "textures": "textures/blocks/dw_kana_he_c2"
+    },
+    "dw_kana_he_c3": {
+      "textures": "textures/blocks/dw_kana_he_c3"
+    },
+    "dw_kana_he_c4": {
+      "textures": "textures/blocks/dw_kana_he_c4"
+    },
+    "dw_kana_ho": {
+      "textures": "textures/blocks/dw_kana_ho"
+    },
+    "dw_kana_ho_c1": {
+      "textures": "textures/blocks/dw_kana_ho_c1"
+    },
+    "dw_kana_ho_c2": {
+      "textures": "textures/blocks/dw_kana_ho_c2"
+    },
+    "dw_kana_ho_c3": {
+      "textures": "textures/blocks/dw_kana_ho_c3"
+    },
+    "dw_kana_ho_c4": {
+      "textures": "textures/blocks/dw_kana_ho_c4"
+    },
+    "dw_kana_ma": {
+      "textures": "textures/blocks/dw_kana_ma"
+    },
+    "dw_kana_ma_c1": {
+      "textures": "textures/blocks/dw_kana_ma_c1"
+    },
+    "dw_kana_ma_c2": {
+      "textures": "textures/blocks/dw_kana_ma_c2"
+    },
+    "dw_kana_ma_c3": {
+      "textures": "textures/blocks/dw_kana_ma_c3"
+    },
+    "dw_kana_ma_c4": {
+      "textures": "textures/blocks/dw_kana_ma_c4"
+    },
+    "dw_kana_mi": {
+      "textures": "textures/blocks/dw_kana_mi"
+    },
+    "dw_kana_mi_c1": {
+      "textures": "textures/blocks/dw_kana_mi_c1"
+    },
+    "dw_kana_mi_c2": {
+      "textures": "textures/blocks/dw_kana_mi_c2"
+    },
+    "dw_kana_mi_c3": {
+      "textures": "textures/blocks/dw_kana_mi_c3"
+    },
+    "dw_kana_mi_c4": {
+      "textures": "textures/blocks/dw_kana_mi_c4"
+    },
+    "dw_kana_mu": {
+      "textures": "textures/blocks/dw_kana_mu"
+    },
+    "dw_kana_mu_c1": {
+      "textures": "textures/blocks/dw_kana_mu_c1"
+    },
+    "dw_kana_mu_c2": {
+      "textures": "textures/blocks/dw_kana_mu_c2"
+    },
+    "dw_kana_mu_c3": {
+      "textures": "textures/blocks/dw_kana_mu_c3"
+    },
+    "dw_kana_mu_c4": {
+      "textures": "textures/blocks/dw_kana_mu_c4"
+    },
+    "dw_kana_me": {
+      "textures": "textures/blocks/dw_kana_me"
+    },
+    "dw_kana_me_c1": {
+      "textures": "textures/blocks/dw_kana_me_c1"
+    },
+    "dw_kana_me_c2": {
+      "textures": "textures/blocks/dw_kana_me_c2"
+    },
+    "dw_kana_me_c3": {
+      "textures": "textures/blocks/dw_kana_me_c3"
+    },
+    "dw_kana_me_c4": {
+      "textures": "textures/blocks/dw_kana_me_c4"
+    },
+    "dw_kana_mo": {
+      "textures": "textures/blocks/dw_kana_mo"
+    },
+    "dw_kana_mo_c1": {
+      "textures": "textures/blocks/dw_kana_mo_c1"
+    },
+    "dw_kana_mo_c2": {
+      "textures": "textures/blocks/dw_kana_mo_c2"
+    },
+    "dw_kana_mo_c3": {
+      "textures": "textures/blocks/dw_kana_mo_c3"
+    },
+    "dw_kana_mo_c4": {
+      "textures": "textures/blocks/dw_kana_mo_c4"
+    },
+    "dw_kana_ya": {
+      "textures": "textures/blocks/dw_kana_ya"
+    },
+    "dw_kana_ya_c1": {
+      "textures": "textures/blocks/dw_kana_ya_c1"
+    },
+    "dw_kana_ya_c2": {
+      "textures": "textures/blocks/dw_kana_ya_c2"
+    },
+    "dw_kana_ya_c3": {
+      "textures": "textures/blocks/dw_kana_ya_c3"
+    },
+    "dw_kana_ya_c4": {
+      "textures": "textures/blocks/dw_kana_ya_c4"
+    },
+    "dw_kana_yu": {
+      "textures": "textures/blocks/dw_kana_yu"
+    },
+    "dw_kana_yu_c1": {
+      "textures": "textures/blocks/dw_kana_yu_c1"
+    },
+    "dw_kana_yu_c2": {
+      "textures": "textures/blocks/dw_kana_yu_c2"
+    },
+    "dw_kana_yu_c3": {
+      "textures": "textures/blocks/dw_kana_yu_c3"
+    },
+    "dw_kana_yu_c4": {
+      "textures": "textures/blocks/dw_kana_yu_c4"
+    },
+    "dw_kana_yo": {
+      "textures": "textures/blocks/dw_kana_yo"
+    },
+    "dw_kana_yo_c1": {
+      "textures": "textures/blocks/dw_kana_yo_c1"
+    },
+    "dw_kana_yo_c2": {
+      "textures": "textures/blocks/dw_kana_yo_c2"
+    },
+    "dw_kana_yo_c3": {
+      "textures": "textures/blocks/dw_kana_yo_c3"
+    },
+    "dw_kana_yo_c4": {
+      "textures": "textures/blocks/dw_kana_yo_c4"
+    },
+    "dw_kana_ra": {
+      "textures": "textures/blocks/dw_kana_ra"
+    },
+    "dw_kana_ra_c1": {
+      "textures": "textures/blocks/dw_kana_ra_c1"
+    },
+    "dw_kana_ra_c2": {
+      "textures": "textures/blocks/dw_kana_ra_c2"
+    },
+    "dw_kana_ra_c3": {
+      "textures": "textures/blocks/dw_kana_ra_c3"
+    },
+    "dw_kana_ra_c4": {
+      "textures": "textures/blocks/dw_kana_ra_c4"
+    },
+    "dw_kana_ri": {
+      "textures": "textures/blocks/dw_kana_ri"
+    },
+    "dw_kana_ri_c1": {
+      "textures": "textures/blocks/dw_kana_ri_c1"
+    },
+    "dw_kana_ri_c2": {
+      "textures": "textures/blocks/dw_kana_ri_c2"
+    },
+    "dw_kana_ri_c3": {
+      "textures": "textures/blocks/dw_kana_ri_c3"
+    },
+    "dw_kana_ri_c4": {
+      "textures": "textures/blocks/dw_kana_ri_c4"
+    },
+    "dw_kana_ru": {
+      "textures": "textures/blocks/dw_kana_ru"
+    },
+    "dw_kana_ru_c1": {
+      "textures": "textures/blocks/dw_kana_ru_c1"
+    },
+    "dw_kana_ru_c2": {
+      "textures": "textures/blocks/dw_kana_ru_c2"
+    },
+    "dw_kana_ru_c3": {
+      "textures": "textures/blocks/dw_kana_ru_c3"
+    },
+    "dw_kana_ru_c4": {
+      "textures": "textures/blocks/dw_kana_ru_c4"
+    },
+    "dw_kana_re": {
+      "textures": "textures/blocks/dw_kana_re"
+    },
+    "dw_kana_re_c1": {
+      "textures": "textures/blocks/dw_kana_re_c1"
+    },
+    "dw_kana_re_c2": {
+      "textures": "textures/blocks/dw_kana_re_c2"
+    },
+    "dw_kana_re_c3": {
+      "textures": "textures/blocks/dw_kana_re_c3"
+    },
+    "dw_kana_re_c4": {
+      "textures": "textures/blocks/dw_kana_re_c4"
+    },
+    "dw_kana_ro": {
+      "textures": "textures/blocks/dw_kana_ro"
+    },
+    "dw_kana_ro_c1": {
+      "textures": "textures/blocks/dw_kana_ro_c1"
+    },
+    "dw_kana_ro_c2": {
+      "textures": "textures/blocks/dw_kana_ro_c2"
+    },
+    "dw_kana_ro_c3": {
+      "textures": "textures/blocks/dw_kana_ro_c3"
+    },
+    "dw_kana_ro_c4": {
+      "textures": "textures/blocks/dw_kana_ro_c4"
+    },
+    "dw_kana_wa": {
+      "textures": "textures/blocks/dw_kana_wa"
+    },
+    "dw_kana_wa_c1": {
+      "textures": "textures/blocks/dw_kana_wa_c1"
+    },
+    "dw_kana_wa_c2": {
+      "textures": "textures/blocks/dw_kana_wa_c2"
+    },
+    "dw_kana_wa_c3": {
+      "textures": "textures/blocks/dw_kana_wa_c3"
+    },
+    "dw_kana_wa_c4": {
+      "textures": "textures/blocks/dw_kana_wa_c4"
+    },
+    "dw_kana_wo": {
+      "textures": "textures/blocks/dw_kana_wo"
+    },
+    "dw_kana_wo_c1": {
+      "textures": "textures/blocks/dw_kana_wo_c1"
+    },
+    "dw_kana_wo_c2": {
+      "textures": "textures/blocks/dw_kana_wo_c2"
+    },
+    "dw_kana_wo_c3": {
+      "textures": "textures/blocks/dw_kana_wo_c3"
+    },
+    "dw_kana_wo_c4": {
+      "textures": "textures/blocks/dw_kana_wo_c4"
+    },
+    "dw_kana_n": {
+      "textures": "textures/blocks/dw_kana_n"
+    },
+    "dw_kana_n_c1": {
+      "textures": "textures/blocks/dw_kana_n_c1"
+    },
+    "dw_kana_n_c2": {
+      "textures": "textures/blocks/dw_kana_n_c2"
+    },
+    "dw_kana_n_c3": {
+      "textures": "textures/blocks/dw_kana_n_c3"
+    },
+    "dw_kana_n_c4": {
+      "textures": "textures/blocks/dw_kana_n_c4"
+    },
+    "dw_kana_ga": {
+      "textures": "textures/blocks/dw_kana_ga"
+    },
+    "dw_kana_ga_c1": {
+      "textures": "textures/blocks/dw_kana_ga_c1"
+    },
+    "dw_kana_ga_c2": {
+      "textures": "textures/blocks/dw_kana_ga_c2"
+    },
+    "dw_kana_ga_c3": {
+      "textures": "textures/blocks/dw_kana_ga_c3"
+    },
+    "dw_kana_ga_c4": {
+      "textures": "textures/blocks/dw_kana_ga_c4"
+    },
+    "dw_kana_gi": {
+      "textures": "textures/blocks/dw_kana_gi"
+    },
+    "dw_kana_gi_c1": {
+      "textures": "textures/blocks/dw_kana_gi_c1"
+    },
+    "dw_kana_gi_c2": {
+      "textures": "textures/blocks/dw_kana_gi_c2"
+    },
+    "dw_kana_gi_c3": {
+      "textures": "textures/blocks/dw_kana_gi_c3"
+    },
+    "dw_kana_gi_c4": {
+      "textures": "textures/blocks/dw_kana_gi_c4"
+    },
+    "dw_kana_gu": {
+      "textures": "textures/blocks/dw_kana_gu"
+    },
+    "dw_kana_gu_c1": {
+      "textures": "textures/blocks/dw_kana_gu_c1"
+    },
+    "dw_kana_gu_c2": {
+      "textures": "textures/blocks/dw_kana_gu_c2"
+    },
+    "dw_kana_gu_c3": {
+      "textures": "textures/blocks/dw_kana_gu_c3"
+    },
+    "dw_kana_gu_c4": {
+      "textures": "textures/blocks/dw_kana_gu_c4"
+    },
+    "dw_kana_ge": {
+      "textures": "textures/blocks/dw_kana_ge"
+    },
+    "dw_kana_ge_c1": {
+      "textures": "textures/blocks/dw_kana_ge_c1"
+    },
+    "dw_kana_ge_c2": {
+      "textures": "textures/blocks/dw_kana_ge_c2"
+    },
+    "dw_kana_ge_c3": {
+      "textures": "textures/blocks/dw_kana_ge_c3"
+    },
+    "dw_kana_ge_c4": {
+      "textures": "textures/blocks/dw_kana_ge_c4"
+    },
+    "dw_kana_go": {
+      "textures": "textures/blocks/dw_kana_go"
+    },
+    "dw_kana_go_c1": {
+      "textures": "textures/blocks/dw_kana_go_c1"
+    },
+    "dw_kana_go_c2": {
+      "textures": "textures/blocks/dw_kana_go_c2"
+    },
+    "dw_kana_go_c3": {
+      "textures": "textures/blocks/dw_kana_go_c3"
+    },
+    "dw_kana_go_c4": {
+      "textures": "textures/blocks/dw_kana_go_c4"
+    },
+    "dw_kana_za": {
+      "textures": "textures/blocks/dw_kana_za"
+    },
+    "dw_kana_za_c1": {
+      "textures": "textures/blocks/dw_kana_za_c1"
+    },
+    "dw_kana_za_c2": {
+      "textures": "textures/blocks/dw_kana_za_c2"
+    },
+    "dw_kana_za_c3": {
+      "textures": "textures/blocks/dw_kana_za_c3"
+    },
+    "dw_kana_za_c4": {
+      "textures": "textures/blocks/dw_kana_za_c4"
+    },
+    "dw_kana_ji": {
+      "textures": "textures/blocks/dw_kana_ji"
+    },
+    "dw_kana_ji_c1": {
+      "textures": "textures/blocks/dw_kana_ji_c1"
+    },
+    "dw_kana_ji_c2": {
+      "textures": "textures/blocks/dw_kana_ji_c2"
+    },
+    "dw_kana_ji_c3": {
+      "textures": "textures/blocks/dw_kana_ji_c3"
+    },
+    "dw_kana_ji_c4": {
+      "textures": "textures/blocks/dw_kana_ji_c4"
+    },
+    "dw_kana_zu": {
+      "textures": "textures/blocks/dw_kana_zu"
+    },
+    "dw_kana_zu_c1": {
+      "textures": "textures/blocks/dw_kana_zu_c1"
+    },
+    "dw_kana_zu_c2": {
+      "textures": "textures/blocks/dw_kana_zu_c2"
+    },
+    "dw_kana_zu_c3": {
+      "textures": "textures/blocks/dw_kana_zu_c3"
+    },
+    "dw_kana_zu_c4": {
+      "textures": "textures/blocks/dw_kana_zu_c4"
+    },
+    "dw_kana_ze": {
+      "textures": "textures/blocks/dw_kana_ze"
+    },
+    "dw_kana_ze_c1": {
+      "textures": "textures/blocks/dw_kana_ze_c1"
+    },
+    "dw_kana_ze_c2": {
+      "textures": "textures/blocks/dw_kana_ze_c2"
+    },
+    "dw_kana_ze_c3": {
+      "textures": "textures/blocks/dw_kana_ze_c3"
+    },
+    "dw_kana_ze_c4": {
+      "textures": "textures/blocks/dw_kana_ze_c4"
+    },
+    "dw_kana_zo": {
+      "textures": "textures/blocks/dw_kana_zo"
+    },
+    "dw_kana_zo_c1": {
+      "textures": "textures/blocks/dw_kana_zo_c1"
+    },
+    "dw_kana_zo_c2": {
+      "textures": "textures/blocks/dw_kana_zo_c2"
+    },
+    "dw_kana_zo_c3": {
+      "textures": "textures/blocks/dw_kana_zo_c3"
+    },
+    "dw_kana_zo_c4": {
+      "textures": "textures/blocks/dw_kana_zo_c4"
+    },
+    "dw_kana_da": {
+      "textures": "textures/blocks/dw_kana_da"
+    },
+    "dw_kana_da_c1": {
+      "textures": "textures/blocks/dw_kana_da_c1"
+    },
+    "dw_kana_da_c2": {
+      "textures": "textures/blocks/dw_kana_da_c2"
+    },
+    "dw_kana_da_c3": {
+      "textures": "textures/blocks/dw_kana_da_c3"
+    },
+    "dw_kana_da_c4": {
+      "textures": "textures/blocks/dw_kana_da_c4"
+    },
+    "dw_kana_di": {
+      "textures": "textures/blocks/dw_kana_di"
+    },
+    "dw_kana_di_c1": {
+      "textures": "textures/blocks/dw_kana_di_c1"
+    },
+    "dw_kana_di_c2": {
+      "textures": "textures/blocks/dw_kana_di_c2"
+    },
+    "dw_kana_di_c3": {
+      "textures": "textures/blocks/dw_kana_di_c3"
+    },
+    "dw_kana_di_c4": {
+      "textures": "textures/blocks/dw_kana_di_c4"
+    },
+    "dw_kana_du": {
+      "textures": "textures/blocks/dw_kana_du"
+    },
+    "dw_kana_du_c1": {
+      "textures": "textures/blocks/dw_kana_du_c1"
+    },
+    "dw_kana_du_c2": {
+      "textures": "textures/blocks/dw_kana_du_c2"
+    },
+    "dw_kana_du_c3": {
+      "textures": "textures/blocks/dw_kana_du_c3"
+    },
+    "dw_kana_du_c4": {
+      "textures": "textures/blocks/dw_kana_du_c4"
+    },
+    "dw_kana_de": {
+      "textures": "textures/blocks/dw_kana_de"
+    },
+    "dw_kana_de_c1": {
+      "textures": "textures/blocks/dw_kana_de_c1"
+    },
+    "dw_kana_de_c2": {
+      "textures": "textures/blocks/dw_kana_de_c2"
+    },
+    "dw_kana_de_c3": {
+      "textures": "textures/blocks/dw_kana_de_c3"
+    },
+    "dw_kana_de_c4": {
+      "textures": "textures/blocks/dw_kana_de_c4"
+    },
+    "dw_kana_do": {
+      "textures": "textures/blocks/dw_kana_do"
+    },
+    "dw_kana_do_c1": {
+      "textures": "textures/blocks/dw_kana_do_c1"
+    },
+    "dw_kana_do_c2": {
+      "textures": "textures/blocks/dw_kana_do_c2"
+    },
+    "dw_kana_do_c3": {
+      "textures": "textures/blocks/dw_kana_do_c3"
+    },
+    "dw_kana_do_c4": {
+      "textures": "textures/blocks/dw_kana_do_c4"
+    },
+    "dw_kana_ba": {
+      "textures": "textures/blocks/dw_kana_ba"
+    },
+    "dw_kana_ba_c1": {
+      "textures": "textures/blocks/dw_kana_ba_c1"
+    },
+    "dw_kana_ba_c2": {
+      "textures": "textures/blocks/dw_kana_ba_c2"
+    },
+    "dw_kana_ba_c3": {
+      "textures": "textures/blocks/dw_kana_ba_c3"
+    },
+    "dw_kana_ba_c4": {
+      "textures": "textures/blocks/dw_kana_ba_c4"
+    },
+    "dw_kana_bi": {
+      "textures": "textures/blocks/dw_kana_bi"
+    },
+    "dw_kana_bi_c1": {
+      "textures": "textures/blocks/dw_kana_bi_c1"
+    },
+    "dw_kana_bi_c2": {
+      "textures": "textures/blocks/dw_kana_bi_c2"
+    },
+    "dw_kana_bi_c3": {
+      "textures": "textures/blocks/dw_kana_bi_c3"
+    },
+    "dw_kana_bi_c4": {
+      "textures": "textures/blocks/dw_kana_bi_c4"
+    },
+    "dw_kana_bu": {
+      "textures": "textures/blocks/dw_kana_bu"
+    },
+    "dw_kana_bu_c1": {
+      "textures": "textures/blocks/dw_kana_bu_c1"
+    },
+    "dw_kana_bu_c2": {
+      "textures": "textures/blocks/dw_kana_bu_c2"
+    },
+    "dw_kana_bu_c3": {
+      "textures": "textures/blocks/dw_kana_bu_c3"
+    },
+    "dw_kana_bu_c4": {
+      "textures": "textures/blocks/dw_kana_bu_c4"
+    },
+    "dw_kana_be": {
+      "textures": "textures/blocks/dw_kana_be"
+    },
+    "dw_kana_be_c1": {
+      "textures": "textures/blocks/dw_kana_be_c1"
+    },
+    "dw_kana_be_c2": {
+      "textures": "textures/blocks/dw_kana_be_c2"
+    },
+    "dw_kana_be_c3": {
+      "textures": "textures/blocks/dw_kana_be_c3"
+    },
+    "dw_kana_be_c4": {
+      "textures": "textures/blocks/dw_kana_be_c4"
+    },
+    "dw_kana_bo": {
+      "textures": "textures/blocks/dw_kana_bo"
+    },
+    "dw_kana_bo_c1": {
+      "textures": "textures/blocks/dw_kana_bo_c1"
+    },
+    "dw_kana_bo_c2": {
+      "textures": "textures/blocks/dw_kana_bo_c2"
+    },
+    "dw_kana_bo_c3": {
+      "textures": "textures/blocks/dw_kana_bo_c3"
+    },
+    "dw_kana_bo_c4": {
+      "textures": "textures/blocks/dw_kana_bo_c4"
+    },
+    "dw_kana_pa": {
+      "textures": "textures/blocks/dw_kana_pa"
+    },
+    "dw_kana_pa_c1": {
+      "textures": "textures/blocks/dw_kana_pa_c1"
+    },
+    "dw_kana_pa_c2": {
+      "textures": "textures/blocks/dw_kana_pa_c2"
+    },
+    "dw_kana_pa_c3": {
+      "textures": "textures/blocks/dw_kana_pa_c3"
+    },
+    "dw_kana_pa_c4": {
+      "textures": "textures/blocks/dw_kana_pa_c4"
+    },
+    "dw_kana_pi": {
+      "textures": "textures/blocks/dw_kana_pi"
+    },
+    "dw_kana_pi_c1": {
+      "textures": "textures/blocks/dw_kana_pi_c1"
+    },
+    "dw_kana_pi_c2": {
+      "textures": "textures/blocks/dw_kana_pi_c2"
+    },
+    "dw_kana_pi_c3": {
+      "textures": "textures/blocks/dw_kana_pi_c3"
+    },
+    "dw_kana_pi_c4": {
+      "textures": "textures/blocks/dw_kana_pi_c4"
+    },
+    "dw_kana_pu": {
+      "textures": "textures/blocks/dw_kana_pu"
+    },
+    "dw_kana_pu_c1": {
+      "textures": "textures/blocks/dw_kana_pu_c1"
+    },
+    "dw_kana_pu_c2": {
+      "textures": "textures/blocks/dw_kana_pu_c2"
+    },
+    "dw_kana_pu_c3": {
+      "textures": "textures/blocks/dw_kana_pu_c3"
+    },
+    "dw_kana_pu_c4": {
+      "textures": "textures/blocks/dw_kana_pu_c4"
+    },
+    "dw_kana_pe": {
+      "textures": "textures/blocks/dw_kana_pe"
+    },
+    "dw_kana_pe_c1": {
+      "textures": "textures/blocks/dw_kana_pe_c1"
+    },
+    "dw_kana_pe_c2": {
+      "textures": "textures/blocks/dw_kana_pe_c2"
+    },
+    "dw_kana_pe_c3": {
+      "textures": "textures/blocks/dw_kana_pe_c3"
+    },
+    "dw_kana_pe_c4": {
+      "textures": "textures/blocks/dw_kana_pe_c4"
+    },
+    "dw_kana_po": {
+      "textures": "textures/blocks/dw_kana_po"
+    },
+    "dw_kana_po_c1": {
+      "textures": "textures/blocks/dw_kana_po_c1"
+    },
+    "dw_kana_po_c2": {
+      "textures": "textures/blocks/dw_kana_po_c2"
+    },
+    "dw_kana_po_c3": {
+      "textures": "textures/blocks/dw_kana_po_c3"
+    },
+    "dw_kana_po_c4": {
+      "textures": "textures/blocks/dw_kana_po_c4"
+    },
+    "dw_kana_small_a": {
+      "textures": "textures/blocks/dw_kana_small_a"
+    },
+    "dw_kana_small_a_c1": {
+      "textures": "textures/blocks/dw_kana_small_a_c1"
+    },
+    "dw_kana_small_a_c2": {
+      "textures": "textures/blocks/dw_kana_small_a_c2"
+    },
+    "dw_kana_small_a_c3": {
+      "textures": "textures/blocks/dw_kana_small_a_c3"
+    },
+    "dw_kana_small_a_c4": {
+      "textures": "textures/blocks/dw_kana_small_a_c4"
+    },
+    "dw_kana_small_i": {
+      "textures": "textures/blocks/dw_kana_small_i"
+    },
+    "dw_kana_small_i_c1": {
+      "textures": "textures/blocks/dw_kana_small_i_c1"
+    },
+    "dw_kana_small_i_c2": {
+      "textures": "textures/blocks/dw_kana_small_i_c2"
+    },
+    "dw_kana_small_i_c3": {
+      "textures": "textures/blocks/dw_kana_small_i_c3"
+    },
+    "dw_kana_small_i_c4": {
+      "textures": "textures/blocks/dw_kana_small_i_c4"
+    },
+    "dw_kana_small_u": {
+      "textures": "textures/blocks/dw_kana_small_u"
+    },
+    "dw_kana_small_u_c1": {
+      "textures": "textures/blocks/dw_kana_small_u_c1"
+    },
+    "dw_kana_small_u_c2": {
+      "textures": "textures/blocks/dw_kana_small_u_c2"
+    },
+    "dw_kana_small_u_c3": {
+      "textures": "textures/blocks/dw_kana_small_u_c3"
+    },
+    "dw_kana_small_u_c4": {
+      "textures": "textures/blocks/dw_kana_small_u_c4"
+    },
+    "dw_kana_small_e": {
+      "textures": "textures/blocks/dw_kana_small_e"
+    },
+    "dw_kana_small_e_c1": {
+      "textures": "textures/blocks/dw_kana_small_e_c1"
+    },
+    "dw_kana_small_e_c2": {
+      "textures": "textures/blocks/dw_kana_small_e_c2"
+    },
+    "dw_kana_small_e_c3": {
+      "textures": "textures/blocks/dw_kana_small_e_c3"
+    },
+    "dw_kana_small_e_c4": {
+      "textures": "textures/blocks/dw_kana_small_e_c4"
+    },
+    "dw_kana_small_o": {
+      "textures": "textures/blocks/dw_kana_small_o"
+    },
+    "dw_kana_small_o_c1": {
+      "textures": "textures/blocks/dw_kana_small_o_c1"
+    },
+    "dw_kana_small_o_c2": {
+      "textures": "textures/blocks/dw_kana_small_o_c2"
+    },
+    "dw_kana_small_o_c3": {
+      "textures": "textures/blocks/dw_kana_small_o_c3"
+    },
+    "dw_kana_small_o_c4": {
+      "textures": "textures/blocks/dw_kana_small_o_c4"
+    },
+    "dw_kana_small_ya": {
+      "textures": "textures/blocks/dw_kana_small_ya"
+    },
+    "dw_kana_small_ya_c1": {
+      "textures": "textures/blocks/dw_kana_small_ya_c1"
+    },
+    "dw_kana_small_ya_c2": {
+      "textures": "textures/blocks/dw_kana_small_ya_c2"
+    },
+    "dw_kana_small_ya_c3": {
+      "textures": "textures/blocks/dw_kana_small_ya_c3"
+    },
+    "dw_kana_small_ya_c4": {
+      "textures": "textures/blocks/dw_kana_small_ya_c4"
+    },
+    "dw_kana_small_yu": {
+      "textures": "textures/blocks/dw_kana_small_yu"
+    },
+    "dw_kana_small_yu_c1": {
+      "textures": "textures/blocks/dw_kana_small_yu_c1"
+    },
+    "dw_kana_small_yu_c2": {
+      "textures": "textures/blocks/dw_kana_small_yu_c2"
+    },
+    "dw_kana_small_yu_c3": {
+      "textures": "textures/blocks/dw_kana_small_yu_c3"
+    },
+    "dw_kana_small_yu_c4": {
+      "textures": "textures/blocks/dw_kana_small_yu_c4"
+    },
+    "dw_kana_small_yo": {
+      "textures": "textures/blocks/dw_kana_small_yo"
+    },
+    "dw_kana_small_yo_c1": {
+      "textures": "textures/blocks/dw_kana_small_yo_c1"
+    },
+    "dw_kana_small_yo_c2": {
+      "textures": "textures/blocks/dw_kana_small_yo_c2"
+    },
+    "dw_kana_small_yo_c3": {
+      "textures": "textures/blocks/dw_kana_small_yo_c3"
+    },
+    "dw_kana_small_yo_c4": {
+      "textures": "textures/blocks/dw_kana_small_yo_c4"
+    },
+    "dw_kana_small_tsu": {
+      "textures": "textures/blocks/dw_kana_small_tsu"
+    },
+    "dw_kana_small_tsu_c1": {
+      "textures": "textures/blocks/dw_kana_small_tsu_c1"
+    },
+    "dw_kana_small_tsu_c2": {
+      "textures": "textures/blocks/dw_kana_small_tsu_c2"
+    },
+    "dw_kana_small_tsu_c3": {
+      "textures": "textures/blocks/dw_kana_small_tsu_c3"
+    },
+    "dw_kana_small_tsu_c4": {
+      "textures": "textures/blocks/dw_kana_small_tsu_c4"
+    },
+    "dw_kana_chouon": {
+      "textures": "textures/blocks/dw_kana_chouon"
+    },
+    "dw_kana_chouon_c1": {
+      "textures": "textures/blocks/dw_kana_chouon_c1"
+    },
+    "dw_kana_chouon_c2": {
+      "textures": "textures/blocks/dw_kana_chouon_c2"
+    },
+    "dw_kana_chouon_c3": {
+      "textures": "textures/blocks/dw_kana_chouon_c3"
+    },
+    "dw_kana_chouon_c4": {
+      "textures": "textures/blocks/dw_kana_chouon_c4"
+    },
+    "dw_mark_exclaim": {
+      "textures": "textures/blocks/dw_mark_exclaim"
+    },
+    "dw_mark_exclaim_c1": {
+      "textures": "textures/blocks/dw_mark_exclaim_c1"
+    },
+    "dw_mark_exclaim_c2": {
+      "textures": "textures/blocks/dw_mark_exclaim_c2"
+    },
+    "dw_mark_exclaim_c3": {
+      "textures": "textures/blocks/dw_mark_exclaim_c3"
+    },
+    "dw_mark_exclaim_c4": {
+      "textures": "textures/blocks/dw_mark_exclaim_c4"
+    },
+    "dw_mark_question": {
+      "textures": "textures/blocks/dw_mark_question"
+    },
+    "dw_mark_question_c1": {
+      "textures": "textures/blocks/dw_mark_question_c1"
+    },
+    "dw_mark_question_c2": {
+      "textures": "textures/blocks/dw_mark_question_c2"
+    },
+    "dw_mark_question_c3": {
+      "textures": "textures/blocks/dw_mark_question_c3"
+    },
+    "dw_mark_question_c4": {
+      "textures": "textures/blocks/dw_mark_question_c4"
+    },
+    "dw_mark_period": {
+      "textures": "textures/blocks/dw_mark_period"
+    },
+    "dw_mark_period_c1": {
+      "textures": "textures/blocks/dw_mark_period_c1"
+    },
+    "dw_mark_period_c2": {
+      "textures": "textures/blocks/dw_mark_period_c2"
+    },
+    "dw_mark_period_c3": {
+      "textures": "textures/blocks/dw_mark_period_c3"
+    },
+    "dw_mark_period_c4": {
+      "textures": "textures/blocks/dw_mark_period_c4"
+    },
+    "dw_mark_comma": {
+      "textures": "textures/blocks/dw_mark_comma"
+    },
+    "dw_mark_comma_c1": {
+      "textures": "textures/blocks/dw_mark_comma_c1"
+    },
+    "dw_mark_comma_c2": {
+      "textures": "textures/blocks/dw_mark_comma_c2"
+    },
+    "dw_mark_comma_c3": {
+      "textures": "textures/blocks/dw_mark_comma_c3"
+    },
+    "dw_mark_comma_c4": {
+      "textures": "textures/blocks/dw_mark_comma_c4"
+    },
+    "dw_mark_hyphen": {
+      "textures": "textures/blocks/dw_mark_hyphen"
+    },
+    "dw_mark_hyphen_c1": {
+      "textures": "textures/blocks/dw_mark_hyphen_c1"
+    },
+    "dw_mark_hyphen_c2": {
+      "textures": "textures/blocks/dw_mark_hyphen_c2"
+    },
+    "dw_mark_hyphen_c3": {
+      "textures": "textures/blocks/dw_mark_hyphen_c3"
+    },
+    "dw_mark_hyphen_c4": {
+      "textures": "textures/blocks/dw_mark_hyphen_c4"
+    },
+    "dw_mark_plus": {
+      "textures": "textures/blocks/dw_mark_plus"
+    },
+    "dw_mark_plus_c1": {
+      "textures": "textures/blocks/dw_mark_plus_c1"
+    },
+    "dw_mark_plus_c2": {
+      "textures": "textures/blocks/dw_mark_plus_c2"
+    },
+    "dw_mark_plus_c3": {
+      "textures": "textures/blocks/dw_mark_plus_c3"
+    },
+    "dw_mark_plus_c4": {
+      "textures": "textures/blocks/dw_mark_plus_c4"
+    },
+    "dw_mark_slash": {
+      "textures": "textures/blocks/dw_mark_slash"
+    },
+    "dw_mark_slash_c1": {
+      "textures": "textures/blocks/dw_mark_slash_c1"
+    },
+    "dw_mark_slash_c2": {
+      "textures": "textures/blocks/dw_mark_slash_c2"
+    },
+    "dw_mark_slash_c3": {
+      "textures": "textures/blocks/dw_mark_slash_c3"
+    },
+    "dw_mark_slash_c4": {
+      "textures": "textures/blocks/dw_mark_slash_c4"
+    },
+    "dw_mark_colon": {
+      "textures": "textures/blocks/dw_mark_colon"
+    },
+    "dw_mark_colon_c1": {
+      "textures": "textures/blocks/dw_mark_colon_c1"
+    },
+    "dw_mark_colon_c2": {
+      "textures": "textures/blocks/dw_mark_colon_c2"
+    },
+    "dw_mark_colon_c3": {
+      "textures": "textures/blocks/dw_mark_colon_c3"
+    },
+    "dw_mark_colon_c4": {
+      "textures": "textures/blocks/dw_mark_colon_c4"
+    },
+    "dw_mark_up": {
+      "textures": "textures/blocks/dw_mark_up"
+    },
+    "dw_mark_up_c1": {
+      "textures": "textures/blocks/dw_mark_up_c1"
+    },
+    "dw_mark_up_c2": {
+      "textures": "textures/blocks/dw_mark_up_c2"
+    },
+    "dw_mark_up_c3": {
+      "textures": "textures/blocks/dw_mark_up_c3"
+    },
+    "dw_mark_up_c4": {
+      "textures": "textures/blocks/dw_mark_up_c4"
+    },
+    "dw_mark_down": {
+      "textures": "textures/blocks/dw_mark_down"
+    },
+    "dw_mark_down_c1": {
+      "textures": "textures/blocks/dw_mark_down_c1"
+    },
+    "dw_mark_down_c2": {
+      "textures": "textures/blocks/dw_mark_down_c2"
+    },
+    "dw_mark_down_c3": {
+      "textures": "textures/blocks/dw_mark_down_c3"
+    },
+    "dw_mark_down_c4": {
+      "textures": "textures/blocks/dw_mark_down_c4"
+    },
+    "dw_mark_left": {
+      "textures": "textures/blocks/dw_mark_left"
+    },
+    "dw_mark_left_c1": {
+      "textures": "textures/blocks/dw_mark_left_c1"
+    },
+    "dw_mark_left_c2": {
+      "textures": "textures/blocks/dw_mark_left_c2"
+    },
+    "dw_mark_left_c3": {
+      "textures": "textures/blocks/dw_mark_left_c3"
+    },
+    "dw_mark_left_c4": {
+      "textures": "textures/blocks/dw_mark_left_c4"
+    },
+    "dw_mark_right": {
+      "textures": "textures/blocks/dw_mark_right"
+    },
+    "dw_mark_right_c1": {
+      "textures": "textures/blocks/dw_mark_right_c1"
+    },
+    "dw_mark_right_c2": {
+      "textures": "textures/blocks/dw_mark_right_c2"
+    },
+    "dw_mark_right_c3": {
+      "textures": "textures/blocks/dw_mark_right_c3"
+    },
+    "dw_mark_right_c4": {
+      "textures": "textures/blocks/dw_mark_right_c4"
+    },
+    "dw_mark_amp": {
+      "textures": "textures/blocks/dw_mark_amp"
+    },
+    "dw_mark_amp_c1": {
+      "textures": "textures/blocks/dw_mark_amp_c1"
+    },
+    "dw_mark_amp_c2": {
+      "textures": "textures/blocks/dw_mark_amp_c2"
+    },
+    "dw_mark_amp_c3": {
+      "textures": "textures/blocks/dw_mark_amp_c3"
+    },
+    "dw_mark_amp_c4": {
+      "textures": "textures/blocks/dw_mark_amp_c4"
+    },
+    "dw_mark_hash": {
+      "textures": "textures/blocks/dw_mark_hash"
+    },
+    "dw_mark_hash_c1": {
+      "textures": "textures/blocks/dw_mark_hash_c1"
+    },
+    "dw_mark_hash_c2": {
+      "textures": "textures/blocks/dw_mark_hash_c2"
+    },
+    "dw_mark_hash_c3": {
+      "textures": "textures/blocks/dw_mark_hash_c3"
+    },
+    "dw_mark_hash_c4": {
+      "textures": "textures/blocks/dw_mark_hash_c4"
+    },
+    "dw_mark_heart": {
+      "textures": "textures/blocks/dw_mark_heart"
+    },
+    "dw_mark_heart_c1": {
+      "textures": "textures/blocks/dw_mark_heart_c1"
+    },
+    "dw_mark_heart_c2": {
+      "textures": "textures/blocks/dw_mark_heart_c2"
+    },
+    "dw_mark_heart_c3": {
+      "textures": "textures/blocks/dw_mark_heart_c3"
+    },
+    "dw_mark_heart_c4": {
+      "textures": "textures/blocks/dw_mark_heart_c4"
+    },
+    "dw_sign_o_bio": {
+      "textures": "textures/blocks/dw_sign_o_bio"
+    },
+    "dw_sign_o_rad": {
+      "textures": "textures/blocks/dw_sign_o_rad"
+    },
+    "dw_sign_o_volt": {
+      "textures": "textures/blocks/dw_sign_o_volt"
+    },
+    "dw_sign_o_poison": {
+      "textures": "textures/blocks/dw_sign_o_poison"
+    },
+    "dw_sign_o_laser": {
+      "textures": "textures/blocks/dw_sign_o_laser"
+    },
+    "dw_sign_o_harmful": {
+      "textures": "textures/blocks/dw_sign_o_harmful"
+    },
+    "dw_sign_o_carcinogen": {
+      "textures": "textures/blocks/dw_sign_o_carcinogen"
+    },
+    "dw_sign_o_explosive": {
+      "textures": "textures/blocks/dw_sign_o_explosive"
+    },
+    "dw_sign_o_flammable": {
+      "textures": "textures/blocks/dw_sign_o_flammable"
+    },
+    "dw_sign_waste_red": {
+      "textures": "textures/blocks/dw_sign_waste_red"
+    },
+    "dw_sign_waste_orange": {
+      "textures": "textures/blocks/dw_sign_waste_orange"
+    },
+    "dw_sign_waste_yellow": {
+      "textures": "textures/blocks/dw_sign_waste_yellow"
+    },
+    "dw_big2_bio_0": {
+      "textures": "textures/blocks/dw_big2_bio_0"
+    },
+    "dw_big2_bio_1": {
+      "textures": "textures/blocks/dw_big2_bio_1"
+    },
+    "dw_big2_bio_2": {
+      "textures": "textures/blocks/dw_big2_bio_2"
+    },
+    "dw_big2_bio_3": {
+      "textures": "textures/blocks/dw_big2_bio_3"
+    },
+    "dw_big2_rad_0": {
+      "textures": "textures/blocks/dw_big2_rad_0"
+    },
+    "dw_big2_rad_1": {
+      "textures": "textures/blocks/dw_big2_rad_1"
+    },
+    "dw_big2_rad_2": {
+      "textures": "textures/blocks/dw_big2_rad_2"
+    },
+    "dw_big2_rad_3": {
+      "textures": "textures/blocks/dw_big2_rad_3"
+    },
+    "dw_big2_volt_0": {
+      "textures": "textures/blocks/dw_big2_volt_0"
+    },
+    "dw_big2_volt_1": {
+      "textures": "textures/blocks/dw_big2_volt_1"
+    },
+    "dw_big2_volt_2": {
+      "textures": "textures/blocks/dw_big2_volt_2"
+    },
+    "dw_big2_volt_3": {
+      "textures": "textures/blocks/dw_big2_volt_3"
+    },
+    "dw_big2_poison_0": {
+      "textures": "textures/blocks/dw_big2_poison_0"
+    },
+    "dw_big2_poison_1": {
+      "textures": "textures/blocks/dw_big2_poison_1"
+    },
+    "dw_big2_poison_2": {
+      "textures": "textures/blocks/dw_big2_poison_2"
+    },
+    "dw_big2_poison_3": {
+      "textures": "textures/blocks/dw_big2_poison_3"
+    },
+    "dw_big2_laser_0": {
+      "textures": "textures/blocks/dw_big2_laser_0"
+    },
+    "dw_big2_laser_1": {
+      "textures": "textures/blocks/dw_big2_laser_1"
+    },
+    "dw_big2_laser_2": {
+      "textures": "textures/blocks/dw_big2_laser_2"
+    },
+    "dw_big2_laser_3": {
+      "textures": "textures/blocks/dw_big2_laser_3"
+    },
+    "dw_big2_harmful_0": {
+      "textures": "textures/blocks/dw_big2_harmful_0"
+    },
+    "dw_big2_harmful_1": {
+      "textures": "textures/blocks/dw_big2_harmful_1"
+    },
+    "dw_big2_harmful_2": {
+      "textures": "textures/blocks/dw_big2_harmful_2"
+    },
+    "dw_big2_harmful_3": {
+      "textures": "textures/blocks/dw_big2_harmful_3"
+    },
+    "dw_big2_carcinogen_0": {
+      "textures": "textures/blocks/dw_big2_carcinogen_0"
+    },
+    "dw_big2_carcinogen_1": {
+      "textures": "textures/blocks/dw_big2_carcinogen_1"
+    },
+    "dw_big2_carcinogen_2": {
+      "textures": "textures/blocks/dw_big2_carcinogen_2"
+    },
+    "dw_big2_carcinogen_3": {
+      "textures": "textures/blocks/dw_big2_carcinogen_3"
+    },
+    "dw_big2_explosive_0": {
+      "textures": "textures/blocks/dw_big2_explosive_0"
+    },
+    "dw_big2_explosive_1": {
+      "textures": "textures/blocks/dw_big2_explosive_1"
+    },
+    "dw_big2_explosive_2": {
+      "textures": "textures/blocks/dw_big2_explosive_2"
+    },
+    "dw_big2_explosive_3": {
+      "textures": "textures/blocks/dw_big2_explosive_3"
+    },
+    "dw_big2_flammable_0": {
+      "textures": "textures/blocks/dw_big2_flammable_0"
+    },
+    "dw_big2_flammable_1": {
+      "textures": "textures/blocks/dw_big2_flammable_1"
+    },
+    "dw_big2_flammable_2": {
+      "textures": "textures/blocks/dw_big2_flammable_2"
+    },
+    "dw_big2_flammable_3": {
+      "textures": "textures/blocks/dw_big2_flammable_3"
+    },
+    "dw_big3_bio_0": {
+      "textures": "textures/blocks/dw_big3_bio_0"
+    },
+    "dw_big3_bio_1": {
+      "textures": "textures/blocks/dw_big3_bio_1"
+    },
+    "dw_big3_bio_2": {
+      "textures": "textures/blocks/dw_big3_bio_2"
+    },
+    "dw_big3_bio_3": {
+      "textures": "textures/blocks/dw_big3_bio_3"
+    },
+    "dw_big3_bio_4": {
+      "textures": "textures/blocks/dw_big3_bio_4"
+    },
+    "dw_big3_bio_5": {
+      "textures": "textures/blocks/dw_big3_bio_5"
+    },
+    "dw_big3_bio_6": {
+      "textures": "textures/blocks/dw_big3_bio_6"
+    },
+    "dw_big3_bio_7": {
+      "textures": "textures/blocks/dw_big3_bio_7"
+    },
+    "dw_big3_bio_8": {
+      "textures": "textures/blocks/dw_big3_bio_8"
+    },
+    "dw_big3_rad_0": {
+      "textures": "textures/blocks/dw_big3_rad_0"
+    },
+    "dw_big3_rad_1": {
+      "textures": "textures/blocks/dw_big3_rad_1"
+    },
+    "dw_big3_rad_2": {
+      "textures": "textures/blocks/dw_big3_rad_2"
+    },
+    "dw_big3_rad_3": {
+      "textures": "textures/blocks/dw_big3_rad_3"
+    },
+    "dw_big3_rad_4": {
+      "textures": "textures/blocks/dw_big3_rad_4"
+    },
+    "dw_big3_rad_5": {
+      "textures": "textures/blocks/dw_big3_rad_5"
+    },
+    "dw_big3_rad_6": {
+      "textures": "textures/blocks/dw_big3_rad_6"
+    },
+    "dw_big3_rad_7": {
+      "textures": "textures/blocks/dw_big3_rad_7"
+    },
+    "dw_big3_rad_8": {
+      "textures": "textures/blocks/dw_big3_rad_8"
+    },
+    "dw_big3_volt_0": {
+      "textures": "textures/blocks/dw_big3_volt_0"
+    },
+    "dw_big3_volt_1": {
+      "textures": "textures/blocks/dw_big3_volt_1"
+    },
+    "dw_big3_volt_2": {
+      "textures": "textures/blocks/dw_big3_volt_2"
+    },
+    "dw_big3_volt_3": {
+      "textures": "textures/blocks/dw_big3_volt_3"
+    },
+    "dw_big3_volt_4": {
+      "textures": "textures/blocks/dw_big3_volt_4"
+    },
+    "dw_big3_volt_5": {
+      "textures": "textures/blocks/dw_big3_volt_5"
+    },
+    "dw_big3_volt_6": {
+      "textures": "textures/blocks/dw_big3_volt_6"
+    },
+    "dw_big3_volt_7": {
+      "textures": "textures/blocks/dw_big3_volt_7"
+    },
+    "dw_big3_volt_8": {
+      "textures": "textures/blocks/dw_big3_volt_8"
+    },
+    "dw_big3_poison_0": {
+      "textures": "textures/blocks/dw_big3_poison_0"
+    },
+    "dw_big3_poison_1": {
+      "textures": "textures/blocks/dw_big3_poison_1"
+    },
+    "dw_big3_poison_2": {
+      "textures": "textures/blocks/dw_big3_poison_2"
+    },
+    "dw_big3_poison_3": {
+      "textures": "textures/blocks/dw_big3_poison_3"
+    },
+    "dw_big3_poison_4": {
+      "textures": "textures/blocks/dw_big3_poison_4"
+    },
+    "dw_big3_poison_5": {
+      "textures": "textures/blocks/dw_big3_poison_5"
+    },
+    "dw_big3_poison_6": {
+      "textures": "textures/blocks/dw_big3_poison_6"
+    },
+    "dw_big3_poison_7": {
+      "textures": "textures/blocks/dw_big3_poison_7"
+    },
+    "dw_big3_poison_8": {
+      "textures": "textures/blocks/dw_big3_poison_8"
+    },
+    "dw_big3_laser_0": {
+      "textures": "textures/blocks/dw_big3_laser_0"
+    },
+    "dw_big3_laser_1": {
+      "textures": "textures/blocks/dw_big3_laser_1"
+    },
+    "dw_big3_laser_2": {
+      "textures": "textures/blocks/dw_big3_laser_2"
+    },
+    "dw_big3_laser_3": {
+      "textures": "textures/blocks/dw_big3_laser_3"
+    },
+    "dw_big3_laser_4": {
+      "textures": "textures/blocks/dw_big3_laser_4"
+    },
+    "dw_big3_laser_5": {
+      "textures": "textures/blocks/dw_big3_laser_5"
+    },
+    "dw_big3_laser_6": {
+      "textures": "textures/blocks/dw_big3_laser_6"
+    },
+    "dw_big3_laser_7": {
+      "textures": "textures/blocks/dw_big3_laser_7"
+    },
+    "dw_big3_laser_8": {
+      "textures": "textures/blocks/dw_big3_laser_8"
+    },
+    "dw_big3_harmful_0": {
+      "textures": "textures/blocks/dw_big3_harmful_0"
+    },
+    "dw_big3_harmful_1": {
+      "textures": "textures/blocks/dw_big3_harmful_1"
+    },
+    "dw_big3_harmful_2": {
+      "textures": "textures/blocks/dw_big3_harmful_2"
+    },
+    "dw_big3_harmful_3": {
+      "textures": "textures/blocks/dw_big3_harmful_3"
+    },
+    "dw_big3_harmful_4": {
+      "textures": "textures/blocks/dw_big3_harmful_4"
+    },
+    "dw_big3_harmful_5": {
+      "textures": "textures/blocks/dw_big3_harmful_5"
+    },
+    "dw_big3_harmful_6": {
+      "textures": "textures/blocks/dw_big3_harmful_6"
+    },
+    "dw_big3_harmful_7": {
+      "textures": "textures/blocks/dw_big3_harmful_7"
+    },
+    "dw_big3_harmful_8": {
+      "textures": "textures/blocks/dw_big3_harmful_8"
+    },
+    "dw_big3_carcinogen_0": {
+      "textures": "textures/blocks/dw_big3_carcinogen_0"
+    },
+    "dw_big3_carcinogen_1": {
+      "textures": "textures/blocks/dw_big3_carcinogen_1"
+    },
+    "dw_big3_carcinogen_2": {
+      "textures": "textures/blocks/dw_big3_carcinogen_2"
+    },
+    "dw_big3_carcinogen_3": {
+      "textures": "textures/blocks/dw_big3_carcinogen_3"
+    },
+    "dw_big3_carcinogen_4": {
+      "textures": "textures/blocks/dw_big3_carcinogen_4"
+    },
+    "dw_big3_carcinogen_5": {
+      "textures": "textures/blocks/dw_big3_carcinogen_5"
+    },
+    "dw_big3_carcinogen_6": {
+      "textures": "textures/blocks/dw_big3_carcinogen_6"
+    },
+    "dw_big3_carcinogen_7": {
+      "textures": "textures/blocks/dw_big3_carcinogen_7"
+    },
+    "dw_big3_carcinogen_8": {
+      "textures": "textures/blocks/dw_big3_carcinogen_8"
+    },
+    "dw_big3_explosive_0": {
+      "textures": "textures/blocks/dw_big3_explosive_0"
+    },
+    "dw_big3_explosive_1": {
+      "textures": "textures/blocks/dw_big3_explosive_1"
+    },
+    "dw_big3_explosive_2": {
+      "textures": "textures/blocks/dw_big3_explosive_2"
+    },
+    "dw_big3_explosive_3": {
+      "textures": "textures/blocks/dw_big3_explosive_3"
+    },
+    "dw_big3_explosive_4": {
+      "textures": "textures/blocks/dw_big3_explosive_4"
+    },
+    "dw_big3_explosive_5": {
+      "textures": "textures/blocks/dw_big3_explosive_5"
+    },
+    "dw_big3_explosive_6": {
+      "textures": "textures/blocks/dw_big3_explosive_6"
+    },
+    "dw_big3_explosive_7": {
+      "textures": "textures/blocks/dw_big3_explosive_7"
+    },
+    "dw_big3_explosive_8": {
+      "textures": "textures/blocks/dw_big3_explosive_8"
+    },
+    "dw_big3_flammable_0": {
+      "textures": "textures/blocks/dw_big3_flammable_0"
+    },
+    "dw_big3_flammable_1": {
+      "textures": "textures/blocks/dw_big3_flammable_1"
+    },
+    "dw_big3_flammable_2": {
+      "textures": "textures/blocks/dw_big3_flammable_2"
+    },
+    "dw_big3_flammable_3": {
+      "textures": "textures/blocks/dw_big3_flammable_3"
+    },
+    "dw_big3_flammable_4": {
+      "textures": "textures/blocks/dw_big3_flammable_4"
+    },
+    "dw_big3_flammable_5": {
+      "textures": "textures/blocks/dw_big3_flammable_5"
+    },
+    "dw_big3_flammable_6": {
+      "textures": "textures/blocks/dw_big3_flammable_6"
+    },
+    "dw_big3_flammable_7": {
+      "textures": "textures/blocks/dw_big3_flammable_7"
+    },
+    "dw_big3_flammable_8": {
+      "textures": "textures/blocks/dw_big3_flammable_8"
+    },
+    "dw_text_kiken_0": {
+      "textures": "textures/blocks/dw_text_kiken_0"
+    },
+    "dw_text_no_fire_0": {
+      "textures": "textures/blocks/dw_text_no_fire_0"
+    },
+    "dw_text_no_fire_1": {
+      "textures": "textures/blocks/dw_text_no_fire_1"
+    },
+    "dw_text_hp_gas_0": {
+      "textures": "textures/blocks/dw_text_hp_gas_0"
+    },
+    "dw_text_hp_gas_1": {
+      "textures": "textures/blocks/dw_text_hp_gas_1"
+    },
+    "dw_text_radioactive_0": {
+      "textures": "textures/blocks/dw_text_radioactive_0"
+    },
+    "dw_text_no_hazmat_0": {
+      "textures": "textures/blocks/dw_text_no_hazmat_0"
+    },
+    "dw_text_no_hazmat_1": {
+      "textures": "textures/blocks/dw_text_no_hazmat_1"
+    },
+    "dw_text_substation_0": {
+      "textures": "textures/blocks/dw_text_substation_0"
+    },
+    "dw_text_substation_1": {
+      "textures": "textures/blocks/dw_text_substation_1"
+    },
+    "dw_text_no_entry_0": {
+      "textures": "textures/blocks/dw_text_no_entry_0"
+    },
+    "dw_text_no_entry_1": {
+      "textures": "textures/blocks/dw_text_no_entry_1"
+    },
+    "dw_text_staff_only_0": {
+      "textures": "textures/blocks/dw_text_staff_only_0"
+    },
+    "dw_text_staff_only_1": {
+      "textures": "textures/blocks/dw_text_staff_only_1"
+    },
+    "dw_text_no_smoking_0": {
+      "textures": "textures/blocks/dw_text_no_smoking_0"
+    },
+    "dw_text_fire_caution_0": {
+      "textures": "textures/blocks/dw_text_fire_caution_0"
+    },
+    "dw_text_fire_caution_1": {
+      "textures": "textures/blocks/dw_text_fire_caution_1"
+    },
+    "dw_text_watch_step_0": {
+      "textures": "textures/blocks/dw_text_watch_step_0"
+    },
+    "dw_text_watch_step_1": {
+      "textures": "textures/blocks/dw_text_watch_step_1"
+    },
+    "dw_text_watch_head_0": {
+      "textures": "textures/blocks/dw_text_watch_head_0"
+    },
+    "dw_text_watch_head_1": {
+      "textures": "textures/blocks/dw_text_watch_head_1"
+    },
+    "dw_text_shock_0": {
+      "textures": "textures/blocks/dw_text_shock_0"
+    },
+    "dw_text_shock_1": {
+      "textures": "textures/blocks/dw_text_shock_1"
+    },
+    "dw_text_caught_0": {
+      "textures": "textures/blocks/dw_text_caught_0"
+    },
+    "dw_text_caught_1": {
+      "textures": "textures/blocks/dw_text_caught_1"
+    },
+    "dw_text_high_voltage_0": {
+      "textures": "textures/blocks/dw_text_high_voltage_0"
+    },
+    "dw_text_high_voltage_1": {
+      "textures": "textures/blocks/dw_text_high_voltage_1"
+    },
+    "dw_text_oxygen_0": {
+      "textures": "textures/blocks/dw_text_oxygen_0"
+    },
+    "dw_text_oxygen_1": {
+      "textures": "textures/blocks/dw_text_oxygen_1"
+    },
+    "dw_text_working_0": {
+      "textures": "textures/blocks/dw_text_working_0"
+    },
+    "dw_text_working_1": {
+      "textures": "textures/blocks/dw_text_working_1"
+    },
+    "dw_text_safety_first_0": {
+      "textures": "textures/blocks/dw_text_safety_first_0"
+    },
+    "dw_text_safety_first_1": {
+      "textures": "textures/blocks/dw_text_safety_first_1"
+    },
+    "dw_text_tidy_0": {
+      "textures": "textures/blocks/dw_text_tidy_0"
+    },
+    "dw_text_tidy_1": {
+      "textures": "textures/blocks/dw_text_tidy_1"
+    },
+    "dw_text_e_stop_0": {
+      "textures": "textures/blocks/dw_text_e_stop_0"
+    },
+    "dw_text_e_stop_1": {
+      "textures": "textures/blocks/dw_text_e_stop_1"
+    },
+    "dw_text_ticket_0": {
+      "textures": "textures/blocks/dw_text_ticket_0"
+    },
+    "dw_text_ticket_1": {
+      "textures": "textures/blocks/dw_text_ticket_1"
+    },
+    "dw_text_gate_0": {
+      "textures": "textures/blocks/dw_text_gate_0"
+    },
+    "dw_text_gate_1": {
+      "textures": "textures/blocks/dw_text_gate_1"
+    },
+    "dw_text_platform_0": {
+      "textures": "textures/blocks/dw_text_platform_0"
+    },
+    "dw_text_platform_1": {
+      "textures": "textures/blocks/dw_text_platform_1"
+    },
+    "dw_text_transfer_0": {
+      "textures": "textures/blocks/dw_text_transfer_0"
+    },
+    "dw_text_transfer_1": {
+      "textures": "textures/blocks/dw_text_transfer_1"
+    },
+    "dw_text_track_1_0": {
+      "textures": "textures/blocks/dw_text_track_1_0"
+    },
+    "dw_text_track_1_1": {
+      "textures": "textures/blocks/dw_text_track_1_1"
+    },
+    "dw_text_track_2_0": {
+      "textures": "textures/blocks/dw_text_track_2_0"
+    },
+    "dw_text_track_2_1": {
+      "textures": "textures/blocks/dw_text_track_2_1"
+    },
+    "dw_text_track_3_0": {
+      "textures": "textures/blocks/dw_text_track_3_0"
+    },
+    "dw_text_track_3_1": {
+      "textures": "textures/blocks/dw_text_track_3_1"
+    },
+    "dw_text_track_4_0": {
+      "textures": "textures/blocks/dw_text_track_4_0"
+    },
+    "dw_text_track_4_1": {
+      "textures": "textures/blocks/dw_text_track_4_1"
+    },
+    "dw_text_toilet_0": {
+      "textures": "textures/blocks/dw_text_toilet_0"
+    },
+    "dw_text_toilet_1": {
+      "textures": "textures/blocks/dw_text_toilet_1"
+    },
+    "dw_text_waiting_room_0": {
+      "textures": "textures/blocks/dw_text_waiting_room_0"
+    },
+    "dw_text_waiting_room_1": {
+      "textures": "textures/blocks/dw_text_waiting_room_1"
+    },
+    "dw_text_station_exit_0": {
+      "textures": "textures/blocks/dw_text_station_exit_0"
+    },
+    "dw_text_station_exit_1": {
+      "textures": "textures/blocks/dw_text_station_exit_1"
+    },
+    "dw_text_no_rushing_0": {
+      "textures": "textures/blocks/dw_text_no_rushing_0"
+    },
+    "dw_text_no_rushing_1": {
+      "textures": "textures/blocks/dw_text_no_rushing_1"
+    },
+    "dw_text_hw_exit_0": {
+      "textures": "textures/blocks/dw_text_hw_exit_0"
+    },
+    "dw_text_hw_exit_1": {
+      "textures": "textures/blocks/dw_text_hw_exit_1"
+    },
+    "dw_text_tollgate_0": {
+      "textures": "textures/blocks/dw_text_tollgate_0"
+    },
+    "dw_text_tollgate_1": {
+      "textures": "textures/blocks/dw_text_tollgate_1"
+    },
+    "dw_text_service_area_0": {
+      "textures": "textures/blocks/dw_text_service_area_0"
+    },
+    "dw_text_service_area_1": {
+      "textures": "textures/blocks/dw_text_service_area_1"
+    },
+    "dw_text_parking_area_0": {
+      "textures": "textures/blocks/dw_text_parking_area_0"
+    },
+    "dw_text_parking_area_1": {
+      "textures": "textures/blocks/dw_text_parking_area_1"
+    },
+    "dw_text_jct_0": {
+      "textures": "textures/blocks/dw_text_jct_0"
+    },
+    "dw_text_jct_1": {
+      "textures": "textures/blocks/dw_text_jct_1"
+    },
+    "dw_text_ic_0": {
+      "textures": "textures/blocks/dw_text_ic_0"
+    },
+    "dw_text_ic_1": {
+      "textures": "textures/blocks/dw_text_ic_1"
+    },
+    "dw_text_sos_phone_0": {
+      "textures": "textures/blocks/dw_text_sos_phone_0"
+    },
+    "dw_text_sos_phone_1": {
+      "textures": "textures/blocks/dw_text_sos_phone_1"
+    },
+    "dw_text_emergency_bay_0": {
+      "textures": "textures/blocks/dw_text_emergency_bay_0"
+    },
+    "dw_text_emergency_bay_1": {
+      "textures": "textures/blocks/dw_text_emergency_bay_1"
+    },
+    "dw_text_road_work_0": {
+      "textures": "textures/blocks/dw_text_road_work_0"
+    },
+    "dw_text_road_work_1": {
+      "textures": "textures/blocks/dw_text_road_work_1"
+    },
+    "dw_text_speed_50_0": {
+      "textures": "textures/blocks/dw_text_speed_50_0"
+    },
+    "dw_text_speed_50_1": {
+      "textures": "textures/blocks/dw_text_speed_50_1"
+    },
+    "dw_text_speed_50_2": {
+      "textures": "textures/blocks/dw_text_speed_50_2"
+    },
+    "dw_text_speed_50_3": {
+      "textures": "textures/blocks/dw_text_speed_50_3"
+    },
+    "dw_text_speed_80_0": {
+      "textures": "textures/blocks/dw_text_speed_80_0"
+    },
+    "dw_text_speed_80_1": {
+      "textures": "textures/blocks/dw_text_speed_80_1"
+    },
+    "dw_text_speed_80_2": {
+      "textures": "textures/blocks/dw_text_speed_80_2"
+    },
+    "dw_text_speed_80_3": {
+      "textures": "textures/blocks/dw_text_speed_80_3"
+    },
+    "dw_text_speed_100_0": {
+      "textures": "textures/blocks/dw_text_speed_100_0"
+    },
+    "dw_text_speed_100_1": {
+      "textures": "textures/blocks/dw_text_speed_100_1"
+    },
+    "dw_text_speed_100_2": {
+      "textures": "textures/blocks/dw_text_speed_100_2"
+    },
+    "dw_text_speed_100_3": {
+      "textures": "textures/blocks/dw_text_speed_100_3"
+    },
+    "dw_text_road_closed_0": {
+      "textures": "textures/blocks/dw_text_road_closed_0"
+    },
+    "dw_text_road_closed_1": {
+      "textures": "textures/blocks/dw_text_road_closed_1"
+    },
+    "dw_text_road_closed_2": {
+      "textures": "textures/blocks/dw_text_road_closed_2"
+    },
+    "dw_text_road_closed_3": {
+      "textures": "textures/blocks/dw_text_road_closed_3"
+    },
+    "dw_text_do_not_enter_0": {
+      "textures": "textures/blocks/dw_text_do_not_enter_0"
+    },
+    "dw_text_do_not_enter_1": {
+      "textures": "textures/blocks/dw_text_do_not_enter_1"
+    },
+    "dw_text_do_not_enter_2": {
+      "textures": "textures/blocks/dw_text_do_not_enter_2"
+    },
+    "dw_text_do_not_enter_3": {
+      "textures": "textures/blocks/dw_text_do_not_enter_3"
+    },
+    "dw_text_stop_0": {
+      "textures": "textures/blocks/dw_text_stop_0"
+    },
+    "dw_text_stop_1": {
+      "textures": "textures/blocks/dw_text_stop_1"
+    },
+    "dw_text_stop_2": {
+      "textures": "textures/blocks/dw_text_stop_2"
+    },
+    "dw_text_stop_3": {
+      "textures": "textures/blocks/dw_text_stop_3"
+    },
+    "dw_text_controlled_area_0": {
+      "textures": "textures/blocks/dw_text_controlled_area_0"
+    },
+    "dw_text_controlled_area_1": {
+      "textures": "textures/blocks/dw_text_controlled_area_1"
+    },
+    "dw_text_experiment_0": {
+      "textures": "textures/blocks/dw_text_experiment_0"
+    },
+    "dw_text_experiment_1": {
+      "textures": "textures/blocks/dw_text_experiment_1"
+    },
+    "dw_text_no_photo_0": {
+      "textures": "textures/blocks/dw_text_no_photo_0"
+    },
+    "dw_text_no_photo_1": {
+      "textures": "textures/blocks/dw_text_no_photo_1"
+    },
+    "dw_text_no_food_0": {
+      "textures": "textures/blocks/dw_text_no_food_0"
+    },
+    "dw_text_no_food_1": {
+      "textures": "textures/blocks/dw_text_no_food_1"
+    },
+    "dw_text_wear_ppe_0": {
+      "textures": "textures/blocks/dw_text_wear_ppe_0"
+    },
+    "dw_text_wear_ppe_1": {
+      "textures": "textures/blocks/dw_text_wear_ppe_1"
+    },
+    "dw_text_wear_goggles_0": {
+      "textures": "textures/blocks/dw_text_wear_goggles_0"
+    },
+    "dw_text_wear_goggles_1": {
+      "textures": "textures/blocks/dw_text_wear_goggles_1"
+    },
+    "dw_text_cleanroom_0": {
+      "textures": "textures/blocks/dw_text_cleanroom_0"
+    },
+    "dw_text_cleanroom_1": {
+      "textures": "textures/blocks/dw_text_cleanroom_1"
+    },
+    "dw_text_ln2_0": {
+      "textures": "textures/blocks/dw_text_ln2_0"
+    },
+    "dw_text_ln2_1": {
+      "textures": "textures/blocks/dw_text_ln2_1"
+    },
+    "dw_text_lab_room_0": {
+      "textures": "textures/blocks/dw_text_lab_room_0"
+    },
+    "dw_text_lab_room_1": {
+      "textures": "textures/blocks/dw_text_lab_room_1"
+    },
+    "dw_text_hazmat_store_0": {
+      "textures": "textures/blocks/dw_text_hazmat_store_0"
+    },
+    "dw_text_hazmat_store_1": {
+      "textures": "textures/blocks/dw_text_hazmat_store_1"
+    },
+    "dw_text_road_tokyo_0": {
+      "textures": "textures/blocks/dw_text_road_tokyo_0"
+    },
+    "dw_text_road_tokyo_1": {
+      "textures": "textures/blocks/dw_text_road_tokyo_1"
+    },
+    "dw_text_road_kanagawa_0": {
+      "textures": "textures/blocks/dw_text_road_kanagawa_0"
+    },
+    "dw_text_road_kanagawa_1": {
+      "textures": "textures/blocks/dw_text_road_kanagawa_1"
+    },
+    "dw_text_road_yokohama_0": {
+      "textures": "textures/blocks/dw_text_road_yokohama_0"
+    },
+    "dw_text_road_yokohama_1": {
+      "textures": "textures/blocks/dw_text_road_yokohama_1"
+    },
+    "dw_text_road_kawasaki_0": {
+      "textures": "textures/blocks/dw_text_road_kawasaki_0"
+    },
+    "dw_text_road_kawasaki_1": {
+      "textures": "textures/blocks/dw_text_road_kawasaki_1"
+    },
+    "dw_text_road_atsugi_0": {
+      "textures": "textures/blocks/dw_text_road_atsugi_0"
+    },
+    "dw_text_road_atsugi_1": {
+      "textures": "textures/blocks/dw_text_road_atsugi_1"
+    },
+    "dw_text_road_shizuoka_0": {
+      "textures": "textures/blocks/dw_text_road_shizuoka_0"
+    },
+    "dw_text_road_shizuoka_1": {
+      "textures": "textures/blocks/dw_text_road_shizuoka_1"
+    },
+    "dw_text_road_nagoya_0": {
+      "textures": "textures/blocks/dw_text_road_nagoya_0"
+    },
+    "dw_text_road_nagoya_1": {
+      "textures": "textures/blocks/dw_text_road_nagoya_1"
+    },
+    "dw_text_road_osaka_0": {
+      "textures": "textures/blocks/dw_text_road_osaka_0"
+    },
+    "dw_text_road_osaka_1": {
+      "textures": "textures/blocks/dw_text_road_osaka_1"
+    },
+    "dw_text_road_chiba_0": {
+      "textures": "textures/blocks/dw_text_road_chiba_0"
+    },
+    "dw_text_road_chiba_1": {
+      "textures": "textures/blocks/dw_text_road_chiba_1"
+    },
+    "dw_text_road_saitama_0": {
+      "textures": "textures/blocks/dw_text_road_saitama_0"
+    },
+    "dw_text_road_saitama_1": {
+      "textures": "textures/blocks/dw_text_road_saitama_1"
+    },
+    "dw_text_road_n0_0": {
+      "textures": "textures/blocks/dw_text_road_n0_0"
+    },
+    "dw_text_road_n1_0": {
+      "textures": "textures/blocks/dw_text_road_n1_0"
+    },
+    "dw_text_road_n2_0": {
+      "textures": "textures/blocks/dw_text_road_n2_0"
+    },
+    "dw_text_road_n3_0": {
+      "textures": "textures/blocks/dw_text_road_n3_0"
+    },
+    "dw_text_road_n4_0": {
+      "textures": "textures/blocks/dw_text_road_n4_0"
+    },
+    "dw_text_road_n5_0": {
+      "textures": "textures/blocks/dw_text_road_n5_0"
+    },
+    "dw_text_road_n6_0": {
+      "textures": "textures/blocks/dw_text_road_n6_0"
+    },
+    "dw_text_road_n7_0": {
+      "textures": "textures/blocks/dw_text_road_n7_0"
+    },
+    "dw_text_road_n8_0": {
+      "textures": "textures/blocks/dw_text_road_n8_0"
+    },
+    "dw_text_road_n9_0": {
+      "textures": "textures/blocks/dw_text_road_n9_0"
+    },
+    "dw_text_road_km_0": {
+      "textures": "textures/blocks/dw_text_road_km_0"
+    },
+    "dw_text_road_blank_0": {
+      "textures": "textures/blocks/dw_text_road_blank_0"
+    },
+    "dw_text_sch_staff_room_0": {
+      "textures": "textures/blocks/dw_text_sch_staff_room_0"
+    },
+    "dw_text_sch_staff_room_1": {
+      "textures": "textures/blocks/dw_text_sch_staff_room_1"
+    },
+    "dw_text_sch_principal_0": {
+      "textures": "textures/blocks/dw_text_sch_principal_0"
+    },
+    "dw_text_sch_principal_1": {
+      "textures": "textures/blocks/dw_text_sch_principal_1"
+    },
+    "dw_text_sch_nurse_0": {
+      "textures": "textures/blocks/dw_text_sch_nurse_0"
+    },
+    "dw_text_sch_nurse_1": {
+      "textures": "textures/blocks/dw_text_sch_nurse_1"
+    },
+    "dw_text_sch_library_0": {
+      "textures": "textures/blocks/dw_text_sch_library_0"
+    },
+    "dw_text_sch_library_1": {
+      "textures": "textures/blocks/dw_text_sch_library_1"
+    },
+    "dw_text_sch_music_0": {
+      "textures": "textures/blocks/dw_text_sch_music_0"
+    },
+    "dw_text_sch_music_1": {
+      "textures": "textures/blocks/dw_text_sch_music_1"
+    },
+    "dw_text_sch_science_0": {
+      "textures": "textures/blocks/dw_text_sch_science_0"
+    },
+    "dw_text_sch_science_1": {
+      "textures": "textures/blocks/dw_text_sch_science_1"
+    },
+    "dw_text_sch_home_ec_0": {
+      "textures": "textures/blocks/dw_text_sch_home_ec_0"
+    },
+    "dw_text_sch_home_ec_1": {
+      "textures": "textures/blocks/dw_text_sch_home_ec_1"
+    },
+    "dw_text_sch_art_0": {
+      "textures": "textures/blocks/dw_text_sch_art_0"
+    },
+    "dw_text_sch_art_1": {
+      "textures": "textures/blocks/dw_text_sch_art_1"
+    },
+    "dw_text_sch_gym_0": {
+      "textures": "textures/blocks/dw_text_sch_gym_0"
+    },
+    "dw_text_sch_gym_1": {
+      "textures": "textures/blocks/dw_text_sch_gym_1"
+    },
+    "dw_text_sch_broadcast_0": {
+      "textures": "textures/blocks/dw_text_sch_broadcast_0"
+    },
+    "dw_text_sch_broadcast_1": {
+      "textures": "textures/blocks/dw_text_sch_broadcast_1"
+    },
+    "dw_text_sch_entrance_hall_0": {
+      "textures": "textures/blocks/dw_text_sch_entrance_hall_0"
+    },
+    "dw_text_sch_entrance_hall_1": {
+      "textures": "textures/blocks/dw_text_sch_entrance_hall_1"
+    },
+    "dw_text_sch_student_council_0": {
+      "textures": "textures/blocks/dw_text_sch_student_council_0"
+    },
+    "dw_text_sch_student_council_1": {
+      "textures": "textures/blocks/dw_text_sch_student_council_1"
+    },
+    "dw_text_sch_computer_0": {
+      "textures": "textures/blocks/dw_text_sch_computer_0"
+    },
+    "dw_text_sch_computer_1": {
+      "textures": "textures/blocks/dw_text_sch_computer_1"
+    },
+    "dw_text_sch_class_1_1_0": {
+      "textures": "textures/blocks/dw_text_sch_class_1_1_0"
+    },
+    "dw_text_sch_class_1_1_1": {
+      "textures": "textures/blocks/dw_text_sch_class_1_1_1"
+    },
+    "dw_text_sch_class_1_2_0": {
+      "textures": "textures/blocks/dw_text_sch_class_1_2_0"
+    },
+    "dw_text_sch_class_1_2_1": {
+      "textures": "textures/blocks/dw_text_sch_class_1_2_1"
+    },
+    "dw_text_sch_class_1_3_0": {
+      "textures": "textures/blocks/dw_text_sch_class_1_3_0"
+    },
+    "dw_text_sch_class_1_3_1": {
+      "textures": "textures/blocks/dw_text_sch_class_1_3_1"
+    },
+    "dw_text_sch_class_2_1_0": {
+      "textures": "textures/blocks/dw_text_sch_class_2_1_0"
+    },
+    "dw_text_sch_class_2_1_1": {
+      "textures": "textures/blocks/dw_text_sch_class_2_1_1"
+    },
+    "dw_text_sch_class_2_2_0": {
+      "textures": "textures/blocks/dw_text_sch_class_2_2_0"
+    },
+    "dw_text_sch_class_2_2_1": {
+      "textures": "textures/blocks/dw_text_sch_class_2_2_1"
+    },
+    "dw_text_sch_class_2_3_0": {
+      "textures": "textures/blocks/dw_text_sch_class_2_3_0"
+    },
+    "dw_text_sch_class_2_3_1": {
+      "textures": "textures/blocks/dw_text_sch_class_2_3_1"
+    },
+    "dw_text_sch_class_3_1_0": {
+      "textures": "textures/blocks/dw_text_sch_class_3_1_0"
+    },
+    "dw_text_sch_class_3_1_1": {
+      "textures": "textures/blocks/dw_text_sch_class_3_1_1"
+    },
+    "dw_text_sch_class_3_2_0": {
+      "textures": "textures/blocks/dw_text_sch_class_3_2_0"
+    },
+    "dw_text_sch_class_3_2_1": {
+      "textures": "textures/blocks/dw_text_sch_class_3_2_1"
+    },
+    "dw_text_sch_class_3_3_0": {
+      "textures": "textures/blocks/dw_text_sch_class_3_3_0"
+    },
+    "dw_text_sch_class_3_3_1": {
+      "textures": "textures/blocks/dw_text_sch_class_3_3_1"
+    },
+    "dw_text_sch_no_running_0": {
+      "textures": "textures/blocks/dw_text_sch_no_running_0"
+    },
+    "dw_text_sch_no_running_1": {
+      "textures": "textures/blocks/dw_text_sch_no_running_1"
+    },
+    "dw_text_st_north_0": {
+      "textures": "textures/blocks/dw_text_st_north_0"
+    },
+    "dw_text_st_north_1": {
+      "textures": "textures/blocks/dw_text_st_north_1"
+    },
+    "dw_text_st_south_0": {
+      "textures": "textures/blocks/dw_text_st_south_0"
+    },
+    "dw_text_st_south_1": {
+      "textures": "textures/blocks/dw_text_st_south_1"
+    },
+    "dw_text_st_east_0": {
+      "textures": "textures/blocks/dw_text_st_east_0"
+    },
+    "dw_text_st_east_1": {
+      "textures": "textures/blocks/dw_text_st_east_1"
+    },
+    "dw_text_st_west_0": {
+      "textures": "textures/blocks/dw_text_st_west_0"
+    },
+    "dw_text_st_west_1": {
+      "textures": "textures/blocks/dw_text_st_west_1"
+    },
+    "dw_text_st_elevator_0": {
+      "textures": "textures/blocks/dw_text_st_elevator_0"
+    },
+    "dw_text_st_elevator_1": {
+      "textures": "textures/blocks/dw_text_st_elevator_1"
+    },
+    "dw_text_st_escalator_0": {
+      "textures": "textures/blocks/dw_text_st_escalator_0"
+    },
+    "dw_text_st_escalator_1": {
+      "textures": "textures/blocks/dw_text_st_escalator_1"
+    },
+    "dw_text_st_locker_0": {
+      "textures": "textures/blocks/dw_text_st_locker_0"
+    },
+    "dw_text_st_locker_1": {
+      "textures": "textures/blocks/dw_text_st_locker_1"
+    },
+    "dw_text_st_staff_0": {
+      "textures": "textures/blocks/dw_text_st_staff_0"
+    },
+    "dw_text_st_staff_1": {
+      "textures": "textures/blocks/dw_text_st_staff_1"
+    },
+    "dw_text_st_fare_0": {
+      "textures": "textures/blocks/dw_text_st_fare_0"
+    },
+    "dw_text_st_fare_1": {
+      "textures": "textures/blocks/dw_text_st_fare_1"
+    },
+    "dw_text_st_priority_0": {
+      "textures": "textures/blocks/dw_text_st_priority_0"
+    },
+    "dw_text_st_priority_1": {
+      "textures": "textures/blocks/dw_text_st_priority_1"
+    },
+    "dw_text_st_women_0": {
+      "textures": "textures/blocks/dw_text_st_women_0"
+    },
+    "dw_text_st_women_1": {
+      "textures": "textures/blocks/dw_text_st_women_1"
+    },
+    "dw_text_st_local_0": {
+      "textures": "textures/blocks/dw_text_st_local_0"
+    },
+    "dw_text_st_local_1": {
+      "textures": "textures/blocks/dw_text_st_local_1"
+    },
+    "dw_text_st_rapid_0": {
+      "textures": "textures/blocks/dw_text_st_rapid_0"
+    },
+    "dw_text_st_rapid_1": {
+      "textures": "textures/blocks/dw_text_st_rapid_1"
+    },
+    "dw_text_st_express_0": {
+      "textures": "textures/blocks/dw_text_st_express_0"
+    },
+    "dw_text_st_express_1": {
+      "textures": "textures/blocks/dw_text_st_express_1"
+    },
+    "dw_text_st_limited_0": {
+      "textures": "textures/blocks/dw_text_st_limited_0"
+    },
+    "dw_text_st_limited_1": {
+      "textures": "textures/blocks/dw_text_st_limited_1"
+    },
+    "dw_text_bld_reception_0": {
+      "textures": "textures/blocks/dw_text_bld_reception_0"
+    },
+    "dw_text_bld_reception_1": {
+      "textures": "textures/blocks/dw_text_bld_reception_1"
+    },
+    "dw_text_bld_meeting_0": {
+      "textures": "textures/blocks/dw_text_bld_meeting_0"
+    },
+    "dw_text_bld_meeting_1": {
+      "textures": "textures/blocks/dw_text_bld_meeting_1"
+    },
+    "dw_text_bld_guest_0": {
+      "textures": "textures/blocks/dw_text_bld_guest_0"
+    },
+    "dw_text_bld_guest_1": {
+      "textures": "textures/blocks/dw_text_bld_guest_1"
+    },
+    "dw_text_bld_office_0": {
+      "textures": "textures/blocks/dw_text_bld_office_0"
+    },
+    "dw_text_bld_office_1": {
+      "textures": "textures/blocks/dw_text_bld_office_1"
+    },
+    "dw_text_bld_president_0": {
+      "textures": "textures/blocks/dw_text_bld_president_0"
+    },
+    "dw_text_bld_president_1": {
+      "textures": "textures/blocks/dw_text_bld_president_1"
+    },
+    "dw_text_bld_locker_room_0": {
+      "textures": "textures/blocks/dw_text_bld_locker_room_0"
+    },
+    "dw_text_bld_locker_room_1": {
+      "textures": "textures/blocks/dw_text_bld_locker_room_1"
+    },
+    "dw_text_bld_break_room_0": {
+      "textures": "textures/blocks/dw_text_bld_break_room_0"
+    },
+    "dw_text_bld_break_room_1": {
+      "textures": "textures/blocks/dw_text_bld_break_room_1"
+    },
+    "dw_text_bld_kitchen_0": {
+      "textures": "textures/blocks/dw_text_bld_kitchen_0"
+    },
+    "dw_text_bld_kitchen_1": {
+      "textures": "textures/blocks/dw_text_bld_kitchen_1"
+    },
+    "dw_text_bld_server_0": {
+      "textures": "textures/blocks/dw_text_bld_server_0"
+    },
+    "dw_text_bld_server_1": {
+      "textures": "textures/blocks/dw_text_bld_server_1"
+    },
+    "dw_text_bld_stairs_0": {
+      "textures": "textures/blocks/dw_text_bld_stairs_0"
+    },
+    "dw_text_bld_stairs_1": {
+      "textures": "textures/blocks/dw_text_bld_stairs_1"
+    },
+    "dw_text_bld_warehouse_0": {
+      "textures": "textures/blocks/dw_text_bld_warehouse_0"
+    },
+    "dw_text_bld_warehouse_1": {
+      "textures": "textures/blocks/dw_text_bld_warehouse_1"
+    },
+    "dw_text_bld_smoking_0": {
+      "textures": "textures/blocks/dw_text_bld_smoking_0"
+    },
+    "dw_text_bld_smoking_1": {
+      "textures": "textures/blocks/dw_text_bld_smoking_1"
+    },
+    "dw_text_bld_fire_escape_0": {
+      "textures": "textures/blocks/dw_text_bld_fire_escape_0"
+    },
+    "dw_text_bld_fire_escape_1": {
+      "textures": "textures/blocks/dw_text_bld_fire_escape_1"
+    },
+    "dw_text_bld_open_now_0": {
+      "textures": "textures/blocks/dw_text_bld_open_now_0"
+    },
+    "dw_text_bld_open_now_1": {
+      "textures": "textures/blocks/dw_text_bld_open_now_1"
+    },
+    "dw_text_bld_preparing_0": {
+      "textures": "textures/blocks/dw_text_bld_preparing_0"
+    },
+    "dw_text_bld_preparing_1": {
+      "textures": "textures/blocks/dw_text_bld_preparing_1"
+    },
+    "dw_text_bld_open_0": {
+      "textures": "textures/blocks/dw_text_bld_open_0"
+    },
+    "dw_text_bld_open_1": {
+      "textures": "textures/blocks/dw_text_bld_open_1"
+    },
+    "dw_text_bld_closed_0": {
+      "textures": "textures/blocks/dw_text_bld_closed_0"
+    },
+    "dw_text_bld_closed_1": {
+      "textures": "textures/blocks/dw_text_bld_closed_1"
+    },
+    "dw_text_bld_floor_b1f_0": {
+      "textures": "textures/blocks/dw_text_bld_floor_b1f_0"
+    },
+    "dw_text_bld_floor_1f_0": {
+      "textures": "textures/blocks/dw_text_bld_floor_1f_0"
+    },
+    "dw_text_bld_floor_2f_0": {
+      "textures": "textures/blocks/dw_text_bld_floor_2f_0"
+    },
+    "dw_text_bld_floor_3f_0": {
+      "textures": "textures/blocks/dw_text_bld_floor_3f_0"
+    },
+    "dw_text_bld_floor_4f_0": {
+      "textures": "textures/blocks/dw_text_bld_floor_4f_0"
+    },
+    "dw_text_bld_floor_5f_0": {
+      "textures": "textures/blocks/dw_text_bld_floor_5f_0"
+    },
+    "dw_text_bld_push_0": {
+      "textures": "textures/blocks/dw_text_bld_push_0"
+    },
+    "dw_text_bld_pull_0": {
+      "textures": "textures/blocks/dw_text_bld_pull_0"
+    },
+    "dw_text_bld_men_0": {
+      "textures": "textures/blocks/dw_text_bld_men_0"
+    },
+    "dw_text_bld_women_0": {
+      "textures": "textures/blocks/dw_text_bld_women_0"
+    },
+    "dw_text_face_0": {
+      "textures": "textures/blocks/dw_text_face_0"
+    },
+    "dw_text_face_1": {
+      "textures": "textures/blocks/dw_text_face_1"
+    },
+    "dw_text_face_2": {
+      "textures": "textures/blocks/dw_text_face_2"
+    },
+    "dw_text_face_3": {
+      "textures": "textures/blocks/dw_text_face_3"
+    },
+    "dw_text_face_4": {
+      "textures": "textures/blocks/dw_text_face_4"
+    },
+    "dw_text_face_5": {
+      "textures": "textures/blocks/dw_text_face_5"
+    },
+    "dw_text_face_6": {
+      "textures": "textures/blocks/dw_text_face_6"
+    },
+    "dw_text_face_7": {
+      "textures": "textures/blocks/dw_text_face_7"
+    },
+    "dw_text_face_8": {
+      "textures": "textures/blocks/dw_text_face_8"
+    },
+    "dw_text_face_9": {
+      "textures": "textures/blocks/dw_text_face_9"
+    },
+    "dw_text_face_10": {
+      "textures": "textures/blocks/dw_text_face_10"
+    },
+    "dw_text_face_11": {
+      "textures": "textures/blocks/dw_text_face_11"
+    },
+    "dw_text_face_12": {
+      "textures": "textures/blocks/dw_text_face_12"
+    },
+    "dw_text_face_13": {
+      "textures": "textures/blocks/dw_text_face_13"
+    },
+    "dw_text_face_14": {
+      "textures": "textures/blocks/dw_text_face_14"
+    },
+    "dw_text_face_15": {
+      "textures": "textures/blocks/dw_text_face_15"
+    },
+    "dw_text_face_16": {
+      "textures": "textures/blocks/dw_text_face_16"
+    },
+    "dw_text_face_17": {
+      "textures": "textures/blocks/dw_text_face_17"
+    },
+    "dw_text_face_18": {
+      "textures": "textures/blocks/dw_text_face_18"
+    },
+    "dw_text_face_19": {
+      "textures": "textures/blocks/dw_text_face_19"
+    },
+    "dw_text_face_20": {
+      "textures": "textures/blocks/dw_text_face_20"
+    },
+    "dw_text_face_21": {
+      "textures": "textures/blocks/dw_text_face_21"
+    },
+    "dw_text_face_22": {
+      "textures": "textures/blocks/dw_text_face_22"
+    },
+    "dw_text_face_23": {
+      "textures": "textures/blocks/dw_text_face_23"
+    },
+    "dw_text_face_24": {
+      "textures": "textures/blocks/dw_text_face_24"
+    },
+    "dw_text_face_25": {
+      "textures": "textures/blocks/dw_text_face_25"
+    },
+    "dw_text_face_26": {
+      "textures": "textures/blocks/dw_text_face_26"
+    },
+    "dw_text_face_27": {
+      "textures": "textures/blocks/dw_text_face_27"
+    },
+    "dw_text_face_28": {
+      "textures": "textures/blocks/dw_text_face_28"
+    },
+    "dw_text_face_29": {
+      "textures": "textures/blocks/dw_text_face_29"
+    },
+    "dw_text_face_30": {
+      "textures": "textures/blocks/dw_text_face_30"
+    },
+    "dw_text_face_31": {
+      "textures": "textures/blocks/dw_text_face_31"
+    },
+    "dw_text_face_32": {
+      "textures": "textures/blocks/dw_text_face_32"
+    },
+    "dw_text_face_33": {
+      "textures": "textures/blocks/dw_text_face_33"
+    },
+    "dw_text_face_34": {
+      "textures": "textures/blocks/dw_text_face_34"
+    },
+    "dw_text_face_35": {
+      "textures": "textures/blocks/dw_text_face_35"
+    },
+    "dw_text_face_36": {
+      "textures": "textures/blocks/dw_text_face_36"
+    },
+    "dw_text_face_37": {
+      "textures": "textures/blocks/dw_text_face_37"
+    },
+    "dw_text_face_38": {
+      "textures": "textures/blocks/dw_text_face_38"
+    },
+    "dw_text_face_39": {
+      "textures": "textures/blocks/dw_text_face_39"
+    },
+    "dw_text_face_40": {
+      "textures": "textures/blocks/dw_text_face_40"
+    },
+    "dw_text_face_41": {
+      "textures": "textures/blocks/dw_text_face_41"
+    },
+    "dw_text_face_42": {
+      "textures": "textures/blocks/dw_text_face_42"
+    },
+    "dw_text_face_43": {
+      "textures": "textures/blocks/dw_text_face_43"
+    },
+    "dw_text_face_44": {
+      "textures": "textures/blocks/dw_text_face_44"
+    },
+    "dw_text_face_45": {
+      "textures": "textures/blocks/dw_text_face_45"
+    },
+    "dw_text_face_46": {
+      "textures": "textures/blocks/dw_text_face_46"
+    },
+    "dw_text_face_47": {
+      "textures": "textures/blocks/dw_text_face_47"
+    },
+    "dw_text_face_48": {
+      "textures": "textures/blocks/dw_text_face_48"
+    },
+    "dw_text_face_49": {
+      "textures": "textures/blocks/dw_text_face_49"
+    },
+    "dw_text_face_50": {
+      "textures": "textures/blocks/dw_text_face_50"
+    },
+    "dw_text_face_51": {
+      "textures": "textures/blocks/dw_text_face_51"
+    },
+    "dw_text_face_52": {
+      "textures": "textures/blocks/dw_text_face_52"
+    },
+    "dw_text_face_53": {
+      "textures": "textures/blocks/dw_text_face_53"
+    },
+    "dw_text_face_54": {
+      "textures": "textures/blocks/dw_text_face_54"
+    },
+    "dw_text_face_55": {
+      "textures": "textures/blocks/dw_text_face_55"
+    },
+    "dw_text_face_56": {
+      "textures": "textures/blocks/dw_text_face_56"
+    },
+    "dw_text_face_57": {
+      "textures": "textures/blocks/dw_text_face_57"
+    },
+    "dw_text_face_58": {
+      "textures": "textures/blocks/dw_text_face_58"
+    },
+    "dw_text_face_59": {
+      "textures": "textures/blocks/dw_text_face_59"
+    },
+    "dw_text_face_60": {
+      "textures": "textures/blocks/dw_text_face_60"
+    },
+    "dw_text_face_61": {
+      "textures": "textures/blocks/dw_text_face_61"
+    },
+    "dw_text_face_62": {
+      "textures": "textures/blocks/dw_text_face_62"
+    },
+    "dw_text_face_63": {
+      "textures": "textures/blocks/dw_text_face_63"
+    },
+    "dw_text_face_64": {
+      "textures": "textures/blocks/dw_text_face_64"
+    },
+    "dw_text_face_65": {
+      "textures": "textures/blocks/dw_text_face_65"
+    },
+    "dw_text_face_66": {
+      "textures": "textures/blocks/dw_text_face_66"
+    },
+    "dw_text_face_67": {
+      "textures": "textures/blocks/dw_text_face_67"
+    },
+    "dw_text_face_68": {
+      "textures": "textures/blocks/dw_text_face_68"
+    },
+    "dw_text_face_69": {
+      "textures": "textures/blocks/dw_text_face_69"
+    },
+    "dw_text_face_70": {
+      "textures": "textures/blocks/dw_text_face_70"
+    },
+    "dw_text_face_71": {
+      "textures": "textures/blocks/dw_text_face_71"
+    },
+    "dw_text_face_72": {
+      "textures": "textures/blocks/dw_text_face_72"
+    },
+    "dw_text_face_73": {
+      "textures": "textures/blocks/dw_text_face_73"
+    },
+    "dw_text_face_74": {
+      "textures": "textures/blocks/dw_text_face_74"
+    },
+    "dw_text_face_75": {
+      "textures": "textures/blocks/dw_text_face_75"
+    },
+    "dw_text_face_76": {
+      "textures": "textures/blocks/dw_text_face_76"
+    },
+    "dw_text_face_77": {
+      "textures": "textures/blocks/dw_text_face_77"
+    },
+    "dw_text_face_78": {
+      "textures": "textures/blocks/dw_text_face_78"
+    },
+    "dw_text_face_79": {
+      "textures": "textures/blocks/dw_text_face_79"
+    },
+    "dw_text_face_80": {
+      "textures": "textures/blocks/dw_text_face_80"
+    },
+    "dw_text_face_icon": {
+      "textures": "textures/blocks/dw_text_face_icon"
+    },
+    "dw_text_no_fire_icon": {
+      "textures": "textures/blocks/dw_text_no_fire_icon"
+    },
+    "dw_text_hp_gas_icon": {
+      "textures": "textures/blocks/dw_text_hp_gas_icon"
+    },
+    "dw_text_no_hazmat_icon": {
+      "textures": "textures/blocks/dw_text_no_hazmat_icon"
+    },
+    "dw_text_substation_icon": {
+      "textures": "textures/blocks/dw_text_substation_icon"
+    },
+    "dw_text_no_entry_icon": {
+      "textures": "textures/blocks/dw_text_no_entry_icon"
+    },
+    "dw_text_staff_only_icon": {
+      "textures": "textures/blocks/dw_text_staff_only_icon"
+    },
+    "dw_text_fire_caution_icon": {
+      "textures": "textures/blocks/dw_text_fire_caution_icon"
+    },
+    "dw_text_watch_step_icon": {
+      "textures": "textures/blocks/dw_text_watch_step_icon"
+    },
+    "dw_text_watch_head_icon": {
+      "textures": "textures/blocks/dw_text_watch_head_icon"
+    },
+    "dw_text_shock_icon": {
+      "textures": "textures/blocks/dw_text_shock_icon"
+    },
+    "dw_text_caught_icon": {
+      "textures": "textures/blocks/dw_text_caught_icon"
+    },
+    "dw_text_high_voltage_icon": {
+      "textures": "textures/blocks/dw_text_high_voltage_icon"
+    },
+    "dw_text_oxygen_icon": {
+      "textures": "textures/blocks/dw_text_oxygen_icon"
+    },
+    "dw_text_working_icon": {
+      "textures": "textures/blocks/dw_text_working_icon"
+    },
+    "dw_text_safety_first_icon": {
+      "textures": "textures/blocks/dw_text_safety_first_icon"
+    },
+    "dw_text_tidy_icon": {
+      "textures": "textures/blocks/dw_text_tidy_icon"
+    },
+    "dw_text_e_stop_icon": {
+      "textures": "textures/blocks/dw_text_e_stop_icon"
+    },
+    "dw_text_ticket_icon": {
+      "textures": "textures/blocks/dw_text_ticket_icon"
+    },
+    "dw_text_gate_icon": {
+      "textures": "textures/blocks/dw_text_gate_icon"
+    },
+    "dw_text_platform_icon": {
+      "textures": "textures/blocks/dw_text_platform_icon"
+    },
+    "dw_text_transfer_icon": {
+      "textures": "textures/blocks/dw_text_transfer_icon"
+    },
+    "dw_text_track_1_icon": {
+      "textures": "textures/blocks/dw_text_track_1_icon"
+    },
+    "dw_text_track_2_icon": {
+      "textures": "textures/blocks/dw_text_track_2_icon"
+    },
+    "dw_text_track_3_icon": {
+      "textures": "textures/blocks/dw_text_track_3_icon"
+    },
+    "dw_text_track_4_icon": {
+      "textures": "textures/blocks/dw_text_track_4_icon"
+    },
+    "dw_text_toilet_icon": {
+      "textures": "textures/blocks/dw_text_toilet_icon"
+    },
+    "dw_text_waiting_room_icon": {
+      "textures": "textures/blocks/dw_text_waiting_room_icon"
+    },
+    "dw_text_station_exit_icon": {
+      "textures": "textures/blocks/dw_text_station_exit_icon"
+    },
+    "dw_text_no_rushing_icon": {
+      "textures": "textures/blocks/dw_text_no_rushing_icon"
+    },
+    "dw_text_hw_exit_icon": {
+      "textures": "textures/blocks/dw_text_hw_exit_icon"
+    },
+    "dw_text_tollgate_icon": {
+      "textures": "textures/blocks/dw_text_tollgate_icon"
+    },
+    "dw_text_service_area_icon": {
+      "textures": "textures/blocks/dw_text_service_area_icon"
+    },
+    "dw_text_parking_area_icon": {
+      "textures": "textures/blocks/dw_text_parking_area_icon"
+    },
+    "dw_text_jct_icon": {
+      "textures": "textures/blocks/dw_text_jct_icon"
+    },
+    "dw_text_ic_icon": {
+      "textures": "textures/blocks/dw_text_ic_icon"
+    },
+    "dw_text_sos_phone_icon": {
+      "textures": "textures/blocks/dw_text_sos_phone_icon"
+    },
+    "dw_text_emergency_bay_icon": {
+      "textures": "textures/blocks/dw_text_emergency_bay_icon"
+    },
+    "dw_text_road_work_icon": {
+      "textures": "textures/blocks/dw_text_road_work_icon"
+    },
+    "dw_text_speed_50_icon": {
+      "textures": "textures/blocks/dw_text_speed_50_icon"
+    },
+    "dw_text_speed_80_icon": {
+      "textures": "textures/blocks/dw_text_speed_80_icon"
+    },
+    "dw_text_speed_100_icon": {
+      "textures": "textures/blocks/dw_text_speed_100_icon"
+    },
+    "dw_text_road_closed_icon": {
+      "textures": "textures/blocks/dw_text_road_closed_icon"
+    },
+    "dw_text_do_not_enter_icon": {
+      "textures": "textures/blocks/dw_text_do_not_enter_icon"
+    },
+    "dw_text_stop_icon": {
+      "textures": "textures/blocks/dw_text_stop_icon"
+    },
+    "dw_text_controlled_area_icon": {
+      "textures": "textures/blocks/dw_text_controlled_area_icon"
+    },
+    "dw_text_experiment_icon": {
+      "textures": "textures/blocks/dw_text_experiment_icon"
+    },
+    "dw_text_no_photo_icon": {
+      "textures": "textures/blocks/dw_text_no_photo_icon"
+    },
+    "dw_text_no_food_icon": {
+      "textures": "textures/blocks/dw_text_no_food_icon"
+    },
+    "dw_text_wear_ppe_icon": {
+      "textures": "textures/blocks/dw_text_wear_ppe_icon"
+    },
+    "dw_text_wear_goggles_icon": {
+      "textures": "textures/blocks/dw_text_wear_goggles_icon"
+    },
+    "dw_text_cleanroom_icon": {
+      "textures": "textures/blocks/dw_text_cleanroom_icon"
+    },
+    "dw_text_ln2_icon": {
+      "textures": "textures/blocks/dw_text_ln2_icon"
+    },
+    "dw_text_lab_room_icon": {
+      "textures": "textures/blocks/dw_text_lab_room_icon"
+    },
+    "dw_text_hazmat_store_icon": {
+      "textures": "textures/blocks/dw_text_hazmat_store_icon"
+    },
+    "dw_text_road_tokyo_icon": {
+      "textures": "textures/blocks/dw_text_road_tokyo_icon"
+    },
+    "dw_text_road_kanagawa_icon": {
+      "textures": "textures/blocks/dw_text_road_kanagawa_icon"
+    },
+    "dw_text_road_yokohama_icon": {
+      "textures": "textures/blocks/dw_text_road_yokohama_icon"
+    },
+    "dw_text_road_kawasaki_icon": {
+      "textures": "textures/blocks/dw_text_road_kawasaki_icon"
+    },
+    "dw_text_road_atsugi_icon": {
+      "textures": "textures/blocks/dw_text_road_atsugi_icon"
+    },
+    "dw_text_road_shizuoka_icon": {
+      "textures": "textures/blocks/dw_text_road_shizuoka_icon"
+    },
+    "dw_text_road_nagoya_icon": {
+      "textures": "textures/blocks/dw_text_road_nagoya_icon"
+    },
+    "dw_text_road_osaka_icon": {
+      "textures": "textures/blocks/dw_text_road_osaka_icon"
+    },
+    "dw_text_road_chiba_icon": {
+      "textures": "textures/blocks/dw_text_road_chiba_icon"
+    },
+    "dw_text_road_saitama_icon": {
+      "textures": "textures/blocks/dw_text_road_saitama_icon"
+    },
+    "dw_text_sch_staff_room_icon": {
+      "textures": "textures/blocks/dw_text_sch_staff_room_icon"
+    },
+    "dw_text_sch_principal_icon": {
+      "textures": "textures/blocks/dw_text_sch_principal_icon"
+    },
+    "dw_text_sch_nurse_icon": {
+      "textures": "textures/blocks/dw_text_sch_nurse_icon"
+    },
+    "dw_text_sch_library_icon": {
+      "textures": "textures/blocks/dw_text_sch_library_icon"
+    },
+    "dw_text_sch_music_icon": {
+      "textures": "textures/blocks/dw_text_sch_music_icon"
+    },
+    "dw_text_sch_science_icon": {
+      "textures": "textures/blocks/dw_text_sch_science_icon"
+    },
+    "dw_text_sch_home_ec_icon": {
+      "textures": "textures/blocks/dw_text_sch_home_ec_icon"
+    },
+    "dw_text_sch_art_icon": {
+      "textures": "textures/blocks/dw_text_sch_art_icon"
+    },
+    "dw_text_sch_gym_icon": {
+      "textures": "textures/blocks/dw_text_sch_gym_icon"
+    },
+    "dw_text_sch_broadcast_icon": {
+      "textures": "textures/blocks/dw_text_sch_broadcast_icon"
+    },
+    "dw_text_sch_entrance_hall_icon": {
+      "textures": "textures/blocks/dw_text_sch_entrance_hall_icon"
+    },
+    "dw_text_sch_student_council_icon": {
+      "textures": "textures/blocks/dw_text_sch_student_council_icon"
+    },
+    "dw_text_sch_computer_icon": {
+      "textures": "textures/blocks/dw_text_sch_computer_icon"
+    },
+    "dw_text_sch_class_1_1_icon": {
+      "textures": "textures/blocks/dw_text_sch_class_1_1_icon"
+    },
+    "dw_text_sch_class_1_2_icon": {
+      "textures": "textures/blocks/dw_text_sch_class_1_2_icon"
+    },
+    "dw_text_sch_class_1_3_icon": {
+      "textures": "textures/blocks/dw_text_sch_class_1_3_icon"
+    },
+    "dw_text_sch_class_2_1_icon": {
+      "textures": "textures/blocks/dw_text_sch_class_2_1_icon"
+    },
+    "dw_text_sch_class_2_2_icon": {
+      "textures": "textures/blocks/dw_text_sch_class_2_2_icon"
+    },
+    "dw_text_sch_class_2_3_icon": {
+      "textures": "textures/blocks/dw_text_sch_class_2_3_icon"
+    },
+    "dw_text_sch_class_3_1_icon": {
+      "textures": "textures/blocks/dw_text_sch_class_3_1_icon"
+    },
+    "dw_text_sch_class_3_2_icon": {
+      "textures": "textures/blocks/dw_text_sch_class_3_2_icon"
+    },
+    "dw_text_sch_class_3_3_icon": {
+      "textures": "textures/blocks/dw_text_sch_class_3_3_icon"
+    },
+    "dw_text_sch_no_running_icon": {
+      "textures": "textures/blocks/dw_text_sch_no_running_icon"
+    },
+    "dw_text_st_north_icon": {
+      "textures": "textures/blocks/dw_text_st_north_icon"
+    },
+    "dw_text_st_south_icon": {
+      "textures": "textures/blocks/dw_text_st_south_icon"
+    },
+    "dw_text_st_east_icon": {
+      "textures": "textures/blocks/dw_text_st_east_icon"
+    },
+    "dw_text_st_west_icon": {
+      "textures": "textures/blocks/dw_text_st_west_icon"
+    },
+    "dw_text_st_elevator_icon": {
+      "textures": "textures/blocks/dw_text_st_elevator_icon"
+    },
+    "dw_text_st_escalator_icon": {
+      "textures": "textures/blocks/dw_text_st_escalator_icon"
+    },
+    "dw_text_st_locker_icon": {
+      "textures": "textures/blocks/dw_text_st_locker_icon"
+    },
+    "dw_text_st_staff_icon": {
+      "textures": "textures/blocks/dw_text_st_staff_icon"
+    },
+    "dw_text_st_fare_icon": {
+      "textures": "textures/blocks/dw_text_st_fare_icon"
+    },
+    "dw_text_st_priority_icon": {
+      "textures": "textures/blocks/dw_text_st_priority_icon"
+    },
+    "dw_text_st_women_icon": {
+      "textures": "textures/blocks/dw_text_st_women_icon"
+    },
+    "dw_text_st_local_icon": {
+      "textures": "textures/blocks/dw_text_st_local_icon"
+    },
+    "dw_text_st_rapid_icon": {
+      "textures": "textures/blocks/dw_text_st_rapid_icon"
+    },
+    "dw_text_st_express_icon": {
+      "textures": "textures/blocks/dw_text_st_express_icon"
+    },
+    "dw_text_st_limited_icon": {
+      "textures": "textures/blocks/dw_text_st_limited_icon"
+    },
+    "dw_text_bld_reception_icon": {
+      "textures": "textures/blocks/dw_text_bld_reception_icon"
+    },
+    "dw_text_bld_meeting_icon": {
+      "textures": "textures/blocks/dw_text_bld_meeting_icon"
+    },
+    "dw_text_bld_guest_icon": {
+      "textures": "textures/blocks/dw_text_bld_guest_icon"
+    },
+    "dw_text_bld_office_icon": {
+      "textures": "textures/blocks/dw_text_bld_office_icon"
+    },
+    "dw_text_bld_president_icon": {
+      "textures": "textures/blocks/dw_text_bld_president_icon"
+    },
+    "dw_text_bld_locker_room_icon": {
+      "textures": "textures/blocks/dw_text_bld_locker_room_icon"
+    },
+    "dw_text_bld_break_room_icon": {
+      "textures": "textures/blocks/dw_text_bld_break_room_icon"
+    },
+    "dw_text_bld_kitchen_icon": {
+      "textures": "textures/blocks/dw_text_bld_kitchen_icon"
+    },
+    "dw_text_bld_server_icon": {
+      "textures": "textures/blocks/dw_text_bld_server_icon"
+    },
+    "dw_text_bld_stairs_icon": {
+      "textures": "textures/blocks/dw_text_bld_stairs_icon"
+    },
+    "dw_text_bld_warehouse_icon": {
+      "textures": "textures/blocks/dw_text_bld_warehouse_icon"
+    },
+    "dw_text_bld_smoking_icon": {
+      "textures": "textures/blocks/dw_text_bld_smoking_icon"
+    },
+    "dw_text_bld_fire_escape_icon": {
+      "textures": "textures/blocks/dw_text_bld_fire_escape_icon"
+    },
+    "dw_text_bld_open_now_icon": {
+      "textures": "textures/blocks/dw_text_bld_open_now_icon"
+    },
+    "dw_text_bld_preparing_icon": {
+      "textures": "textures/blocks/dw_text_bld_preparing_icon"
+    },
+    "dw_text_bld_open_icon": {
+      "textures": "textures/blocks/dw_text_bld_open_icon"
+    },
+    "dw_text_bld_closed_icon": {
+      "textures": "textures/blocks/dw_text_bld_closed_icon"
+    },
+    "dw_text_road_d00_0": {
+      "textures": "textures/blocks/dw_text_road_d00_0"
+    },
+    "dw_text_road_d01_0": {
+      "textures": "textures/blocks/dw_text_road_d01_0"
+    },
+    "dw_text_road_d02_0": {
+      "textures": "textures/blocks/dw_text_road_d02_0"
+    },
+    "dw_text_road_d03_0": {
+      "textures": "textures/blocks/dw_text_road_d03_0"
+    },
+    "dw_text_road_d04_0": {
+      "textures": "textures/blocks/dw_text_road_d04_0"
+    },
+    "dw_text_road_d05_0": {
+      "textures": "textures/blocks/dw_text_road_d05_0"
+    },
+    "dw_text_road_d06_0": {
+      "textures": "textures/blocks/dw_text_road_d06_0"
+    },
+    "dw_text_road_d07_0": {
+      "textures": "textures/blocks/dw_text_road_d07_0"
+    },
+    "dw_text_road_d08_0": {
+      "textures": "textures/blocks/dw_text_road_d08_0"
+    },
+    "dw_text_road_d09_0": {
+      "textures": "textures/blocks/dw_text_road_d09_0"
+    },
+    "dw_text_road_d10_0": {
+      "textures": "textures/blocks/dw_text_road_d10_0"
+    },
+    "dw_text_road_d11_0": {
+      "textures": "textures/blocks/dw_text_road_d11_0"
+    },
+    "dw_text_road_d12_0": {
+      "textures": "textures/blocks/dw_text_road_d12_0"
+    },
+    "dw_text_road_d13_0": {
+      "textures": "textures/blocks/dw_text_road_d13_0"
+    },
+    "dw_text_road_d14_0": {
+      "textures": "textures/blocks/dw_text_road_d14_0"
+    },
+    "dw_text_road_d15_0": {
+      "textures": "textures/blocks/dw_text_road_d15_0"
+    },
+    "dw_text_road_d16_0": {
+      "textures": "textures/blocks/dw_text_road_d16_0"
+    },
+    "dw_text_road_d17_0": {
+      "textures": "textures/blocks/dw_text_road_d17_0"
+    },
+    "dw_text_road_d18_0": {
+      "textures": "textures/blocks/dw_text_road_d18_0"
+    },
+    "dw_text_road_d19_0": {
+      "textures": "textures/blocks/dw_text_road_d19_0"
+    },
+    "dw_text_road_d20_0": {
+      "textures": "textures/blocks/dw_text_road_d20_0"
+    },
+    "dw_text_road_d21_0": {
+      "textures": "textures/blocks/dw_text_road_d21_0"
+    },
+    "dw_text_road_d22_0": {
+      "textures": "textures/blocks/dw_text_road_d22_0"
+    },
+    "dw_text_road_d23_0": {
+      "textures": "textures/blocks/dw_text_road_d23_0"
+    },
+    "dw_text_road_d24_0": {
+      "textures": "textures/blocks/dw_text_road_d24_0"
+    },
+    "dw_text_road_d25_0": {
+      "textures": "textures/blocks/dw_text_road_d25_0"
+    },
+    "dw_text_road_d26_0": {
+      "textures": "textures/blocks/dw_text_road_d26_0"
+    },
+    "dw_text_road_d27_0": {
+      "textures": "textures/blocks/dw_text_road_d27_0"
+    },
+    "dw_text_road_d28_0": {
+      "textures": "textures/blocks/dw_text_road_d28_0"
+    },
+    "dw_text_road_d29_0": {
+      "textures": "textures/blocks/dw_text_road_d29_0"
+    },
+    "dw_text_road_d30_0": {
+      "textures": "textures/blocks/dw_text_road_d30_0"
+    },
+    "dw_text_road_d31_0": {
+      "textures": "textures/blocks/dw_text_road_d31_0"
+    },
+    "dw_text_road_d32_0": {
+      "textures": "textures/blocks/dw_text_road_d32_0"
+    },
+    "dw_text_road_d33_0": {
+      "textures": "textures/blocks/dw_text_road_d33_0"
+    },
+    "dw_text_road_d34_0": {
+      "textures": "textures/blocks/dw_text_road_d34_0"
+    },
+    "dw_text_road_d35_0": {
+      "textures": "textures/blocks/dw_text_road_d35_0"
+    },
+    "dw_text_road_d36_0": {
+      "textures": "textures/blocks/dw_text_road_d36_0"
+    },
+    "dw_text_road_d37_0": {
+      "textures": "textures/blocks/dw_text_road_d37_0"
+    },
+    "dw_text_road_d38_0": {
+      "textures": "textures/blocks/dw_text_road_d38_0"
+    },
+    "dw_text_road_d39_0": {
+      "textures": "textures/blocks/dw_text_road_d39_0"
+    },
+    "dw_text_road_d40_0": {
+      "textures": "textures/blocks/dw_text_road_d40_0"
+    },
+    "dw_text_road_d41_0": {
+      "textures": "textures/blocks/dw_text_road_d41_0"
+    },
+    "dw_text_road_d42_0": {
+      "textures": "textures/blocks/dw_text_road_d42_0"
+    },
+    "dw_text_road_d43_0": {
+      "textures": "textures/blocks/dw_text_road_d43_0"
+    },
+    "dw_text_road_d44_0": {
+      "textures": "textures/blocks/dw_text_road_d44_0"
+    },
+    "dw_text_road_d45_0": {
+      "textures": "textures/blocks/dw_text_road_d45_0"
+    },
+    "dw_text_road_d46_0": {
+      "textures": "textures/blocks/dw_text_road_d46_0"
+    },
+    "dw_text_road_d47_0": {
+      "textures": "textures/blocks/dw_text_road_d47_0"
+    },
+    "dw_text_road_d48_0": {
+      "textures": "textures/blocks/dw_text_road_d48_0"
+    },
+    "dw_text_road_d49_0": {
+      "textures": "textures/blocks/dw_text_road_d49_0"
+    },
+    "dw_text_road_d50_0": {
+      "textures": "textures/blocks/dw_text_road_d50_0"
+    },
+    "dw_text_road_d51_0": {
+      "textures": "textures/blocks/dw_text_road_d51_0"
+    },
+    "dw_text_road_d52_0": {
+      "textures": "textures/blocks/dw_text_road_d52_0"
+    },
+    "dw_text_road_d53_0": {
+      "textures": "textures/blocks/dw_text_road_d53_0"
+    },
+    "dw_text_road_d54_0": {
+      "textures": "textures/blocks/dw_text_road_d54_0"
+    },
+    "dw_text_road_d55_0": {
+      "textures": "textures/blocks/dw_text_road_d55_0"
+    },
+    "dw_text_road_d56_0": {
+      "textures": "textures/blocks/dw_text_road_d56_0"
+    },
+    "dw_text_road_d57_0": {
+      "textures": "textures/blocks/dw_text_road_d57_0"
+    },
+    "dw_text_road_d58_0": {
+      "textures": "textures/blocks/dw_text_road_d58_0"
+    },
+    "dw_text_road_d59_0": {
+      "textures": "textures/blocks/dw_text_road_d59_0"
+    },
+    "dw_text_road_d60_0": {
+      "textures": "textures/blocks/dw_text_road_d60_0"
+    },
+    "dw_text_road_d61_0": {
+      "textures": "textures/blocks/dw_text_road_d61_0"
+    },
+    "dw_text_road_d62_0": {
+      "textures": "textures/blocks/dw_text_road_d62_0"
+    },
+    "dw_text_road_d63_0": {
+      "textures": "textures/blocks/dw_text_road_d63_0"
+    },
+    "dw_text_road_d64_0": {
+      "textures": "textures/blocks/dw_text_road_d64_0"
+    },
+    "dw_text_road_d65_0": {
+      "textures": "textures/blocks/dw_text_road_d65_0"
+    },
+    "dw_text_road_d66_0": {
+      "textures": "textures/blocks/dw_text_road_d66_0"
+    },
+    "dw_text_road_d67_0": {
+      "textures": "textures/blocks/dw_text_road_d67_0"
+    },
+    "dw_text_road_d68_0": {
+      "textures": "textures/blocks/dw_text_road_d68_0"
+    },
+    "dw_text_road_d69_0": {
+      "textures": "textures/blocks/dw_text_road_d69_0"
+    },
+    "dw_text_road_d70_0": {
+      "textures": "textures/blocks/dw_text_road_d70_0"
+    },
+    "dw_text_road_d71_0": {
+      "textures": "textures/blocks/dw_text_road_d71_0"
+    },
+    "dw_text_road_d72_0": {
+      "textures": "textures/blocks/dw_text_road_d72_0"
+    },
+    "dw_text_road_d73_0": {
+      "textures": "textures/blocks/dw_text_road_d73_0"
+    },
+    "dw_text_road_d74_0": {
+      "textures": "textures/blocks/dw_text_road_d74_0"
+    },
+    "dw_text_road_d75_0": {
+      "textures": "textures/blocks/dw_text_road_d75_0"
+    },
+    "dw_text_road_d76_0": {
+      "textures": "textures/blocks/dw_text_road_d76_0"
+    },
+    "dw_text_road_d77_0": {
+      "textures": "textures/blocks/dw_text_road_d77_0"
+    },
+    "dw_text_road_d78_0": {
+      "textures": "textures/blocks/dw_text_road_d78_0"
+    },
+    "dw_text_road_d79_0": {
+      "textures": "textures/blocks/dw_text_road_d79_0"
+    },
+    "dw_text_road_d80_0": {
+      "textures": "textures/blocks/dw_text_road_d80_0"
+    },
+    "dw_text_road_d81_0": {
+      "textures": "textures/blocks/dw_text_road_d81_0"
+    },
+    "dw_text_road_d82_0": {
+      "textures": "textures/blocks/dw_text_road_d82_0"
+    },
+    "dw_text_road_d83_0": {
+      "textures": "textures/blocks/dw_text_road_d83_0"
+    },
+    "dw_text_road_d84_0": {
+      "textures": "textures/blocks/dw_text_road_d84_0"
+    },
+    "dw_text_road_d85_0": {
+      "textures": "textures/blocks/dw_text_road_d85_0"
+    },
+    "dw_text_road_d86_0": {
+      "textures": "textures/blocks/dw_text_road_d86_0"
+    },
+    "dw_text_road_d87_0": {
+      "textures": "textures/blocks/dw_text_road_d87_0"
+    },
+    "dw_text_road_d88_0": {
+      "textures": "textures/blocks/dw_text_road_d88_0"
+    },
+    "dw_text_road_d89_0": {
+      "textures": "textures/blocks/dw_text_road_d89_0"
+    },
+    "dw_text_road_d90_0": {
+      "textures": "textures/blocks/dw_text_road_d90_0"
+    },
+    "dw_text_road_d91_0": {
+      "textures": "textures/blocks/dw_text_road_d91_0"
+    },
+    "dw_text_road_d92_0": {
+      "textures": "textures/blocks/dw_text_road_d92_0"
+    },
+    "dw_text_road_d93_0": {
+      "textures": "textures/blocks/dw_text_road_d93_0"
+    },
+    "dw_text_road_d94_0": {
+      "textures": "textures/blocks/dw_text_road_d94_0"
+    },
+    "dw_text_road_d95_0": {
+      "textures": "textures/blocks/dw_text_road_d95_0"
+    },
+    "dw_text_road_d96_0": {
+      "textures": "textures/blocks/dw_text_road_d96_0"
+    },
+    "dw_text_road_d97_0": {
+      "textures": "textures/blocks/dw_text_road_d97_0"
+    },
+    "dw_text_road_d98_0": {
+      "textures": "textures/blocks/dw_text_road_d98_0"
+    },
+    "dw_text_road_d99_0": {
+      "textures": "textures/blocks/dw_text_road_d99_0"
+    },
+    "dw_text_road_r0_0": {
+      "textures": "textures/blocks/dw_text_road_r0_0"
+    },
+    "dw_text_road_r1_0": {
+      "textures": "textures/blocks/dw_text_road_r1_0"
+    },
+    "dw_text_road_r2_0": {
+      "textures": "textures/blocks/dw_text_road_r2_0"
+    },
+    "dw_text_road_r3_0": {
+      "textures": "textures/blocks/dw_text_road_r3_0"
+    },
+    "dw_text_road_r4_0": {
+      "textures": "textures/blocks/dw_text_road_r4_0"
+    },
+    "dw_text_road_r5_0": {
+      "textures": "textures/blocks/dw_text_road_r5_0"
+    },
+    "dw_text_road_r6_0": {
+      "textures": "textures/blocks/dw_text_road_r6_0"
+    },
+    "dw_text_road_r7_0": {
+      "textures": "textures/blocks/dw_text_road_r7_0"
+    },
+    "dw_text_road_r8_0": {
+      "textures": "textures/blocks/dw_text_road_r8_0"
+    },
+    "dw_text_road_r9_0": {
+      "textures": "textures/blocks/dw_text_road_r9_0"
+    }
+  }
+}

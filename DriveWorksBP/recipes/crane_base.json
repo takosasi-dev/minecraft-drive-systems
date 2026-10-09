@@ -1,0 +1,16 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": { "identifier": "driveworks:recipe_crane_base" },
+    "tags": [ "crafting_table" ],
+    "unlock": [ { "item": "minecraft:piston" } ],
+    "ingredients": [
+      { "item": "minecraft:iron_ingot" },
+      { "item": "minecraft:iron_ingot" },
+      { "item": "minecraft:iron_ingot" },
+      { "item": "minecraft:redstone" },
+      { "item": "minecraft:piston" }
+    ],
+    "result": { "item": "driveworks:crane_base", "count": 1 }
+  }
+}

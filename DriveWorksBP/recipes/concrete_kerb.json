@@ -1,0 +1,28 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "driveworks:recipe_concrete_kerb"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:iron_ingot"
+      }
+    ],
+    "ingredients": [
+      {
+        "item": "driveworks:concrete_panel"
+      },
+      {
+        "item": "driveworks:concrete_panel"
+      }
+    ],
+    "result": {
+      "item": "driveworks:concrete_kerb",
+      "count": 4
+    }
+  }
+}

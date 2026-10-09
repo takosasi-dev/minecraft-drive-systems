@@ -1,0 +1,31 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "driveworks:recipe_parking_line"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:iron_ingot"
+      }
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:white_dye"
+      },
+      {
+        "item": "minecraft:white_dye"
+      },
+      {
+        "item": "driveworks:asphalt"
+      }
+    ],
+    "result": {
+      "item": "driveworks:parking_line",
+      "count": 4
+    }
+  }
+}

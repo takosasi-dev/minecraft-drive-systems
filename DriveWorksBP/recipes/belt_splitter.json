@@ -1,0 +1,14 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": { "identifier": "driveworks:recipe_belt_splitter" },
+    "tags": [ "crafting_table" ],
+    "unlock": [ { "item": "driveworks:belt" } ],
+    "ingredients": [
+      { "item": "driveworks:belt" },
+      { "item": "driveworks:belt" },
+      { "item": "minecraft:redstone" }
+    ],
+    "result": { "item": "driveworks:belt_splitter", "count": 1 }
+  }
+}

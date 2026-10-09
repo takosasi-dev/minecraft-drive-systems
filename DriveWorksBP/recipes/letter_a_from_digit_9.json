@@ -1,0 +1,25 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "driveworks:recipe_letter_a_from_digit_9"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:iron_ingot"
+      }
+    ],
+    "ingredients": [
+      {
+        "item": "driveworks:digit_9"
+      }
+    ],
+    "result": {
+      "item": "driveworks:letter_a",
+      "count": 1
+    }
+  }
+}

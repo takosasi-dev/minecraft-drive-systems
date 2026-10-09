@@ -1,0 +1,25 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "driveworks:recipe_sign_laser__to__explosive"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "unlock": [
+      {
+        "item": "driveworks:sign_laser"
+      }
+    ],
+    "ingredients": [
+      {
+        "item": "driveworks:sign_laser"
+      }
+    ],
+    "result": {
+      "item": "driveworks:sign_explosive",
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "driveworks:recipe_sign_o_explosive__to__ghs_environment"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "unlock": [
+      {
+        "item": "driveworks:sign_o_explosive"
+      }
+    ],
+    "ingredients": [
+      {
+        "item": "driveworks:sign_o_explosive"
+      }
+    ],
+    "result": {
+      "item": "driveworks:sign_ghs_environment",
+      "count": 1
+    }
+  }
+}

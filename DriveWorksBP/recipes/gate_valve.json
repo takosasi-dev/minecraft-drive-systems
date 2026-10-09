@@ -1,0 +1,14 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": { "identifier": "driveworks:recipe_gate_valve" },
+    "tags": [ "crafting_table" ],
+    "unlock": [ { "item": "minecraft:bucket" } ],
+    "ingredients": [
+      { "item": "minecraft:bucket" },
+      { "item": "minecraft:iron_ingot" },
+      { "item": "minecraft:red_dye" }
+    ],
+    "result": { "item": "driveworks:gate_valve", "count": 1 }
+  }
+}

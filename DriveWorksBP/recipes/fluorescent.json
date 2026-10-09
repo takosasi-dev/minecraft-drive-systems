@@ -1,0 +1,25 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "driveworks:recipe_fluorescent"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "unlock": [
+      {
+        "item": "driveworks:work_lamp"
+      }
+    ],
+    "ingredients": [
+      {
+        "item": "driveworks:work_lamp"
+      }
+    ],
+    "result": {
+      "item": "driveworks:fluorescent",
+      "count": 1
+    }
+  }
+}

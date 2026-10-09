@@ -1,0 +1,15 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "driveworks:gear_waterwheel",
+      "materials": { "default": "entity_alphatest" },
+      "textures": { "default": "textures/entity/dw_waterwheel" },
+      "geometry": { "default": "geometry.dw_waterwheel" },
+      "animations": { "spin": "animation.dw.gear.spin" },
+      "scripts": { "animate": [ "spin" ] },
+      "render_controllers": [ "controller.render.dw_default" ],
+      "spawn_egg": { "base_color": "#8a6a3c", "overlay_color": "#4f9ec4" }
+    }
+  }
+}

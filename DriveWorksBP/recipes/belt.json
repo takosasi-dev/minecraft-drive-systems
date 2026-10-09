@@ -1,0 +1,16 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": { "identifier": "driveworks:recipe_belt" },
+    "tags": [ "crafting_table" ],
+    "unlock": [ { "item": "minecraft:leather" } ],
+    "ingredients": [
+      { "item": "minecraft:leather" },
+      { "item": "minecraft:leather" },
+      { "item": "minecraft:stick" },
+      { "item": "minecraft:stick" },
+      { "item": "minecraft:iron_ingot" }
+    ],
+    "result": { "item": "driveworks:belt", "count": 4 }
+  }
+}

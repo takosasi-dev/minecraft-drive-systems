@@ -1,0 +1,25 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "driveworks:recipe_sign_ghs_health__to__ghs_flame"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "unlock": [
+      {
+        "item": "driveworks:sign_ghs_health"
+      }
+    ],
+    "ingredients": [
+      {
+        "item": "driveworks:sign_ghs_health"
+      }
+    ],
+    "result": {
+      "item": "driveworks:sign_ghs_flame",
+      "count": 1
+    }
+  }
+}

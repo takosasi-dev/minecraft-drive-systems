@@ -1,0 +1,25 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "driveworks:recipe_sign_waste_red__to__ghs_environment"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "unlock": [
+      {
+        "item": "driveworks:sign_waste_red"
+      }
+    ],
+    "ingredients": [
+      {
+        "item": "driveworks:sign_waste_red"
+      }
+    ],
+    "result": {
+      "item": "driveworks:sign_ghs_environment",
+      "count": 1
+    }
+  }
+}

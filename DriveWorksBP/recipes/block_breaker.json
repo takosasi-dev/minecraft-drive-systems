@@ -1,0 +1,16 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": { "identifier": "driveworks:recipe_block_breaker" },
+    "tags": [ "crafting_table" ],
+    "unlock": [ { "item": "minecraft:iron_pickaxe" } ],
+    "ingredients": [
+      { "item": "minecraft:iron_ingot" },
+      { "item": "minecraft:iron_ingot" },
+      { "item": "minecraft:iron_ingot" },
+      { "item": "minecraft:redstone" },
+      { "item": "minecraft:iron_pickaxe" }
+    ],
+    "result": { "item": "driveworks:block_breaker", "count": 1 }
+  }
+}

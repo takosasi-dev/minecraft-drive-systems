@@ -1,0 +1,25 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "driveworks:recipe_big2_sign_explosive"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "unlock": [
+      {
+        "item": "driveworks:sign_explosive"
+      }
+    ],
+    "ingredients": [
+      {
+        "item": "driveworks:sign_explosive"
+      }
+    ],
+    "result": {
+      "item": "driveworks:big2_sign_explosive",
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "driveworks:gear_small",
+      "materials": { "default": "entity_alphatest" },
+      "textures": { "default": "textures/entity/dw_gear" },
+      "geometry": { "default": "geometry.dw_gear_small" },
+      "animations": { "spin": "animation.dw.gear.spin" },
+      "scripts": { "animate": [ "spin" ] },
+      "render_controllers": [ "controller.render.dw_default" ],
+      "spawn_egg": { "base_color": "#8a8f96", "overlay_color": "#c98f2e" }
+    }
+  }
+}

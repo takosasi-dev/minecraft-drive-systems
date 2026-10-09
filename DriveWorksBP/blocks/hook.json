@@ -1,0 +1,23 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:block": {
+    "description": {
+      "identifier": "driveworks:hook",
+      "menu_category": { "category": "items" }
+    },
+    "components": {
+      "minecraft:display_name": "tile.driveworks:hook.name",
+      "minecraft:geometry": "geometry.dw_hook",
+      "minecraft:material_instances": {
+        "*": { "texture": "dw_hook", "render_method": "alpha_test" }
+      },
+      "minecraft:collision_box": { "origin": [-6, 0, -6], "size": [12, 4, 12] },
+      "minecraft:selection_box": { "origin": [-6, 0, -6], "size": [12, 8, 12] },
+      "minecraft:destructible_by_mining": { "seconds_to_destroy": 0.6 },
+      "minecraft:destructible_by_explosion": { "explosion_resistance": 3 },
+      "minecraft:movable": { "movement_type": "immovable" },
+      "minecraft:light_dampening": 0,
+      "minecraft:loot": "loot_tables/empty.json"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "resource_pack_name": "DriveWorksRP",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "dw_gear_wrench": { "textures": "textures/items/dw_gear_wrench" },
+    "dw_guide_book": { "textures": "textures/items/dw_guide_book" },
+    "dw_planner": { "textures": "textures/items/dw_planner" },
+    "dw_goggles": { "textures": "textures/items/dw_goggles" },
+    "dw_gate_valve": { "textures": "textures/items/dw_gate_valve" }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "driveworks:recipe_big3_sign_volt"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "unlock": [
+      {
+        "item": "driveworks:sign_volt"
+      }
+    ],
+    "ingredients": [
+      {
+        "item": "driveworks:sign_volt"
+      }
+    ],
+    "result": {
+      "item": "driveworks:big3_sign_volt",
+      "count": 1
+    }
+  }
+}

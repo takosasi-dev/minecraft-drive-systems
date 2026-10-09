@@ -1,0 +1,31 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "driveworks:recipe_rusted_plate_stairs"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:iron_ingot"
+      }
+    ],
+    "ingredients": [
+      {
+        "item": "driveworks:rusted_plate"
+      },
+      {
+        "item": "driveworks:rusted_plate"
+      },
+      {
+        "item": "driveworks:rusted_plate"
+      }
+    ],
+    "result": {
+      "item": "driveworks:rusted_plate_stairs",
+      "count": 4
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "pack.name",
+    "description": "pack.description",
+    "uuid": "a438e8f2-2423-4daf-ae2e-9a52fa645815",
+    "version": [2, 7, 2],
+    "min_engine_version": [
+      1,
+      26,
+      20
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "5d93e7be-5173-4b9c-9a0e-8f5f332f1ed6",
+      "version": [2, 7, 2]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "entry": "scripts/main.js",
+      "uuid": "dc4c4e2e-0b85-4f65-9a25-be48aa7334ae",
+      "version": [2, 7, 2]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "3ce0cdbf-f9f5-41aa-bc8b-ef0ced3a931b",
+      "version": [2, 7, 2]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.0.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.0.0"
+    }
+  ]
+}

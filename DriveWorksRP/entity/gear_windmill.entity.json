@@ -1,0 +1,15 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "driveworks:gear_windmill",
+      "materials": { "default": "entity_alphatest" },
+      "textures": { "default": "textures/entity/dw_windmill" },
+      "geometry": { "default": "geometry.dw_windmill" },
+      "animations": { "spin": "animation.dw.gear.spin" },
+      "scripts": { "animate": [ "spin" ] },
+      "render_controllers": [ "controller.render.dw_default" ],
+      "spawn_egg": { "base_color": "#e6e6e6", "overlay_color": "#8a8f96" }
+    }
+  }
+}

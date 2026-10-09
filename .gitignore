@@ -1,0 +1,19 @@
+# --- Python ---
+__pycache__/
+*.pyc
+
+# --- ビルド成果物（python tools/build_mcaddon.py で作り直せる） ---
+dist/
+*.mcaddon
+*.mcpack
+*.zip
+
+# --- node_modules はテスト用の手書きスタブ（@minecraft）だけ入れる ---
+node_modules/*
+!node_modules/@minecraft/
+
+# --- OS/エディタ ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

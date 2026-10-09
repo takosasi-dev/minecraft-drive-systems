@@ -1,0 +1,25 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "driveworks:recipe_big2x1_sign_road_kanagawa"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "unlock": [
+      {
+        "item": "driveworks:label_plate"
+      }
+    ],
+    "ingredients": [
+      {
+        "item": "driveworks:label_plate"
+      }
+    ],
+    "result": {
+      "item": "driveworks:big2x1_sign_road_kanagawa",
+      "count": 1
+    }
+  }
+}

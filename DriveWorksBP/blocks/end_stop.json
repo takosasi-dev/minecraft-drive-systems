@@ -1,0 +1,44 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:block": {
+    "description": {
+      "identifier": "driveworks:end_stop",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.driveworks:end_stop.name",
+      "minecraft:geometry": "geometry.dw_end_stop",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "dw_end_stop",
+          "render_method": "alpha_test"
+        }
+      },
+      "minecraft:collision_box": false,
+      "minecraft:selection_box": {
+        "origin": [
+          -8,
+          0,
+          -8
+        ],
+        "size": [
+          16,
+          1,
+          16
+        ]
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.3
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 1
+      },
+      "minecraft:movable": {
+        "movement_type": "immovable"
+      },
+      "minecraft:light_dampening": 0
+    }
+  }
+}

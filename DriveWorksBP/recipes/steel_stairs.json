@@ -1,0 +1,25 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "driveworks:recipe_steel_stairs"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "unlock": [
+      {
+        "item": "driveworks:corrugated"
+      }
+    ],
+    "ingredients": [
+      {
+        "item": "driveworks:corrugated"
+      }
+    ],
+    "result": {
+      "item": "driveworks:steel_stairs",
+      "count": 1
+    }
+  }
+}

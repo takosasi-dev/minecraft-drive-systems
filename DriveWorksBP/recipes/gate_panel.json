@@ -1,0 +1,14 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": { "identifier": "driveworks:recipe_gate_panel" },
+    "tags": [ "crafting_table" ],
+    "unlock": [ { "item": "minecraft:iron_bars" } ],
+    "ingredients": [
+      { "item": "minecraft:iron_ingot" },
+      { "item": "minecraft:iron_ingot" },
+      { "item": "minecraft:iron_bars" }
+    ],
+    "result": { "item": "driveworks:gate_panel", "count": 8 }
+  }
+}

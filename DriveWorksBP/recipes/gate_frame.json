@@ -1,0 +1,17 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": { "identifier": "driveworks:recipe_gate_frame" },
+    "tags": [ "crafting_table" ],
+    "unlock": [ { "item": "minecraft:observer" } ],
+    "ingredients": [
+      { "item": "minecraft:iron_ingot" },
+      { "item": "minecraft:iron_ingot" },
+      { "item": "minecraft:iron_ingot" },
+      { "item": "minecraft:iron_ingot" },
+      { "item": "minecraft:redstone" },
+      { "item": "minecraft:observer" }
+    ],
+    "result": { "item": "driveworks:gate_frame", "count": 1 }
+  }
+}

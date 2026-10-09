@@ -1,0 +1,25 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "driveworks:recipe_sign_o_rad__to__o_laser"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "unlock": [
+      {
+        "item": "driveworks:sign_o_rad"
+      }
+    ],
+    "ingredients": [
+      {
+        "item": "driveworks:sign_o_rad"
+      }
+    ],
+    "result": {
+      "item": "driveworks:sign_o_laser",
+      "count": 1
+    }
+  }
+}

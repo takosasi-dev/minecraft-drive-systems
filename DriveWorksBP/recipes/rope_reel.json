@@ -1,0 +1,16 @@
+{
+  "format_version": "1.26.20",
+  "minecraft:recipe_shapeless": {
+    "description": { "identifier": "driveworks:recipe_rope_reel" },
+    "tags": [ "crafting_table" ],
+    "unlock": [ { "item": "minecraft:chain" } ],
+    "ingredients": [
+      { "item": "minecraft:iron_ingot" },
+      { "item": "minecraft:iron_ingot" },
+      { "item": "minecraft:iron_ingot" },
+      { "item": "minecraft:chain" },
+      { "item": "minecraft:redstone" }
+    ],
+    "result": { "item": "driveworks:rope_reel", "count": 1 }
+  }
+}
