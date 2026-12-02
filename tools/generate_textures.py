@@ -2,8 +2,9 @@
 """
 統合駆動系アドオン — テクスチャ生成スクリプト
 
-外部素材を一切使わずに、ブロック 32x32・アイテム 32x32・エンティティ 64x64・
-pack_icon 128x128 をプログラム的に生成する。バニラのテクスチャはコピーしていない。
+外部素材を一切使わずに、ブロック 32x32・アイテム 32x32・エンティティ 64x64 を
+プログラム的に生成する。pack_icon 128x128 は tools/art/pack_icon.png(Blender で描いた立体の絵)を写す。
+バニラのテクスチャはコピーしていない。
 
 解像度について（v2.0.0）
 ------------------------
@@ -3169,16 +3170,8 @@ ENTITIES = {
 
 
 def pack_icon():
-    img = new(128, (38, 42, 48, 255))
-    d = ImageDraw.Draw(img)
-    d.ellipse([18, 18, 86, 86], outline=GOLD, width=6)
-    d.ellipse([40, 40, 64, 64], fill=COPPER)
-    for (x, y) in ((48, 8), (48, 92), (8, 48), (92, 48)):
-        d.rectangle([x, y, x + 8, y + 8], fill=GOLD)
-    d.rectangle([70, 70, 118, 82], fill=STEEL)
-    d.rectangle([70, 88, 118, 100], fill=STEEL_D)
-    d.rectangle([70, 106, 118, 118], fill=RED)
-    return img
+    """Blender で描いた立体の絵(tools/art/pack_icon.png、128x128)をそのまま使う。"""
+    return Image.open(os.path.join(ROOT, "tools", "art", "pack_icon.png"))
 
 
 

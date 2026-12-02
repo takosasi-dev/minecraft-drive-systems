@@ -4,7 +4,7 @@
     "name": "pack.name",
     "description": "pack.description",
     "uuid": "3ce0cdbf-f9f5-41aa-bc8b-ef0ced3a931b",
-    "version": [2, 7, 2],
+    "version": [2, 7, 3],
     "min_engine_version": [
       1,
       26,
@@ -15,7 +15,7 @@
     {
       "type": "resources",
       "uuid": "6e090edc-9fbc-4003-8615-2efe7936d87d",
-      "version": [2, 7, 2]
+      "version": [2, 7, 3]
     }
   ]
 }
